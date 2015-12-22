@@ -12,11 +12,15 @@ If you are not experienced command line user, you can checkout the following pac
 * or, refer to this python website: https://www.python.org/download/alternatives/
 
 ## Extra python libraries
+Following core libraries are required before starting BlueSky:
 * scipy
 * numpy
 * matplotlib
 * pygame
-* PyQt5 (recommended) or PyQt4 [built with Python 2, NOT Python 3]
+* PyQt4 or PyQt5 (built with Python 2, NOT Python 3)
+
+In most of the Python distributions, you can install those packages with PyPi (pip):  
+`pip install PACKAGE_NAME`
 
 _**How to install Qt5 with Python 2.x**_  
 Get Python 2 and Qt5 working can be a bit complicated. Follow the guides blew to install or built Python2/Qt on different operating systems:
