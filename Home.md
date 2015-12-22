@@ -1,4 +1,6 @@
-# Python
+# How to install and run BlueSky
+
+## Python
 BlueSky is built upon Python 2.x. You need to have a operation Python environment to run this simulator. To install Python properly on your computer (Windows, Linux, Mac OS) please refer to the following guide:
 
 http://docs.python-guide.org/en/latest/starting/installation/
@@ -9,12 +11,12 @@ If you are not experienced command line user, you can checkout the following pac
 * Anaconda: https://www.continuum.io/downloads
 * or, refer to this python website: https://www.python.org/download/alternatives/
 
-# Extra python libraries
+## Extra python libraries
 * scipy
 * numpy
 * matplotlib
+* pygame
 * PyQt5 (recommended) or PyQt4 [built with Python 2, NOT Python 3]
-* pygame (for the older version of rendering)
 
 _**How to install Qt5 with Python 2.x**_  
 Get Python 2 and Qt5 working can be a bit complicated. Follow the guides blew to install or built Python2/Qt on different operating systems:
@@ -24,7 +26,7 @@ Get Python 2 and Qt5 working can be a bit complicated. Follow the guides blew to
 * For Mac OS: http://www.time-eater.net/?p=302
 
 
-# BlueSky
+## BlueSky
 1. Simple checkout the code from master branch of this repository:  
 `git clone https://github.com/ProfHoekstra/bluesky.git`
 
