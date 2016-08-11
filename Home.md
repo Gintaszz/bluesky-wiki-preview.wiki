@@ -29,6 +29,11 @@ Get Python 2 and Qt5 working can be a bit complicated. Follow the guides blew to
 * For Linux: http://github.com/pyqt/python-qt5/wiki/Compiling-PyQt5-on-Ubuntu-12.04.
 * For Mac OS: https://www.tuomassalmi.com/how-to-compile-and-install-pyqt5-to-python-2-7-osx/
 
+_**Anaconda users**_  
+* conda install -c spyder-ide pyqt5
+
+_**MacPort users**_  
+* sudo port install py27-pyqt5
 
 ## BlueSky
 1. Simple checkout the code from master branch of this repository:  
