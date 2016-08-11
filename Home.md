@@ -27,7 +27,7 @@ Get Python 2 and Qt5 working can be a bit complicated. Follow the guides blew to
 
 * For windows: simply `pip install python-qt5`
 * For Linux: http://github.com/pyqt/python-qt5/wiki/Compiling-PyQt5-on-Ubuntu-12.04.
-* For Mac OS: http://www.time-eater.net/?p=302
+* For Mac OS: https://www.tuomassalmi.com/how-to-compile-and-install-pyqt5-to-python-2-7-osx/
 
 
 ## BlueSky
