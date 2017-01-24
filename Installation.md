@@ -12,7 +12,7 @@ If you think your computer might not be able to run the openGL version of BlueSk
 
     pip install pygame
 
-After this you're all set. Download the BlueSky source from GitHub by cloning, forking, or just downloading the zip file [here](https://github.com/ProfHoekstra/bluesky/archive/master.zip).
+After this you're all set. Download the BlueSky source from GitHub by cloning, forking, or just downloading the zip file [here](https://github.com/ProfHoekstra/bluesky/archive/master.zip). Instructions to run BlueSky are described in the next [[chapter|Running BlueSky]]
 
 ## Alternative Options
 ### Windows: Python(x,y)
