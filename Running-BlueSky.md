@@ -1,0 +1,1 @@
+BlueSky comes in two graphical flavours: Qt+OpenGL (the default) and PyGame (for older systems).
