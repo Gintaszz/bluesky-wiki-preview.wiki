@@ -6,7 +6,8 @@ If there are missing packages you should install them. The instructions for Anac
 
 When successful, you should see something like:
 
-    This script checks the availability of the libraries required by BlueSky, and the capabilities of your system.
+    This script checks the availability of the libraries required
+    by BlueSky, and the capabilities of your system.
     
     Checking for numpy               [OK]
     Checking for scipy               [OK]
@@ -18,7 +19,8 @@ When successful, you should see something like:
     Supported GL version             [4.1]
     Checking for pygame              [OK]
     
-    You have all the required libraries to run BlueSky. You can use both the QTGL and the pygame versions.
+    You have all the required libraries to run BlueSky.
+    You can use both the QTGL and the pygame versions.
     Checking bluesky modules
     Using Qt5 for windows and widgets
     Using BlueSky performance model
