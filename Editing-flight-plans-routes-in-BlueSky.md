@@ -1,3 +1,4 @@
+<img src="https://github.com/ProfHoekstra/bluesky/wiki/images/bluesky_route.png" align="center" width="500">
 
 This tutorial will show you how to create an aircraft and modify its route. Start BlueSky and create an aircraft. To get info on how do this, type `CRE` without any arguments. This will give you the help text on the CRE (create) command, showing:
 
