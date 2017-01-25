@@ -38,6 +38,8 @@ or
 
     python BlueSky_qtgl.py
 
+The first time you run the QTGL version of BlueSky it will generate visualisation data for things like airport layouts. This generally takes a couple of minutes.
+
 Congratulations, you have BlueSky running. To get the most out of BlueSky, have a look at:
 * [[Tutorials|Tutorials]]
 * [[Command Reference|Command Reference]]
