@@ -7,6 +7,9 @@ This wiki provides (will provide) the documentation for installing, running, and
 ## Table of Contents
 * [[Installation|Installation]]
 * [[Running BlueSky|Running BlueSky]]
-* [[Command Reference|Command Reference]]
-* [[API Reference|API Reference]]
+    * [[Tutorials|Tutorials]]
+    * [[Command Reference|Command Reference]]
+* [[Programming BlueSky|Programming]]
+    * [[Examples|Examples]]
+    * [[API Reference|API Reference]]
 * [[Projects that use(d) BlueSky|Projects]]
