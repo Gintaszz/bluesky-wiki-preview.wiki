@@ -14,6 +14,7 @@ When successful, you should see something like:
     Checking for matplotlib          [OK]
     Checking for pyqt                [QT5]
     Checking for pyopengl            [OK]
+    OpenGL module version is         [3.1.1a1]
     Checking GL capabilities         [OK]
     GL Version at least 3.3          [OK]
     Supported GL version             [4.1]
