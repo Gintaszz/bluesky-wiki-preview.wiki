@@ -9,7 +9,7 @@ BlueSky gives complete control over the simulation through its own 'scripting la
 This page gives a complete overview of the available commands in the following table. Below it is a table that lists the commands that have synonyms.
 
 Command	  | Description Usage               | Argument types       | Function |
-----------|---------------------------------|----------------------|---------|
+----------|----------------|---------------|---------|
 ADDNODES  | Add a simulation instance/node  | ADDNODES number int  | Simulation.addNodes of bluesky.sim.qtgl.simulation.Simulation object |
 ADDWPT | Add a waypoint to route of aircraft (FMS) | ADDWPT acid, (wpname/lat,lon),[alt,spd,afterwp] | acid,wpt,[alt,spd,wpinroute] | 
 AFTER | After waypoint, add a waypoint to route of aircraft (FMS) | acid AFTER afterwp ADDWPT (wpname/lat,lon),[alt,spd] | acid,wpinroute,txt,wpt,[alt,spd] | 
