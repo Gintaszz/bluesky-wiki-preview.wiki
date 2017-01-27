@@ -43,5 +43,9 @@ The first time you run the QTGL version of BlueSky it will generate visualisatio
 
 Congratulations, you have BlueSky running. To get the most out of BlueSky, have a look at:
 * [[Basic Operation]]
-* [[Tutorials]]
+* [[Data Logging]]
+* [[Batch Simulation]]
+* [[Network Communication]]
 * [[Command Reference]]
+* [[Tutorials]]
+* [[Troubleshooting]]
