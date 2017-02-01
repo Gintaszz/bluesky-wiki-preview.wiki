@@ -1,3 +1,5 @@
+Command documentation for all simulation control commands.
+
 # OP: Operate
 Start or restart the simulation.
 
