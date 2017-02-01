@@ -10,7 +10,7 @@ This page gives a complete overview of the available commands in the following t
 
 | Command   | Description                                                             | Usage                                                                                                          |
 |-----------|-------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| ADDNODES  | Add a simulation instance/node                                          | ADDNODES number                                                                                                |
+| [[ADDNODES|Simulation control#addnodes-add-nodes]]  | Add a simulation instance/node                                          | ADDNODES number                                                                                                |
 | ADDWPT    | Add a waypoint to route of aircraft (FMS)                               | ADDWPT acid, (wpname/lat,lon),[alt,spd,afterwp]                                                                |
 | AFTER     | After waypoint, add a waypoint to route of aircraft (FMS)               | acid AFTER afterwp ADDWPT (wpname/lat,lon),[alt,spd]                                                           |
 | ALT       | Altitude command (autopilot)                                            | ALT acid, alt, [vspd]                                                                                          |
