@@ -68,3 +68,30 @@ Set the simulation rate multiplier for the current simulation. By default this m
 |Name|Type|Optional|Description|
 |---|---|---|---|
 |multiplier|float|no|The rate multiplier.
+
+# BATCH: Batch operation
+Start a batch simulation from a batch file. For an example of a batch scenario file look at [[this|Batch files]] tutorial.
+
+**Usage:**
+
+    BATCH filename
+
+**Arguments:**
+
+|Name|Type|Optional|Description|
+|---|---|---|---|
+|filename|string|no|Name of the batch file
+
+# PCALL: Process call
+Import scenario commands from a different scenario file. By default, the timestamps in the imported file are used as absolute time references. An optional REL flag causes the timestamps to be interpreted as relative to the timestamp of the PCALL command itself.
+
+**Usage:**
+
+    PCALL filename [REL/ABS]
+
+**Arguments:**
+
+|Name|Type|Optional|Description|
+|---|---|---|---|
+|filename|string|no|Name of the scenario data file
+|REL/ABS|string|yes|Enable relative or absolute (the default) timestamps
