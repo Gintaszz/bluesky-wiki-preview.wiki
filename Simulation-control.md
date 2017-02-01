@@ -124,6 +124,19 @@ Set the simulation rate multiplier for the current simulation. By default this m
 |---|---|---|---|
 |multiplier|float|no|The rate multiplier.
 
+# ADDNODES: Add nodes
+Increase the number of running simulation nodes. Can be used to start simultaneous batch operated scenarios.
+
+**Usage:**
+
+    ADDNODES number
+
+**Arguments:**
+
+|Name|Type|Optional|Description|
+|---|---|---|---|
+|number|int|no|The number of nodes to be added
+
 # SCEN: Scenario name
 Set a scenario name for the current scenario. By default, the base of the filename of the initial condition file is used as scenario name. This command overrides that name. SCEN is mostly used for batch operation. See for instance [[this|Batch files]] tutorial.
 
