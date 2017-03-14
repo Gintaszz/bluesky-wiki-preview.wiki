@@ -17,6 +17,6 @@ lon2| float | yes | longitude of the top right corner [deg]  |
 top| float  | no  | altitude of the top of area [ft] |
 bottom| float | no | altitude of the bottom of area [ft] |
 
-For more information on how latitudes and longitudes can be entered, see [[Coordinates]]
+For more information on how latitudes and longitudes can be entered, see [[Coordinates]].
 
 [[Back to command reference.|Command Reference]]
