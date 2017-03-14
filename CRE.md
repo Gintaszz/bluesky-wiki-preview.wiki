@@ -23,7 +23,7 @@ spd|float|yes| Aircraft speed [3]
 
 [3] Speed can be given as Calibrated Airspeed [kts] or Mach number [-]
 
-**Three Examples**
+**Examples**
 
 * _CRE acid type lat lon heading altitude speed_
 * CRE KL204 B744 52.3836 4.0967 180 5000 200
