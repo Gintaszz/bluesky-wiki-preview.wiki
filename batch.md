@@ -7,8 +7,8 @@ Start a batch simulation from a batch file. For an example of a batch scenario f
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|filename|string|no|Name of the batch file.
+|filename|string|yes|Name of the batch file.
 
 [[Back to command reference.|Command Reference]]
