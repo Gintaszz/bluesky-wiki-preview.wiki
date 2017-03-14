@@ -1,5 +1,5 @@
 # ALT: Alt
-Altitude command (autopilot)
+Altitude command for the autopilot. Possibly also set the autopilot vertical speed.
 
 **Usage:**
 
