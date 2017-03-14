@@ -19,10 +19,10 @@ This page gives a complete overview of the available commands in the following t
 | AT            | Edit, delete or show spd/alt constraints at a waypoint in the route
 | [[BATCH]]     | Start a scenario file as batch simulation
 | [[BENCHMARK]] | Run benchmark
-| BOX           | Define a box-shaped area
+| [[BOX]]       | Define a box-shaped area
 | CALC          | Simple in-line math calculator, evaluates expression
 | [[CDMETHOD]]  | Set conflict detection method
-| CIRCLE        | Define a circle-shaped area
+| [[CIRCLE]]    | Define a circle-shaped area
 | [[CRE]]       | Create an aircraft
 | DATAFEED      | Select an ADS-B data source for traffic
 | [[DEFWPT]]    | Define a waypoint only for this scenario/run
@@ -37,7 +37,7 @@ This page gives a complete overview of the available commands in the following t
 | [[DTMULT]]    | Sel multiplication factor for fast-time simulation
 | DTNOLOOK      | Set interval for conflict detection
 | DUMPRTE       | Write route to output/routelog.txt
-| ECHO          | Show a text in command window for user to read
+| [[ECHO]]      | Show a text in command window for user to read
 | ENG           | Specify a different engine type
 | [[FF]]        | Fast forward the simulation
 | [[FIXDT]]     | Fix the time step
@@ -62,8 +62,8 @@ This page gives a complete overview of the available commands in the following t
 | ORIG          | Set origin airport of aircraft
 | PAN           | Pan screen (move view) to a waypoint, direction or aircraft
 | [[PCALL]]     | Call commands in another scenario file
-| POLY          | Define a polygon-shaped area
-| POLYALT       | Define a polygon-shaped area in 3D: between two altitudes
+| [[POLY]]      | Define a polygon-shaped area
+| [[POLYALT]]   | Define a polygon-shaped area in 3D: between two altitudes
 | POS           | Get info on aircraft
 | PRIORULES     | Define priority rules (right of way) for conflict resolution
 | [[QUIT]]      | Quit program/Stop simulation
