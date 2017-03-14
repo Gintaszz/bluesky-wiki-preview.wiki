@@ -1,5 +1,5 @@
 # CRE: Cre
-Create an aircraft at specified coordinates
+Create an aircraft at specified coordinates. 
 
 **Usage:**
 
@@ -9,16 +9,23 @@ Create an aircraft at specified coordinates
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid|txt|yes|Unique aircraft callsign [1]
+acid|txt|yes| Unique aircraft callsign
 type|txt|yes| ICAO aircraft type designator [[List](https://en.wikipedia.org/wiki/List_of_ICAO_aircraft_type_designators)]
-lat|float|yes| Lateral position [deg]
-lon|float|yes| Longitudinal position [deg]
-hdg|float|yes| Heading [deg]
+lat|float|yes| Lateral position [deg] [1]
+lon|float|yes| Longitudinal position [deg] [1]
+hdg|float|yes| Heading [deg] [2]
 alt|float|yes| Altitude [ft]
-spd|float|yes| Aircraft speed [2]
+spd|float|yes| Aircraft speed [3]
 
-[1] If an asterisk (*) is given as acid, automatic aircraft callsigns are assigned, starting with the well-known value of KL204 and counting onwards: KL205, KL206, KL207...
+[1] The lateral and longitudinal coordinates can be given in decimal format, or in degrees-minutes-seconds. The coordinates of the aircraft can also be given by clicking the screen with the mouse. 
 
-[2] Speed can be given as Calibrated Airspeed [kts] or Mach number [-]
+[2] The heading of the aircraft can be given by clicking the screen with the mouse. The aircraft will fly from its start coordinates, heading towards the clicked location.
+
+[3] Speed can be given as Calibrated Airspeed [kts] or Mach number [-]
+
+**Three Examples**
+
+* CRE KL204 B744 52.3836 4.0967 180 200 150
+* CRE KL204 B744 52'23"1 4'5"48 180 200 150
 
 [[Back to command reference.|Command Reference]]
