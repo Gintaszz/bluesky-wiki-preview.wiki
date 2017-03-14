@@ -7,8 +7,8 @@ Increase the number of running simulation nodes. Can be used to start simultaneo
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|number|int|no|The number of nodes to be added.
+|number|int|yes|The number of nodes to be added.
 
 [[Back to command reference.|Command Reference]]
