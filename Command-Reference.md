@@ -13,7 +13,7 @@ This page gives a complete overview of the available commands in the following t
 | [[ADDNODES]]  | Add a simulation instance/node
 | [[ADDWPT]]    | Add a waypoint to route of aircraft (FMS)
 | AFTER         | After waypoint, add a waypoint to route of aircraft (FMS)
-| ALT           | Altitude command (autopilot)
+| [[ALT]]           | Altitude command (autopilot)
 | AREA          | Define experiment area (area of interest)
 | [[ASAS]]      | Airborne Separation Assurance System switch
 | AT            | Edit, delete or show spd/alt constraints at a waypoint in the route
