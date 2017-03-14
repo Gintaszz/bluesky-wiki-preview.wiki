@@ -7,8 +7,8 @@ Save the current state of the simulator in an initial condition file.
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|filename|string|yes|Save to the initial condition file 'filename'
+|filename|string|no|Save to the initial condition file 'filename'
 
 [[Back to command reference.|Command Reference]]
