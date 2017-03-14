@@ -1,4 +1,4 @@
-# BOX: Box
+# BOX: 
 Draw a box shaped area on the radar display with a user defined name. This box can be made into an area of interest using the [[AREA]] command. 
 
 **Usage:**
