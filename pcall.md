@@ -7,9 +7,9 @@ Import scenario commands from a different scenario file. By default, the timesta
 
 **Arguments:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-|filename|string|no |Name of the scenario data file.
-|REL/ABS |string|yes|Enable relative or absolute (the default) timestamps.
+|filename|string|yes|Name of the scenario data file.
+|REL/ABS |string|no|Enable relative or absolute (the default) timestamps.
 
 [[Back to command reference.|Command Reference]]
