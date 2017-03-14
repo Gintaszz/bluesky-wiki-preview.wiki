@@ -7,9 +7,9 @@ Load a new initial condition, and time it to benchmark BlueSky. When no file is 
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|filename|string|yes|Load the initial condition in file 'filename'
-|duration|float|yes|Set the duration of the benchmark
+|filename|string|no|Load the initial condition in file 'filename'
+|duration|float|no|Set the duration of the benchmark
 
 [[Back to command reference.|Command Reference]]
