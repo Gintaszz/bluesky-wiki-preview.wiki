@@ -51,7 +51,7 @@ This page gives a complete overview of the available commands in the following t
 | LINE          | Draw a line on the radar screen
 | LISTRTE       | Show list of route in window per page of 5 waypoints
 | LNAV          | LNAV (lateral FMS mode) switch for autopilot
-| MCRE          | Multiple random create of n aircraft in current view
+| [[MCRE]]      | Multiple random create of n aircraft in current view
 | METRIC        | Complexity metrics module
 | MOVE          | Move an aircraft to a new position
 | ND            | Show navigation display with CDTI
