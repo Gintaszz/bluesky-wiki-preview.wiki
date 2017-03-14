@@ -8,8 +8,8 @@ Airborne Separation Assurance System switch. When called without arguments, the 
 
 **Arguments:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-|ON/OFF|bool|yes|Toggle ASAS on or off
+|ON/OFF|bool|no|Toggle ASAS on or off
 
 [[Back to command reference.|Command Reference]]
