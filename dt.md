@@ -7,8 +7,8 @@ Set the time-step for the current simulation.
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|dt|float|no|The time-step in seconds
+|dt|float|yes|The time-step in seconds
 
 [[Back to command reference.|Command Reference]]
