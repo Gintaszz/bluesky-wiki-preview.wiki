@@ -7,8 +7,8 @@ Set a scenario name for the current scenario. By default, the base of the filena
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|scenname|string|no|Name for the scenario.
+|scenname|string|yes|Name for the scenario.
 
 [[Back to command reference.|Command Reference]]
