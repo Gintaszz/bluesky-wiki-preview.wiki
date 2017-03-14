@@ -6,6 +6,7 @@ This tutorial will show you how to create an aircraft and modify its route. Star
 Using this syntax, we can define an aircraft in the following way:
 
     CRE KL204, B744,52,4,180,2000,220
+<a class="bsbutton" href="STACK:CRE KL204, B744,52,4,180,2000,220">► Stack </a>
 
 This creates a Boeing 747-400 with call sign KL204 at position lat,lon = N52, E4, flying south (180) at 2000 ft with a (calibrated) airspeed of 220 kts. One comma or spaces separate the different arguments for all commands. With existing aircraft it is possible to click on an aircraft and then enter the command without the aircraft id.
 

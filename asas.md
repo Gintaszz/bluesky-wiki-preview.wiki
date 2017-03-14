@@ -1,4 +1,5 @@
-# ASAS: Asas
+<!--- Command-Reference/ASAS -->
+# ASAS: Toggle Airborne Separation Assurance
 Airborne Separation Assurance System switch. When called without arguments, the current ASAS state is returned.
 
 **Usage:**
