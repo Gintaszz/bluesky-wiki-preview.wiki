@@ -7,7 +7,7 @@ Altitude command (autopilot)
 
 **Arguments:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|txt     |   |
 alt|float     |   |
