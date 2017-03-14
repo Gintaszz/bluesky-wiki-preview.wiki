@@ -9,8 +9,8 @@ Altitude command (autopilot)
 
 |Name|Type|Optional|Description
 |--------|------|---|---------------------------------------------------
-acid|     |   |
-alt|     |   |
+acid|txt     |   |
+alt|float     |   |
 vspd|     |   |
 
 [[Back to command reference.|Command Reference]]
