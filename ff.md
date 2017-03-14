@@ -7,8 +7,8 @@ Run the simulation in fast-time. If a time interval is passed with FF then the s
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|delta_t|float|yes|Time interval (simulation time) in seconds.
+|delta_t|float|no|Time interval (simulation time) in seconds.
 
 [[Back to command reference.|Command Reference]]
