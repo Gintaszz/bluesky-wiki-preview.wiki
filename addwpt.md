@@ -9,16 +9,16 @@ For more information on editing routes, look at [[this|Editing flight plans]] tu
 
 **Arguments:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-|acid|txt|no|Aircraft id
-|wpname|txt|no|Waypoint name
-|lat|float/txt|no|Latitude
-|lon|float/txt|no|Longitude
-|FLYBY|txt|yes|Make this a fly-by waypoint
-|FLYOVER|txt|yes|Make this a fly-over waypoint
-|alt|float|yes|Altitude constraint for this waypoint
-|spd|float|yes|Speed constraint for this waypoint
-|afterwp|txt|yes|Insert the new waypoint after waypoint 'afterwp'
+|acid|txt|yes|Aircraft id
+|wpname|txt|yes|Waypoint name
+|lat|float/txt|yes|Latitude
+|lon|float/txt|yes|Longitude
+|FLYBY|txt|no|Make this a fly-by waypoint
+|FLYOVER|txt|no|Make this a fly-over waypoint
+|alt|float|no|Altitude constraint for this waypoint
+|spd|float|no|Speed constraint for this waypoint
+|afterwp|txt|no|Insert the new waypoint after waypoint 'afterwp'
 
 [[Back to command reference.|Command Reference]]
