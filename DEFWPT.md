@@ -1,5 +1,5 @@
 # DEFWPT: Defwpt
-Define a waypoint only for this scenario/run
+Define a waypoint only for this scenario/run which is not part of the navigation database inside BlueSky
 
 **Usage:**
 
@@ -16,5 +16,7 @@ FIX|string|no|The type of waypoint [1]
 VOR|string|no|The type of waypoint [1]
 DME|string|no|The type of waypoint [1]
 NDB|string|no|The type of waypoint [1]
+
+[1] Select the waypoint type which applicable for that waypoint: FIX, VOR, DME or NDB
 
 [[Back to command reference.|Command Reference]]
