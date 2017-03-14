@@ -11,10 +11,10 @@ Create an aircraft
 |--------|------|---|---------------------------------------------------
 acid|txt|yes|Unique aircraft identifier name
 type|txt|yes| [ICAO aircraft type designator](https://en.wikipedia.org/wiki/List_of_ICAO_aircraft_type_designators)
-lat|float|yes|
-lon|float|yes|
-hdg|float|yes|
-alt|float|yes|
-spd|float|yes|
+lat|float|yes| Lateral position [deg]
+lon|float|yes| Longitudinal position [deg]
+hdg|float|yes| Heading [deg]
+alt|float|yes| Altitude [m]
+spd|float|yes| Aircraft speed *
 
 [[Back to command reference.|Command Reference]]
