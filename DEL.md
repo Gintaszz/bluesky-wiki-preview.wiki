@@ -1,5 +1,18 @@
 # DEL: Del
-Delete command (aircraft, wind, area)
+The DEL command is used to delete objects while running Bluesky. The function needs one argument, which can be three different kinds of references:
+
+**acid**
+
+If the argument is equal to an aircraft callsign, the aircraft is removed from the simulation.
+
+**WIND**
+
+If the argument is the text "WIND", then wind is removed from the simulation.
+
+**shape**
+
+If the argument is the name of one of the area shapes defined, then the area is removed from the simulation.
+ 
 
 **Usage:**
 
@@ -9,8 +22,6 @@ Delete command (aircraft, wind, area)
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid|     |   |
-WIND|     |   |
-shape|     |   |
+|object|txt|yes|The name of which should be deleted
 
 [[Back to command reference.|Command Reference]]
