@@ -9,8 +9,8 @@ Altitude command (autopilot)
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid|txt     |   |
-alt|float     |   |
-vspd|     |   |
+acid|txt |yes|Aircraft identifier name
+alt|float|yes|Selected altitude [m]
+vspd|float|no|Selected climb speed [m/s]
 
 [[Back to command reference.|Command Reference]]
