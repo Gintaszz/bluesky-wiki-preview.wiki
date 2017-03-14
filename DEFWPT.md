@@ -1,22 +1,23 @@
 # DEFWPT: Defwpt
-Define a waypoint only for this scenario/run which is not part of the navigation database inside BlueSky
+Define a new navigation waypoint in the database.
+
+Coordinates of the waypoint can be given by clicking on the screen.
+
+The type of the waypoint is a choice between four options: FIX, VOR, DME or NDB.
 
 **Usage:**
 
-    DEFWPT wpname,lat,lon,[FIX/VOR/DME/NDB]
+    DEFWPT wpname,lat,lon,type
 
 **Arguments:**
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-wpname|string|yes|The name of waypoint
-lat|float|yes|The latitude of waypoint [deg]
-lon|float|yes|The longitude of waypoint [deg]
-FIX|string|no|The type of waypoint [1]
-VOR|string|no|The type of waypoint [1]
-DME|string|no|The type of waypoint [1]
-NDB|string|no|The type of waypoint [1]
+wpname|txt|yes| Waypoint name [1]
+lat|float|yes| Latitude [deg]
+lon|float|yes| Longitude [deg]
+type|txt|yes| Type of waypoint
 
-[1] Select the waypoint type which applicable for that waypoint: FIX, VOR, DME or NDB
+[1] The waypoint name needs to start with an alphanumerical character
 
 [[Back to command reference.|Command Reference]]
