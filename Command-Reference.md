@@ -60,7 +60,7 @@ This page gives a complete overview of the available commands in the following t
 | NORESO        | Switch off conflict resolution for this aircraft
 | [[OP]]        | Start/Run simulation or continue after pause
 | ORIG          | Set origin airport of aircraft
-| PAN           | Pan screen (move view) to a waypoint, direction or aircraft
+| [[PAN]]       | Pan screen (move view) to a waypoint, direction or aircraft
 | [[PCALL]]     | Call commands in another scenario file
 | [[POLY]]      | Define a polygon-shaped area
 | [[POLYALT]]   | Define a polygon-shaped area in 3D: between two altitudes
