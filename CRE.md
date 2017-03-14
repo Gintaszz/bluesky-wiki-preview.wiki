@@ -25,7 +25,9 @@ spd|float|yes| Aircraft speed [3]
 
 **Three Examples**
 
-* CRE KL204 B744 52.3836 4.0967 180 200 150
-* CRE KL204 B744 52'23"1 4'5"48 180 200 150
+_  CRE acid type lat lon heading altitude speed_
+* CRE KL204 B744 52.3836 4.0967 180 5000 200
+* CRE KL204 B744 52'23"1 4'5"48 180 5000 200
+* CRE KL204 B744 _click click_ 200 200
 
 [[Back to command reference.|Command Reference]]
