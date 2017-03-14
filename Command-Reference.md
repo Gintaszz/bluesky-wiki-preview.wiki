@@ -23,7 +23,7 @@ This page gives a complete overview of the available commands in the following t
 | CALC          | Simple in-line math calculator, evaluates expression
 | [[CDMETHOD]]  | Set conflict detection method
 | CIRCLE        | Define a circle-shaped area
-| CRE           | Create an aircraft
+| [[CRE]]       | Create an aircraft
 | DATAFEED      | Select an ADS-B data source for traffic
 | DEFWPT        | Define a waypoint only for this scenario/run
 | DEL           | Delete command (aircraft, wind, area
