@@ -7,8 +7,8 @@ Set conflict detection method. When called without arguments, the current CD met
 
 **Arguments:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-|cdmethod|txt|yes|The name of the conflict detection method.
+|cdmethod|txt|no|The name of the conflict detection method.
 
 [[Back to command reference.|Command Reference]]
