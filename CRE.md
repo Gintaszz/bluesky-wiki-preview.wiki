@@ -19,7 +19,7 @@ hdg|float|yes| Heading [deg] [2]
 alt|float/txt|yes| Altitude [3]
 spd|float|yes| Aircraft speed [4]
 
-[1] The lateral and longitudinal coordinates can be given in decimal format, or in degrees-minutes-seconds. The coordinates of the aircraft can also be given by clicking the screen with the mouse. 
+[1] For more information on selection coordinates, see [[Coordinates]].
 
 [2] The heading of the aircraft can be given by clicking the screen with the mouse. The aircraft will fly from its start coordinates, heading towards the clicked location.
 
