@@ -7,8 +7,8 @@ Set the simulation rate multiplier for the current simulation. By default this m
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|multiplier|float|no|The rate multiplier.
+|multiplier|float|yes|The rate multiplier.
 
 [[Back to command reference.|Command Reference]]
