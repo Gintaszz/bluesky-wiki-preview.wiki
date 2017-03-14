@@ -8,9 +8,9 @@ Enable/disable a fixed timestep for the simulation. You can optionally set an en
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|ON/OFF|bool|no|Toggle Fixdt on or off
-|t_end|float|yes|Optional end time for fixdt
+|ON/OFF|bool|yes|Toggle Fixdt on or off
+|t_end|float|no|Optional end time for fixdt
 
 [[Back to command reference.|Command Reference]]
