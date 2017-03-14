@@ -9,10 +9,10 @@ Multiple random create of n aircraft in current view
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-n|     |   |
-type|     |   |
-alt|     |   |
-spd|     |   |
-dest|     |   |
+n|int|yes|Number of aircraft to create
+type|txt|no|ICAO Aircraft Identifier 
+alt|float|no|Altitude [ft]
+spd|float|no|Aircraft speed 
+dest|txt|no|Aircraft destination
 
 [[Back to command reference.|Command Reference]]
