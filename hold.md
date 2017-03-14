@@ -1,5 +1,5 @@
 # HOLD: Hold
-Pause(hold) simulation
+Pause (hold) simulation
 
 **Usage:**
 
