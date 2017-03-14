@@ -33,7 +33,7 @@ This page gives a complete overview of the available commands in the following t
 | DIRECT        | Go direct to specified waypoint in route (FMS)
 | DIST          | Distance and direction calculation between two positions
 | [[DT]]        | Set simulation time step
-| DTLOOK        | Set lookahead time in seconds for conflict detection
+| [[DTLOOK]]    | Set lookahead time in seconds for conflict detection
 | [[DTMULT]]    | Sel multiplication factor for fast-time simulation
 | DTNOLOOK      | Set interval for conflict detection
 | DUMPRTE       | Write route to output/routelog.txt
