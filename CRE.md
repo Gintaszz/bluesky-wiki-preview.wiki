@@ -10,7 +10,7 @@ Create an aircraft at specific coordinates
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|txt|yes|Unique aircraft callsign [1]
-type|txt|yes| [ICAO aircraft type designator](https://en.wikipedia.org/wiki/List_of_ICAO_aircraft_type_designators)
+type|txt|yes| ICAO aircraft type designator [List](https://en.wikipedia.org/wiki/List_of_ICAO_aircraft_type_designators)
 lat|float|yes| Lateral position [deg]
 lon|float|yes| Longitudinal position [deg]
 hdg|float|yes| Heading [deg]
