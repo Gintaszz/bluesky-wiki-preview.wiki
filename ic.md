@@ -11,9 +11,9 @@ the current initial condition is re-started.
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|IC|string|yes|'IC IC' reloads the current initial condition.
-|filename|string|yes|Load the initial condition in file 'filename'
+|IC|string|no|'IC IC' reloads the current initial condition.
+|filename|string|no|Load the initial condition in file 'filename'
 
 [[Back to command reference.|Command Reference]]
