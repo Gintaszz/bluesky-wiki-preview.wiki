@@ -1,5 +1,9 @@
 # MCRE: Mcre
-Multiple random create of n aircraft in current view
+Create a random number of aircraft.
+
+All aircraft will be created within the current window frame.
+
+To create a single aircraft, use [[CRE]].
 
 **Usage:**
 
