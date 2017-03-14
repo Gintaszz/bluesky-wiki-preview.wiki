@@ -89,7 +89,7 @@ This page gives a complete overview of the available commands in the following t
 | SYN           | Macro for generating synthetic (geometric) traffic scenarios
 | TAXI          | Switch on/off ground/low altitude mode, prevents auto-delete at 1500 ft
 | [[TIME]]      | Set simulated clock time
-| TRAIL         | Toggle aircraft trails on/off
+| [[TRAIL]]     | Toggle aircraft trails on/off
 | VNAV          | Switch on/off VNAV mode, the vertical FMS mode (autopilot
 | VS            | Vertical speed command (autopilot)
 | WIND          | Define a wind vector as part of the 2D or 3D wind field
