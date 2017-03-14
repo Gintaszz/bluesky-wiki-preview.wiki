@@ -7,8 +7,8 @@ By default, the clock time in the simulation is the same as the simulation time.
 
 **Arguments:**
 
-|Name|Type|Optional|Description|
+|Name|Type|Required|Description|
 |---|---|---|---|
-|time|string|no|The time in hours:minutes:seconds
+|time|string|yes|The time in hours:minutes:seconds
 
 [[Back to command reference.|Command Reference]]
