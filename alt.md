@@ -10,7 +10,7 @@ Altitude command for the autopilot. Possibly also set the autopilot vertical spe
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|txt |yes|Aircraft identifier name
-alt|float|yes|Selected altitude [m]
-vspd|float|no|Selected climb speed [m/s]
+alt|float|yes|Selected altitude [ft]
+vspd|float|no|Selected climb speed [ft/min]
 
 [[Back to command reference.|Command Reference]]
