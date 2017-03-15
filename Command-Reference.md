@@ -39,7 +39,7 @@ This page gives a complete overview of the available commands in the following t
 | [[DEFWPT]]    | Define a waypoint only for this scenario/run
 | [[DEL]]       | Delete command (aircraft, wind, area)
 | DELRTE        | Delete for this a/c the complete route/dest/orig (FMS)
-| DELWPT        | Delete a waypoint from a route (FMS)
+| [[DELWPT]]    | Delete a waypoint from a route (FMS)
 | [[DEST]]      | Set destination airport of aircraft
 | [[DIRECT]]    | Go direct to specified waypoint in route (FMS)
 | [[DIST]]      | Distance and direction calculation between two coordinates positions
