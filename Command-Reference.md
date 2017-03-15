@@ -61,7 +61,7 @@ This page gives a complete overview of the available commands in the following t
 | INSTLOG       | Turn instant data logging on
 | [[LINE]]      | Draw a line on the radar screen
 | LISTRTE       | Show list of route in window per page of 5 waypoints
-| LNAV          | LNAV switch for autopilot
+| [[LNAV]]      | LNAV switch for autopilot
 | [[MCRE]]      | Multiple random create of _n_ aircraft in current view
 | METRIC        | Complexity metrics module
 | [[MOVE]]      | Move an aircraft to a new position
