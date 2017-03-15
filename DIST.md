@@ -9,9 +9,9 @@ Distance and direction calculation between two coordinates. The result are the d
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-lat0|float|Yes|[[Latitude [deg]|Coordinates]]
-lon0|float|Yes|[[Longitude [deg]|Coordinates]]
-lat1|float|Yes|[[Latitude [deg]|Coordinates]]
-lon1|float|Yes|[[Longitude [deg]|coordinates]]
+lat0|float|Yes|[[Latitude|Coordinates]]
+lon0|float|Yes|[[Longitude|Coordinates]]
+lat1|float|Yes|[[Latitude|Coordinates]]
+lon1|float|Yes|[[Longitude|coordinates]]
 
 [[Back to command reference.|Command Reference]]
