@@ -90,7 +90,7 @@ This page gives a complete overview of the available commands in the following t
 | RUNWAYS       | List available runways on an airport
 | [[SAVEIC]]    | Save current situation as IC
 | [[SCEN]]      | Give current situation a scenario name
-| SEED          | Set seed for all functions using a randomizer
+| [[SEED]]      | Set seed for all functions using a randomizer
 | SKYLOG        | SKYLOG data logging on
 | SNAPLOG       | SNAPLOG data logging on
 | [[SPD]]       | Speed command
