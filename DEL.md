@@ -22,6 +22,6 @@ If the argument is the name of one of the area shapes defined, then the area is 
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-|object|txt|yes|The name of which should be deleted
+|object|txt|yes| [[Object name |aircraft ID]]
 
 [[Back to command reference.|Command Reference]]
