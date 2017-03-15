@@ -9,7 +9,7 @@ Vertical speed command (autopilot) [ft/min]
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid|txt|Yes|[[Aircraft ID]]
+acid|txt|Yes|[[LALALALALA |Aircraft ID]]
 vspd|float|Yes|Vertical speed [ft/min]
 
 
