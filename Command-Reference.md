@@ -101,7 +101,7 @@ This page gives a complete overview of the available commands in the following t
 | TAXI          | Switch on/off ground/low altitude mode, prevents auto-delete at 1500 ft
 | [[TIME]]      | Set simulated clock time
 | [[TRAIL]]     | Toggle aircraft trails on/off
-| VNAV          | Switch on/off VNAV mode, the vertical FMS mode
+| [[VNAV]]      | Switch on/off VNAV mode, the vertical FMS mode
 | [[VS]]        | Vertical speed command
 | WIND          | Define a wind vector as part of the 2D or 3D wind field
 | ZONEDH        | Set half of the vertical protected zone dimensions in ft
