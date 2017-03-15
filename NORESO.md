@@ -13,6 +13,6 @@ If NORESO is called without arguments, a list will be displayed containing all a
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid|txt|no| [Aircraft ID]]
+acid|txt|no| [[Aircraft ID]]
 
 [[Back to command reference.|Command Reference]]
