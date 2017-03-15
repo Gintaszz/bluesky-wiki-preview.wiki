@@ -66,7 +66,7 @@ This page gives a complete overview of the available commands in the following t
 | METRIC        | Complexity metrics module
 | [[MOVE]]      | Move an aircraft to a new position
 | ND            | Show navigation display with CDTI
-| NOISE         | Turbulence/noise switch
+| [[NOISE]]     | Turbulence/noise switch
 | NOM           | Set nominal acceleration for this aircraft (perf model)
 | NORESO        | Switch off conflict resolution for this aircraft
 | [[OP]]        | Start/Run simulation or continue after pause
