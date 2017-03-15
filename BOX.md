@@ -10,13 +10,11 @@ Draw a box shaped area on the radar display with a user defined name. This box c
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 name| txt | yes | Name of the box  |
-lat1|  float  | yes  | latitude of the bottom left corner [deg] |
-lon1|  float  | yes  | longitude of the bottom left corner [deg] |
-lat2|  float  | yes  | latitude of the top right corner [deg]
-lon2|  float  | yes  | longitude of the top right corner [deg |
-top|   float  | no   | altitude of the top of box [ft] |
-bottom| float | no   | altitude of the bottom of box [ft] |
-
-For more information on how latitudes and longitudes can be entered, see [[Coordinates]].
+lat1|  float  | yes  | [[latitude|Coordinates]] of the bottom left corner |
+lon1|  float  | yes  | [[longitude|Coordinates]] of the bottom left corner |
+lat2|  float  | yes  | [[latitude|Coordinates]] of the top right corner 
+lon2|  float  | yes  | [[longitude|Coordinates]] of the top right corner  |
+top|   float  | no   | [[altitude]] of the top of box |
+bottom| float | no   | [[altitude]] of the bottom of box|
 
 [[Back to command reference.|Command Reference]]
