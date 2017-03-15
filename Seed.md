@@ -1,5 +1,5 @@
 # SEED: Seed
-Set seed for all functions using a randomizer.
+Set seed for all functions that use a randomizer.
 
 Examples of functions that use a randomizer are:
 * [[MCRE]]
