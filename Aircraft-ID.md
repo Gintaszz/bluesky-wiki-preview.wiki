@@ -8,4 +8,7 @@ Enter the callsign of the aircraft manually. Callsigns of existing aircraft are 
 ### Clicking the aircraft
 When clicking a simulated aircraft in the screen with the mouse, the aircraft callsign is copied to the command line.
 
+This can also be applied to waypoints and airports.
+
+
 [[Back to command reference.|Command Reference]]
