@@ -13,8 +13,8 @@ Bluesky supports different types of argument formats. Follow the hyperlinks to l
 * [[Altitude]]
 * [[Heading]]
 * [[Coordinates|Coordinates]]
-* Booleans
-* Time
+* [[Booleans]]
+* [[Time]]
 
 ## Command reference
 This page gives a complete overview of the available commands in the following table. Below it is a table that lists the commands that have synonyms.
