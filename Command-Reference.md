@@ -10,7 +10,7 @@ Bluesky supports different types of argument formats. Follow the hyperlinks to l
 
 * [[Aircraft ID]]
 * [[Aircraft speed|Speed]]
-* Altitude
+* [[Altitude]]
 * Heading
 * [[Coordinates|Coordinates]]
 * Booleans
