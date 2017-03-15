@@ -8,7 +8,7 @@ BlueSky gives complete control over the simulation through its own 'scripting la
 ## Command arguments
 Bluesky supports different types of argument formats. Follow the hyperlinks to learn about the different options for each argument type.
 
-* Aircraft ID
+* [[Aircraft ID]]
 * [[Aircraft speed|Speed]]
 * Climb rate
 * Altitude
