@@ -3,7 +3,7 @@ Get info on an object. This can be an aircraft, airport or waypoint. Provide the
 The returned information depends on the type of object:
 
 ### Aircraft
-* Position
+* Location
 * Heading
 * Altitude
 * CAS & TAS & Groundspeed & Mach number
