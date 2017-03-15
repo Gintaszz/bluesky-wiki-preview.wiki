@@ -13,3 +13,5 @@ Please note that compass direction letters can also be used in this notation.
 
 ### Clicking the screen
 If the user clicks the Bluesky screen with the mouse when asked for a location, the coordinates of the mouse are used as input. If the user clicks a specific object (aircraft/ waypoint/ airport), the objects coordinates are used.
+
+[[Back to command reference.|Command Reference]]
