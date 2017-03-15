@@ -16,8 +16,8 @@ NOTE:
 |--------|------|---|---------------------------------------------------
 name| txt | yes |  name of the polygon |
 lat1|  float   | yes  | [[latitude|Coordinates]] of first corner of polygon [deg] |
-lon1|  float   | yes  | [[longitude|Coordinates]]of first corner of polygon [deg] |
-lat2|  float   | yes  | [[latitude|Coordinates]]of second corner of polygon [deg] |
-lon2|  float   | yes  | [[longitude|Coordinates]]of second corner of polygon [deg] |
+lon1|  float   | yes  | [[longitude|Coordinates]] of first corner of polygon [deg] |
+lat2|  float   | yes  | [[latitude|Coordinates]] of second corner of polygon [deg] |
+lon2|  float   | yes  | [[longitude|Coordinates]] of second corner of polygon [deg] |
 
 [[Back to command reference.|Command Reference]]
