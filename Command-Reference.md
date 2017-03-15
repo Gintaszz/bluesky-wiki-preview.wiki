@@ -27,7 +27,7 @@ This page gives a complete overview of the available commands in the following t
 | [[ALT]]       | Altitude command (autopilot)
 | [[AREA]]      | Define experiment area (area of interest)
 | [[ASAS]]      | Airborne Separation Assurance System switch
-| AT            | Edit, delete or show spd/alt constraints at a waypoint in the route
+| [[AT]]        | Edit, delete or show spd/alt constraints at a waypoint in the route
 | [[BATCH]]     | Start a scenario file as batch simulation
 | [[BENCHMARK]] | Run benchmark
 | [[BOX]]       | Define a box-shaped area
