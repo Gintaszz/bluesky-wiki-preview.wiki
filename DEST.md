@@ -1,5 +1,5 @@
 # DEST: Dest
-Set destination of aircraft and aircraft will fly to this airport.
+Set destination airport of aircraft.
 
 **Usage:**
 
