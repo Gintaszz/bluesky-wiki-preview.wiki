@@ -93,7 +93,7 @@ This page gives a complete overview of the available commands in the following t
 | SEED          | Set seed for all functions using a randomizer (e.g.mcre,noise
 | SKYLOG        | SKYLOG data logging on
 | SNAPLOG       | SNAPLOG data logging on
-| SPD           | Speed command (autopilot)
+| [[SPD]]       | Speed command (autopilot)
 | SSD           | Show state-space diagram (=conflict prevention display/predictive ASAS)
 | SWRAD         | Switch on/off elements and background of map/radar view
 | [[SYMBOL]]    | Toggle aircraft symbol
