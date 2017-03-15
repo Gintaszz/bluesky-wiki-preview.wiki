@@ -22,67 +22,67 @@ This page gives a complete overview of the available commands in the following t
 | Command       | Description
 |---------------|-------------------------------------------------------------------------
 | [[ADDNODES]]  | Add a simulation instance/node
-| [[ADDWPT]]    | Add a waypoint to route of aircraft (FMS)
-| AFTER         | After waypoint, add a waypoint to route of aircraft (FMS)
-| [[ALT]]       | Altitude command (autopilot)
-| [[AREA]]      | Define experiment area (area of interest)
+| [[ADDWPT]]    | Add a waypoint to route of aircraft
+| AFTER         | After waypoint, add a waypoint to route of aircraft
+| [[ALT]]       | Altitude command
+| [[AREA]]      | Define experiment area
 | [[ASAS]]      | Airborne Separation Assurance System switch
-| [[AT]]        | Edit, delete or show spd/alt constraints at a waypoint in the route
+| [[AT]]        | Edit, delete or show constraints at a waypoint
 | [[BATCH]]     | Start a scenario file as batch simulation
 | [[BENCHMARK]] | Run benchmark
 | [[BOX]]       | Define a box-shaped area
-| [[CALC]]      | Simple in-line math calculator, evaluates expression
+| [[CALC]]      | Simple in-line math calculator
 | [[CDMETHOD]]  | Set conflict detection method
 | [[CIRCLE]]    | Define a circle-shaped area
 | [[CRE]]       | Create an aircraft
 | DATAFEED      | Select an ADS-B data source for traffic
-| [[DEFWPT]]    | Define a waypoint only for this scenario/run
-| [[DEL]]       | Delete command (aircraft, wind, area)
-| [[DELRTE]]    | Delete for this a/c the complete route/dest/orig (FMS)
-| [[DELWPT]]    | Delete a waypoint from a route (FMS)
-| [[DEST]]      | Set destination airport of aircraft
-| [[DIRECT]]    | Go direct to specified waypoint in route (FMS)
+| [[DEFWPT]]    | Define a waypoint only for this run
+| [[DEL]]       | Delete command
+| [[DELRTE]]    | Delete the complete route/dest/orig 
+| [[DELWPT]]    | Delete a waypoint from a route
+| [[DEST]]      | Set destination airport
+| [[DIRECT]]    | Go direct to specified waypoint in route
 | [[DIST]]      | Distance and direction calculation between two coordinates positions
 | [[DT]]        | Set simulation time step
 | [[DTLOOK]]    | Set lookahead time in seconds for conflict detection
 | [[DTMULT]]    | Sel multiplication factor for fast-time simulation
 | DTNOLOOK      | Set interval for conflict detection
-| DUMPRTE       | Write route to output/routelog.txt
+| DUMPRTE       | Write route to output
 | [[ECHO]]      | Show a text in command window for user to read
 | ENG           | Specify a different engine type
 | [[FF]]        | Fast forward the simulation
 | [[FIXDT]]     | Fix the time step
-| [[GETWIND]]   | Get wind at a specified position (and optionally at altitude)
-| [[HDG]]       | Heading command (autopilot)
+| [[GETWIND]]   | Get wind at a specified position
+| [[HDG]]       | Heading command
 | [[HELP]]      | Show help on a command, show pdf or write list of commands to file
-| [[HOLD]]      | Pause(hold) simulation
-| [[IC]]        | Initial condition: (re)start simulation and open scenario file
+| [[HOLD]]      | Pause the simulation
+| [[IC]]        | Revert to initial conditions of scenario
 | INSEDIT       | Insert text op edit line in command window
-| INSTLOG       | INSTLOG data logging on
+| INSTLOG       | Turn instant data logging on
 | [[LINE]]      | Draw a line on the radar screen
 | LISTRTE       | Show list of route in window per page of 5 waypoints
-| LNAV          | LNAV (lateral FMS mode) switch for autopilot
-| [[MCRE]]      | Multiple random create of n aircraft in current view
+| LNAV          | LNAV switch for autopilot
+| [[MCRE]]      | Multiple random create of _n_ aircraft in current view
 | METRIC        | Complexity metrics module
 | [[MOVE]]      | Move an aircraft to a new position
 | ND            | Show navigation display with CDTI
 | [[NOISE]]     | Turbulence/noise switch
-| NOM           | Set nominal acceleration for this aircraft (perf model)
+| NOM           | Set nominal acceleration for this aircraft
 | NORESO        | Switch off conflict resolution for this aircraft
-| [[OP]]        | Start/Run simulation or continue after pause
+| [[OP]]        | Start simulation or continue after pause
 | [[ORIG]]      | Set origin airport of aircraft
-| [[PAN]]       | Pan screen (move view) to a waypoint, direction or aircraft
+| [[PAN]]       | Move view to a location
 | [[PCALL]]     | Call commands in another scenario file
 | [[POLY]]      | Define a polygon-shaped area
-| [[POLYALT]]   | Define a polygon-shaped area in 3D: between two altitudes
+| [[POLYALT]]   | Define a polygon-shaped area in 3D
 | [[POS]]       | Get info on aircraft
-| PRIORULES     | Define priority rules (right of way) for conflict resolution
+| PRIORULES     | Define priority rules for conflict resolution
 | [[QUIT]]      | Quit program/Stop simulation
 | [[RESET]]     | Reset simulation
 | RESO          | Set resolution method
 | RESOOFF       | Switch for conflict resolution module
-| RFACH         | Set resolution factor horizontal (to add a margin)
-| RFACV         | Set resolution factor vertical (to add a margin)
+| RFACH         | Set resolution factor horizontal
+| RFACV         | Set resolution factor vertical
 | RMETHH        | Set resolution method to be used horizontally
 | RMETHV        | Set resolution method to be used vertically
 | RSZONEDH      | Set half of vertical dimension of resolution zone in ft
@@ -90,19 +90,19 @@ This page gives a complete overview of the available commands in the following t
 | RUNWAYS       | List available runways on an airport
 | [[SAVEIC]]    | Save current situation as IC
 | [[SCEN]]      | Give current situation a scenario name
-| SEED          | Set seed for all functions using a randomizer (e.g.mcre,noise
+| SEED          | Set seed for all functions using a randomizer
 | SKYLOG        | SKYLOG data logging on
 | SNAPLOG       | SNAPLOG data logging on
-| [[SPD]]       | Speed command (autopilot)
-| SSD           | Show state-space diagram (=conflict prevention display/predictive ASAS)
+| [[SPD]]       | Speed command
+| SSD           | Show conflict prevention display
 | SWRAD         | Switch on/off elements and background of map/radar view
 | [[SYMBOL]]    | Toggle aircraft symbol
-| SYN           | Macro for generating synthetic (geometric) traffic scenarios
+| SYN           | Macro for generating geometric traffic scenarios
 | TAXI          | Switch on/off ground/low altitude mode, prevents auto-delete at 1500 ft
 | [[TIME]]      | Set simulated clock time
 | [[TRAIL]]     | Toggle aircraft trails on/off
-| VNAV          | Switch on/off VNAV mode, the vertical FMS mode (autopilot
-| [[VS]]        | Vertical speed command (autopilot)
+| VNAV          | Switch on/off VNAV mode, the vertical FMS mode
+| [[VS]]        | Vertical speed command
 | WIND          | Define a wind vector as part of the 2D or 3D wind field
 | ZONEDH        | Set half of the vertical protected zone dimensions in ft
 | ZONER         | Set the radius of the horizontal protected zone dimensions in nm
