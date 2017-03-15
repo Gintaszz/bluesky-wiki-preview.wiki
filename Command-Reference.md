@@ -5,6 +5,9 @@ BlueSky gives complete control over the simulation through its own 'scripting la
 * For network communication to/from BlueSky. BlueSky can be connected over TCP to send it simulation commands.
 * Directly in the interface. The BlueSky interface has a command line, that can be used to interact with the simulation using TrafScript commands.
 
+## Command arguments
+For several argument types, different formats are supported. 
+
 ## Command reference
 This page gives a complete overview of the available commands in the following table. Below it is a table that lists the commands that have synonyms.
 
