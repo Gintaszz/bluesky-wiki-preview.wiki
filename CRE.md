@@ -17,7 +17,7 @@ lat|float|yes| [[Latitude|Coordinates]]
 lon|float|yes| [[Longitude|Coordinates]]
 hdg|float|yes| Heading [deg] [1]
 alt|float/txt|yes| Altitude [2]
-spd|float|yes| [Aircraft speed]([[Speed]])
+spd|float|yes| [[Aircraft speed|Speed]]
 
 [1] The heading of the aircraft can be given by clicking the screen with the mouse. The aircraft will fly from its start coordinates, heading towards the clicked location.
 
