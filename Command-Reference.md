@@ -6,7 +6,16 @@ BlueSky gives complete control over the simulation through its own 'scripting la
 * Directly in the interface. The BlueSky interface has a command line, that can be used to interact with the simulation using TrafScript commands.
 
 ## Command arguments
-For several argument types, different formats are supported. 
+Bluesky supports different types of argument formats. Follow the hyperlinks to learn about the different options for each argument type.
+
+* Aircraft ID
+* [[Aircraft speed|Speed]]
+* Climb rate
+* Altitude
+* Heading
+* [[Coordinates|Coordinates]]
+* Booleans
+* Time
 
 ## Command reference
 This page gives a complete overview of the available commands in the following table. Below it is a table that lists the commands that have synonyms.
