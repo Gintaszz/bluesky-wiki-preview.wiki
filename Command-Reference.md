@@ -106,7 +106,7 @@ This page gives a complete overview of the available commands in the following t
 | WIND          | Define a wind vector as part of the 2D or 3D wind field
 | ZONEDH        | Set half of the vertical protected zone dimensions in ft
 | ZONER         | Set the radius of the horizontal protected zone dimensions in nm
-| ZOOM          | Zoom display in/out, you can also use +++ or -----
+| [[ZOOM]]      | Zoom display in/out, you can also use +++ or -----
 
 ## Command synonyms
 To maintain full compatibility with the TMX simulator, several commands can also be called by their synonym. The following table lists the currently available synonyms.
