@@ -59,7 +59,7 @@ This page gives a complete overview of the available commands in the following t
 | [[IC]]        | Initial condition: (re)start simulation and open scenario file
 | INSEDIT       | Insert text op edit line in command window
 | INSTLOG       | INSTLOG data logging on
-| LINE          | Draw a line on the radar screen
+| [[LINE]]      | Draw a line on the radar screen
 | LISTRTE       | Show list of route in window per page of 5 waypoints
 | LNAV          | LNAV (lateral FMS mode) switch for autopilot
 | [[MCRE]]      | Multiple random create of n aircraft in current view
