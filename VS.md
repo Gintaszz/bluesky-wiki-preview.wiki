@@ -1,5 +1,5 @@
 # VS: Vs
-Vertical speed command (autopilot) [ft/min]
+Vertical speed setting for the autopilot [ft/min]
 
 **Usage:**
 
