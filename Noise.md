@@ -15,6 +15,6 @@ Reception of ADSB communication between aircraft is distorted. Therefore, aircra
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-Setting|txt|no| [[Indication | Boolean]] whether noise is ON or OFF
+Setting|txt|no| [[Indication | Booleans]] whether noise is ON or OFF
 
 [[Back to command reference.|Command Reference]]
