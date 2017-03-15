@@ -54,7 +54,7 @@ This page gives a complete overview of the available commands in the following t
 | [[FIXDT]]     | Fix the time step
 | GETWIND       | Get wind at a specified position (and optionally at altitude)
 | [[HDG]]       | Heading command (autopilot)
-| HELP          | Show help on a command, show pdf or write list of commands to file
+| [[HELP]]          | Show help on a command, show pdf or write list of commands to file
 | [[HOLD]]      | Pause(hold) simulation
 | [[IC]]        | Initial condition: (re)start simulation and open scenario file
 | INSEDIT       | Insert text op edit line in command window
