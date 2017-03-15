@@ -9,12 +9,8 @@ Get wind at a specified position (and optionally at altitude). The result are wi
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-lat|float|Yes|Latitude [1]
-lon|float|Yes|Longitude [1]
-alt|float/txt|No|Altitude [2]
-
-[1] For more information on entering coordinates, see [[Coordinates]].
-
-[2] Altitude can be given as altitude [ft] or flight level [-]. In order to give the altitude as flight level, use the letters "FL".
+lat|float|Yes|[[Latitude|Coordinates]]
+lon|float|Yes|[[Longitude|Coordinates]]
+alt|float/txt|No|[[Altitude|Altitude]]
 
 [[Back to command reference.|Command Reference]]
