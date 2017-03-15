@@ -64,7 +64,7 @@ This page gives a complete overview of the available commands in the following t
 | LNAV          | LNAV (lateral FMS mode) switch for autopilot
 | [[MCRE]]      | Multiple random create of n aircraft in current view
 | METRIC        | Complexity metrics module
-| MOVE          | Move an aircraft to a new position
+| [[MOVE]]      | Move an aircraft to a new position
 | ND            | Show navigation display with CDTI
 | NOISE         | Turbulence/noise switch
 | NOM           | Set nominal acceleration for this aircraft (perf model)
