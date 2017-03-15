@@ -1,5 +1,5 @@
 # DIST: Dist
-Distance and direction calculation between two coordinates position. The result are distance in NM and QDR in degrees.
+Distance and direction calculation between two coordinates. The result are the distance in NM and the QDR in degrees.
 
 **Usage:**
 
