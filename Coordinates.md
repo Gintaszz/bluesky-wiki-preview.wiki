@@ -11,6 +11,9 @@ The notation of degrees-minutes-seconds is supported in Bluesky. The same locati
 
 Please note that compass direction letters can also be used in this notation.
 
+### Object callsign
+If text is supplied as lat-lon coordinates, this is interpreted as the callsign of an object. The location of this object will be used as coordinates. Possible objects are aircraft, airports and waypoints.
+
 ### Clicking the screen
 If the user clicks the Bluesky screen with the mouse when asked for a location, the coordinates of the mouse are used as input. If the user clicks a specific object (aircraft/ waypoint/ airport), the objects coordinates are used.
 
