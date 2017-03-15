@@ -1,6 +1,9 @@
 # HELP: Help
-Show help on a command or show the pdf file which consists the commands. If only HELP is typed, it will show the different ways to get help.
-There is more info in the docs folder and the wiki on Github.
+Show help on a command. If no arguments are given, HELP returns info on itself. 
+
+"PDF" is a special argument: this opens a .pdf file with information of all commands.
+
+
 
 **Usage:**
 
@@ -10,6 +13,6 @@ There is more info in the docs folder and the wiki on Github.
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-Type|[command]/pdf|No|Help type
+Command|txt|No|Command name on which help is required
 
 [[Back to command reference.|Command Reference]]
