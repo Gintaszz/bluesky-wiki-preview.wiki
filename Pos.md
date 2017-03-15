@@ -7,7 +7,7 @@ The returned information depends on the type of object:
 * Heading
 * Altitude
 * CAS & TAS & Groundspeed & Mach number
-* Indication of vnav & lnav + destination if used
+* Indication of vnav & lnav + destination (if used)
 * Aircraft origin & destination
 
 ### Airport
@@ -20,7 +20,7 @@ The returned information depends on the type of object:
 ### Waypoints
 * Type
 * Location
-* Description (for navaids)
+* Description, including frequencies (for navaids)
 * Variation (for VOR beacons)
 * Number of waypoints with same name (if more than one exist)
 * Names of airways that connect to it
