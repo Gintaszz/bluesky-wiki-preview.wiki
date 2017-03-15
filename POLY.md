@@ -15,11 +15,9 @@ NOTE:
 |Name|Type|Required|Description|
 |--------|------|---|---------------------------------------------------
 name| txt | yes |  name of the polygon |
-lat1|  float   | yes  | latitude of first corner of polygon [deg] |
-lon1|  float   | yes  | longitude of first corner of polygon [deg] |
-lat2|  float   | yes  | latitude of second corner of polygon [deg] |
-lon2|  float   | yes  | longitude of second corner of polygon [deg] |
-
-For more information on how latitudes and longitudes can be entered, see [[Coordinates]].
+lat1|  float   | yes  | [[latitude|Coordinates]] of first corner of polygon [deg] |
+lon1|  float   | yes  | [[longitude|Coordinates]]of first corner of polygon [deg] |
+lat2|  float   | yes  | [[latitude|Coordinates]]of second corner of polygon [deg] |
+lon2|  float   | yes  | [[longitude|Coordinates]]of second corner of polygon [deg] |
 
 [[Back to command reference.|Command Reference]]
