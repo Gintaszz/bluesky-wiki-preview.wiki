@@ -7,7 +7,7 @@ Set origin airport of aircraft.
 
 **Arguments 1:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|text|yes|Aircraft id 
 lat|float/txt|yes|Latitude [deg] [1]
@@ -15,7 +15,7 @@ lat|float/txt|yes|Longitude [deg] [1]
 
 **Arguments 2:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|text|yes|Aircraft id
 airport|txt|yes|4 letters of ICAO code
