@@ -13,8 +13,8 @@ For creating multiple randomly located aircraft, see [[MCRE]].
 |--------|------|---|---------------------------------------------------
 acid|txt|yes| Unique aircraft callsign
 type|txt|yes| [ICAO aircraft type designator](https://en.wikipedia.org/wiki/List_of_ICAO_aircraft_type_designators)
-lat|float|yes| [Latitude]([Coordinates])
-lon|float|yes| [Longitude]([Coordinates])
+lat|float|yes| [[Latitude|Coordinates]]
+lon|float|yes| [[Longitude|Coordinates]]
 hdg|float|yes| Heading [deg] [1]
 alt|float/txt|yes| Altitude [2]
 spd|float|yes| [Aircraft speed]([[Speed]])
