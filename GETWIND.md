@@ -1,5 +1,5 @@
 # GETWIND: Getwind
-Get wind at a specified position (and optionally at altitude)
+Get wind at a specified position (and optionally at altitude). The result are wind speed [kts] and direction [deg].
 
 **Usage:**
 
