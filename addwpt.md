@@ -13,8 +13,8 @@ For more information on editing routes, look at [[this|Editing flight plans]] tu
 |--------|------|---|---------------------------------------------------
 |acid|txt|yes|Aircraft id
 |wpname|txt|yes|Waypoint name
-|lat|float/txt|yes|Latitude
-|lon|float/txt|yes|Longitude
+|lat|float/txt|yes|[[Latitude|Coordinates]]
+|lon|float/txt|yes|[[Longitude|Coordinates]]
 |FLYBY|txt|no|Make this a fly-by waypoint
 |FLYOVER|txt|no|Make this a fly-over waypoint
 |alt|float|no|Altitude constraint for this waypoint
