@@ -7,7 +7,7 @@ Show help on a command. If no arguments are given, HELP returns info on itself.
 
 **Usage:**
 
-    HELP type
+    HELP command
 
 **Arguments:**
 
