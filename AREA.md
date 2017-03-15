@@ -22,10 +22,10 @@ Shapename| txt   | yes |Name of the predefined shape to be used as an area of in
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-lat1| float | yes | latitude of the bottom left corner [deg] |
-lon1| float | yes | longitude of the bottom left corner [deg] |
-lat2| float | yes | latitude of the top right corner [deg]  |
-lon2| float | yes | longitude of the top right corner [deg]  |
+lat1| float | yes | [[latitude|Coordinates]] of the bottom left corner [deg] |
+lon1| float | yes | [[longitude|Coordinates]] of the bottom left corner [deg] |
+lat2| float | yes | [[latitude|Coordinates]] of the top right corner [deg]  |
+lon2| float | yes | [[longitude|Coordinates]] of the top right corner [deg]  |
 top| float  | no  | altitude of the top of area [ft] |
 bottom| float | no | altitude of the bottom of area [ft] |
 
