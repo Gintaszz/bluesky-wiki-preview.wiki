@@ -102,7 +102,7 @@ This page gives a complete overview of the available commands in the following t
 | [[TIME]]      | Set simulated clock time
 | [[TRAIL]]     | Toggle aircraft trails on/off
 | VNAV          | Switch on/off VNAV mode, the vertical FMS mode (autopilot
-| VS            | Vertical speed command (autopilot)
+| [[VS]]        | Vertical speed command (autopilot)
 | WIND          | Define a wind vector as part of the 2D or 3D wind field
 | ZONEDH        | Set half of the vertical protected zone dimensions in ft
 | ZONER         | Set the radius of the horizontal protected zone dimensions in nm
