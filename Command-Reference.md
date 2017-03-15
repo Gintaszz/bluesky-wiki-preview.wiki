@@ -59,7 +59,7 @@ This page gives a complete overview of the available commands in the following t
 | NOM           | Set nominal acceleration for this aircraft (perf model)
 | NORESO        | Switch off conflict resolution for this aircraft
 | [[OP]]        | Start/Run simulation or continue after pause
-| ORIG          | Set origin airport of aircraft
+| [[ORIG]]      | Set origin airport of aircraft
 | [[PAN]]       | Pan screen (move view) to a waypoint, direction or aircraft
 | [[PCALL]]     | Call commands in another scenario file
 | [[POLY]]      | Define a polygon-shaped area
