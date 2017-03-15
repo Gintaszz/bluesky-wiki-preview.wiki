@@ -31,7 +31,7 @@ This page gives a complete overview of the available commands in the following t
 | DELWPT        | Delete a waypoint from a route (FMS)
 | [[DEST]]      | Set destination airport of aircraft
 | [[DIRECT]]    | Go direct to specified waypoint in route (FMS)
-| DIST          | Distance and direction calculation between two positions
+| [[DIST]]      | Distance and direction calculation between two coordinates positions
 | [[DT]]        | Set simulation time step
 | [[DTLOOK]]    | Set lookahead time in seconds for conflict detection
 | [[DTMULT]]    | Sel multiplication factor for fast-time simulation
