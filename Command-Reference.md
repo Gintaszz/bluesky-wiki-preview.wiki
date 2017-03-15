@@ -75,7 +75,7 @@ This page gives a complete overview of the available commands in the following t
 | [[PCALL]]     | Call commands in another scenario file
 | [[POLY]]      | Define a polygon-shaped area
 | [[POLYALT]]   | Define a polygon-shaped area in 3D: between two altitudes
-| POS           | Get info on aircraft
+| [[POS]]       | Get info on aircraft
 | PRIORULES     | Define priority rules (right of way) for conflict resolution
 | [[QUIT]]      | Quit program/Stop simulation
 | [[RESET]]     | Reset simulation
