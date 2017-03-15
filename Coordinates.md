@@ -1,4 +1,4 @@
-# Entering Lat-Lon Coordinates in Bluesky
+# Entering Lat-Lon Coordinates
 
 When entering commands in the command window or in scenario files, providing coordinates may be required. Lateral and longitudinal values are given in degrees. This can be done in different formats:
 
