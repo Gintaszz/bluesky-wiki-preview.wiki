@@ -31,7 +31,7 @@ This page gives a complete overview of the available commands in the following t
 | [[BATCH]]     | Start a scenario file as batch simulation
 | [[BENCHMARK]] | Run benchmark
 | [[BOX]]       | Define a box-shaped area
-| CALC          | Simple in-line math calculator, evaluates expression
+| [[CALC]]      | Simple in-line math calculator, evaluates expression
 | [[CDMETHOD]]  | Set conflict detection method
 | [[CIRCLE]]    | Define a circle-shaped area
 | [[CRE]]       | Create an aircraft
