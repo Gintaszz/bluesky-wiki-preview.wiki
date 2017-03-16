@@ -83,7 +83,7 @@ This page gives a complete overview of the available commands in the following t
 | [[RESOOFF]]   | Switch for conflict resolution module
 | [[RFACH]]     | Set resolution factor horizontal
 | [[RFACV]]     | Set resolution factor vertical
-| RMETHH        | Set resolution method to be used horizontally
+| [[RMETHH]]    | Set resolution method to be used horizontally
 | RMETHV        | Set resolution method to be used vertically
 | RSZONEDH      | Set half of vertical dimension of resolution zone in ft
 | RSZONER       | Set horizontal radius of resolution zone in nm
