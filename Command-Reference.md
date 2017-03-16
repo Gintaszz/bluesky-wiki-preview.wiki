@@ -81,7 +81,7 @@ This page gives a complete overview of the available commands in the following t
 | [[RESET]]     | Reset simulation
 | [[RESO]]      | Set resolution method
 | [[RESOOFF]]   | Switch for conflict resolution module
-| RFACH         | Set resolution factor horizontal
+| [[RFACH]]     | Set resolution factor horizontal
 | RFACV         | Set resolution factor vertical
 | RMETHH        | Set resolution method to be used horizontally
 | RMETHV        | Set resolution method to be used vertically
