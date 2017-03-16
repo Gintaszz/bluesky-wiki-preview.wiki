@@ -1,5 +1,5 @@
 # RMETHH: Rmethh
-Set resolution method to be used horizontally on speed or heading. 
+Set resolution method to be used horizontally on speed (SPD) or heading (HDG). 
 
 **Usage:**
 
