@@ -11,7 +11,7 @@ Set destination airport of aircraft.
 |--------|------|---|---------------------------------------------------
 acid|text|yes|[[Aircraft id]]
 lat|float/txt|yes|[[Latitude [deg]|Coordinates]]
-lat|float/txt|yes|[[Longitude [deg]|Coordinates]]
+lon|float/txt|yes|[[Longitude [deg]|Coordinates]]
 
 **Arguments 2:**
 
