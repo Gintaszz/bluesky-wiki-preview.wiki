@@ -86,7 +86,7 @@ This page gives a complete overview of the available commands in the following t
 | [[RMETHH]]    | Set resolution method to be used horizontally
 | [[RMETHV]]    | Set resolution method to be used vertically
 | [[RSZONEDH]]  | Set half of vertical dimension of resolution zone in ft
-| RSZONER       | Set horizontal radius of resolution zone in nm
+| [[RSZONER]]   | Set horizontal radius of resolution zone in nm
 | [[RUNWAYS]]   | List available runways on an airport
 | [[SAVEIC]]    | Save current situation as IC
 | [[SCEN]]      | Give current situation a scenario name
