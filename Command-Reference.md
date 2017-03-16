@@ -23,7 +23,7 @@ This page gives a complete overview of the available commands in the following t
 |---------------|-------------------------------------------------------------------------
 | [[ADDNODES]]  | Add a simulation instance/node
 | [[ADDWPT]]    | Add a waypoint to route of aircraft
-| AFTER         | After waypoint, add a waypoint to route of aircraft
+| [[AFTER]]     | After waypoint, add a waypoint to route of aircraft
 | [[ALT]]       | Altitude command
 | [[AREA]]      | Define experiment area
 | [[ASAS]]      | Airborne Separation Assurance System switch
