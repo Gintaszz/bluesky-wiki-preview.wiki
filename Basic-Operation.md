@@ -14,11 +14,15 @@ Scenario files contain lines of commands for the command window. Additionally, e
 The syntax of scenario files is explained in detail on [[this page|Scenarios]].
 
 ## Time Management
+Simulations in Bluesky are standard performed in real-time, meaning that the elapsed time on screen is equal to the elapsed time in the simulation. Fast-time modus is also available, where a constant timestep is applied and the simulations are performed as fast as possible.
 
+It is possible to have multiple simulations running in parallel in Bluesky. To do this, different simulation nodes can be created and each node is assigned processor power. During simulation, the results of a single node are displayed on the screen. It is possible to switch this display between nodes.
 
 ## Aircraft movement
+Aircraft are the core of the ATM simulator. Different steering strategies are therefore available, to simulate different flight styles.
 
 ### Waypoints
+Aircraft can be simulated to move through waypoints in the 
 
 ### Conflict resolution
 
