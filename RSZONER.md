@@ -1,5 +1,5 @@
 # RSZONER: Rszoner
-Set horizontal radius of resolution zone.
+Set horizontal radius of conflict resolution zone.
 
 **Usage:**
 
