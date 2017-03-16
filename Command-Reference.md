@@ -95,7 +95,7 @@ This page gives a complete overview of the available commands in the following t
 | SNAPLOG       | SNAPLOG data logging on
 | [[SPD]]       | Speed command
 | [[SSD]]       | Show conflict prevention display
-| SWRAD         | Switch on/off elements and background of map/radar view
+| [[SWRAD]]     | Switch on/off elements and background of map/radar view
 | [[SYMBOL]]    | Toggle aircraft symbol
 | SYN           | Macro for generating geometric traffic scenarios
 | TAXI          | Switch on/off ground/low altitude mode, prevents auto-delete at 1500 ft
