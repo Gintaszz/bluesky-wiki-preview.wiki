@@ -3,6 +3,7 @@ Show waypoint list of the aircraft route in window per page of 5 waypoints. It w
 - Waypoint name
 - Altitude
 - Speed
+
 When the list is longer, the automatic command for the next page will be displayed.
 
 **Usage:**
