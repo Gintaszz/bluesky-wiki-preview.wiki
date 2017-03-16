@@ -38,6 +38,7 @@ This page gives a complete overview of the available commands in the following t
 | DATAFEED      | Select an ADS-B data source for traffic
 | [[DEFWPT]]    | Define a waypoint only for this run
 | [[DEL]]       | Delete command
+| DELAY         | Delay a command by a specified time
 | [[DELRTE]]    | Delete the complete route/dest/orig 
 | [[DELWPT]]    | Delete a waypoint from a route
 | [[DEST]]      | Set destination airport
@@ -90,6 +91,7 @@ This page gives a complete overview of the available commands in the following t
 | [[RUNWAYS]]   | List available runways on an airport
 | [[SAVEIC]]    | Save current situation as IC
 | [[SCEN]]      | Give current situation a scenario name
+| SCHEDULE      | Define a time when a command is executed
 | [[SEED]]      | Set seed for all functions using a randomizer
 | SKYLOG        | SKYLOG data logging on
 | SNAPLOG       | SNAPLOG data logging on
