@@ -1,5 +1,5 @@
 # LISTRTE: Listrte
-Show waypoint list of the aircraft route in window per page of 5 waypoints. It will return information such as:
+The command will show waypoints list of the aircraft route. The list consists of maximum 7 waypoints per page. It will return information such as:
 - Waypoint name
 - Altitude
 - Speed
