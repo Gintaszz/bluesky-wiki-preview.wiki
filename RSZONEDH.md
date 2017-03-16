@@ -1,5 +1,5 @@
 # RSZONEDH: Rszonedh
-Set half of vertical dimension of resolution zone.
+Set half of vertical dimension of conflict resolution zone.
 
 **Usage:**
 
