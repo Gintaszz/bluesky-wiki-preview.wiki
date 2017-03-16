@@ -47,7 +47,7 @@ This page gives a complete overview of the available commands in the following t
 | [[DTLOOK]]    | Set lookahead time in seconds for conflict detection
 | [[DTMULT]]    | Sel multiplication factor for fast-time simulation
 | DTNOLOOK      | Set interval for conflict detection
-| DUMPRTE       | Write route to output
+| [[DUMPRTE]]   | Write route to output
 | [[ECHO]]      | Show a text in command window for user to read
 | ENG           | Specify a different engine type
 | [[FF]]        | Fast forward the simulation
