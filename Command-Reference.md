@@ -67,7 +67,7 @@ This page gives a complete overview of the available commands in the following t
 | [[MOVE]]      | Move an aircraft to a new position
 | ND            | Show navigation display with CDTI
 | [[NOISE]]     | Turbulence/noise switch
-| NOM           | Set nominal acceleration for this aircraft
+| [[NOM]]       | Set nominal acceleration for this aircraft
 | [[NORESO]]    | Switch off conflict resolution for this aircraft
 | [[OP]]        | Start simulation or continue after pause
 | [[ORIG]]      | Set origin airport of aircraft
