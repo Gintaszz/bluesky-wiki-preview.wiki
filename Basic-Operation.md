@@ -29,7 +29,7 @@ Aircraft are the core of the ATM simulator. Different steering strategies are th
 Aircraft can be simulated to move through waypoints in the air, using LNAV. VNAV is also possible. Waypoints are defined on the hand of navigational beacon data, or as specific coordinates. The autopilot settings (such as altitude and speed) are specified for each leg of the flight plan. 
 
 ### Conflict resolution
-Detection of future losses of airborne separation can be performed in Bluesky. Different strategies to resolve these airborne conflicts can be implemented. These strategies can originate from centralised or decentralised separation assurance responsibility. 
+Detection of future losses of airborne separation can be performed in Bluesky. Different strategies to [[resolve|RESO]] these airborne conflicts can be implemented. These strategies can originate from centralised or decentralised separation assurance responsibility. 
 
 It is possible to combine waypoints and conflict resolution in a single simulation. If possible, aircraft follow their flight plans. But if necessary, conflict resolution has more priority.
 
@@ -44,7 +44,7 @@ The results of the performance computations contain thrust limit settings, cross
 An internal open-source performance model is provided in Bluesky and holders of BADA-licences (Base of Aircraft Data) can also choose to use perfomance data from those models.
 
 ## Wind & weather
-Bluesky can simulate wind for the aircraft. A wind vector field can be designed such that threedimensional wind profiles can be computed at all locations in the simulation. Turbulence in flights may also be added. Aircraft counteract for any disruptions caused by the winds.
+Bluesky can simulate [[wind]] for the aircraft. A wind vector field can be designed such that threedimensional wind profiles can be computed at all locations in the simulation. Turbulence in flights may also be added. Aircraft counteract for any disruptions caused by the winds.
 
 ## Experiments
 Being a scientific ATM simulator, Bluesky is optimized for performing experiments and storing the results. 
@@ -56,6 +56,6 @@ A HUD can be displayed on the screen, showing situational awareness from the poi
 A variety of options is available for data logging in Bluesky. Instantaneous logs that save snapshots of the traffic situation every time, as well as event logs that may be used to save data for example at the end of flights, the start of conflicts and possible losses of separation.
 
 ### Experiment Regions
-Experiment regions can be defined in Bluesky, that allow the user to focus his/her research to all aircraft/events that occur within the region. Aircraft that leave those regions are deleted automatically. Regions can be threedimensional, having an upper and lower bound.
+[[Experiment regions|AREA]] can be defined in Bluesky, that allow the user to focus his/her research to all aircraft/events that occur within the region. Aircraft that leave those regions are deleted automatically. Regions can be threedimensional, having an upper and lower bound.
 
 [[Back to the homepage|Home]]
