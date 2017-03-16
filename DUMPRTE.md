@@ -7,7 +7,7 @@ Write the aircraft route into routelog.txt file inside output folder.
 
 **Arguments:**
 
-|Name|Type|Optional|Description
+|Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|txt|Yes|[[Aircraft id]]
 
