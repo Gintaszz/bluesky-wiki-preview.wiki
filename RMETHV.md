@@ -1,5 +1,5 @@
 # RMETHV: Rmethv
-Set resolution method to be used vertically on vertical speed
+Set resolution method to be used vertically on vertical speed (V/S)
 
 **Usage:**
 
