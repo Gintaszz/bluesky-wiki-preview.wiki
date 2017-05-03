@@ -40,7 +40,7 @@ This page gives a complete overview of the available commands in the following t
 | [[DEFWPT]]    | Define a waypoint only for this run
 | [[DEL]]       | Delete command
 | [[DELAY]]     | Delay a command by a specified time
-| [[DELRTE]]    | Delete the complete route/dest/orig 
+| [[DELRTE]]    | Delete the complete route/dest/orig
 | [[DELWPT]]    | Delete a waypoint from a route
 | [[DEST]]      | Set destination airport
 | [[DIRECT]]    | Go direct to specified waypoint in route
@@ -95,7 +95,7 @@ This page gives a complete overview of the available commands in the following t
 | [[SCHEDULE]]  | Define a time when a command is executed
 | [[SEED]]      | Set seed for all functions using a randomizer
 | SKYLOG        | SKYLOG data logging on
-| SNAPLOG       | SNAPLOG data logging on
+| [[SNAPLOG]]   | SNAPLOG data logging on
 | [[SPD]]       | Speed command
 | [[SSD]]       | Show conflict prevention display
 | [[SWRAD]]     | Switch on/off elements and background of map/radar view
