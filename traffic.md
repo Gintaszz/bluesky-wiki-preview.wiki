@@ -8,7 +8,7 @@ print traf.lat
 ```
 
 ## Traffic members
-The following data is available in the traffic object:
+The following data are available in the traffic object:
 
 **Basic aircraft information**
 
