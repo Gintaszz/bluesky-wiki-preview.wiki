@@ -36,7 +36,6 @@ This page gives a complete overview of the available commands in the following t
 | [[CIRCLE]]    | Define a circle-shaped area
 | [[CRE]]       | Create an aircraft
 | [[CRECONFS]]  | Create an aircraft that is in conflict with an existing aircraft
-| DATAFEED      | Select an ADS-B data source for traffic
 | [[DEFWPT]]    | Define a waypoint only for this run
 | [[DEL]]       | Delete command
 | [[DELAY]]     | Delay a command by a specified time
