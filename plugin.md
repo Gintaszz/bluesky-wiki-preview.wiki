@@ -1,6 +1,14 @@
 # Creating BlueSky plugins
 The easiest way to extend BlueSky is to create a self-contained plugin. In BlueSky, a plugin can add new commands to the [[command stack|Command Reference]], and has direct access to the [[Traffic]], [[Simulation]], [[Screen]], and [[Navdb]] simulation objects. In a plugin, you can also import the [[stack]] module to interact with the simulation by stacking commands, import [[settings]] to get access to application-wide settings (and add your own, plugin-specific settings), and import [[tools]] to get access to BlueSky tools such as aerodynamic functions, geographic functions, datalogging, networking, and more. The example below is also available in the `plugins` folder in the BlueSky distribution.
 
+To be able to use a plugin in BlueSky, put it in your `plugins` directory (in the bluesky root folder when you run BlueSky from source, or in `$home/bluesky/plugins` when you run a packaged version of BlueSky). On startup, BlueSky automatically detects the available plugins in this folder. You can enable a plugin from the BlueSky command line using the [[PLUGINS]] command. If you want to automatically load particular plugins on startup add the following to your bluesky settings file (settings.cfg, situated either in the bluesky root folder when you run from source, or in $home/bluesky):
+```python
+enabled_plugins = ['plugin1', 'plugin2', ..., 'pluginn']
+```
+Here, `pluginn` is the name you give your plugin.
+
+**BlueSky plugin example**
+
 ```python
 """ BlueSky plugin template. The text you put here will be visible
     in BlueSky as the description of your plugin. """
