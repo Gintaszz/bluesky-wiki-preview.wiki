@@ -1,6 +1,12 @@
 # PLUGINS: Plugins
 List all plugins, load a plugin, or remove a loaded plugin.
 
+BlueSky looks for plugins in the `plugins` directory (in the bluesky root folder when you run BlueSky from source, or in `$home/bluesky/plugins` when you run a packaged version of BlueSky). On startup, BlueSky automatically detects the available plugins in this folder. If you want to automatically load particular plugins on startup add the following to your bluesky settings file (`settings.cfg`, situated either in the bluesky root folder when you run from source, or in `$home/bluesky`):
+```python
+enabled_plugins = ['plugin1', 'plugin2', ..., 'pluginn']
+```
+Here, `pluginn` is the name you give your plugin.
+
 **Usage:**
 
     PLUGINS LIST or LOAD plugin or REMOVE plugin
