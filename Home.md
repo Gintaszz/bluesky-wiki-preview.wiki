@@ -16,7 +16,7 @@ This wiki provides (will provide) the documentation for installing, running, and
     * [[Tutorials]]
     * [[Troubleshooting]]
 * [[Programming BlueSky|Programming]]
-    * [[Examples]]
+    * [[Creating a BlueSky plugin|plugin]]
     * [[API Reference]]
         * [[The Traffic object|traffic]]
         * [[The Simulation object|simulation]]
