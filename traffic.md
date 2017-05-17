@@ -11,12 +11,14 @@ print traf.lat
 The following data is available in the traffic object:
 
 **Basic aircraft information**
+
 |Name|Unit|Description
 |----|------|-----------------
 id   |string| Aircraft callsign
 type |string| Aircaft type
 
 **Aircraft location and orientation**
+
 |Name|Unit|Description
 |----|----|-----------------
 lat|deg| Aircraft latitude
@@ -26,6 +28,7 @@ hdg|deg| Aircraft heading
 trk|deg| Aircraft track angle
 
 **Aircraft velocities**
+
 |Name|Unit|Description
 |----|----|-----------------
 tas    |m/s| Aircraft true airspeed
@@ -37,6 +40,7 @@ M      |-| Aircraft mach number
 vs     |m/s| Aircraft vertical speed
 
 **Atmospheric properties per aircraft**
+
 |Name|Unit|Description
 |----|----|-----------------
 p    |N/m2|Air pressure
@@ -45,6 +49,7 @@ Temp |K|Air temperature
 dtemp|K|Delta-t for non-ISA conditions
 
 **Aircraft autopilot settings**
+
 |Name|Unit|Description
 |----|----|-----------------
 aspd |m/s|Aircraft selected speed (CAS)
