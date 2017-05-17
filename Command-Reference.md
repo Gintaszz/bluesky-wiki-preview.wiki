@@ -75,6 +75,7 @@ This page gives a complete overview of the available commands in the following t
 | [[ORIG]]      | Set origin airport of aircraft
 | [[PAN]]       | Move view to a location
 | [[PCALL]]     | Call commands in another scenario file
+| [[PLUGINS]]   | List all plugins, load a plugin, or remove a loaded plugin.
 | [[POLY]]      | Define a polygon-shaped area
 | [[POLYALT]]   | Define a polygon-shaped area in 3D
 | [[POS]]       | Get info on aircraft
