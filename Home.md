@@ -21,6 +21,8 @@ This wiki provides (will provide) the documentation for installing, running, and
         * [[The Traffic object|traffic]]
         * [[The Simulation object|simulation]]
         * [[The Navdb object|navdb]]
+        * [[The Screen object|screen]]
         * [[The Stack module|stack]]
         * [[The settings module|settings]]
+        * [[BlueSky tools|tools]]
 * [[Projects that use(d) BlueSky|Projects]]
