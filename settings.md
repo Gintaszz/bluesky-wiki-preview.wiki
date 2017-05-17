@@ -1,11 +1,11 @@
 # The settings module
 All global settings in BlueSky are stored in the settings module. They are constructed at startup from the `settings.cfg` file in your bluesky root folder (when you are running the source code), or in the bluesky folder in your home directory (when you are running the packaged version of BlueSky).
 
-To ensure that configuration variables are present in the settings module, even if they are not defined in your `settings.cfg`, you should provide a default value for your variable using the `set_variable_defaults` function, see below.
+To ensure that configuration variables are present in the settings module, even if they are not defined in your `settings.cfg`, you should provide a default value for your variable using the `set_variable_defaults()` function, see below.
 
 ## Settings functions:
 
-### set_variable_defaults
+### set_variable_defaults()
 Call this function at the top of your module or plugin, right after the `import` statements, to provide default values for the configuration variables you expect in the settings module.
 
 ** Example: **
