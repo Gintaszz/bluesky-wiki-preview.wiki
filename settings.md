@@ -8,7 +8,7 @@ To ensure that configuration variables are present in the settings module, even 
 ### set_variable_defaults()
 Call this function at the top of your module or plugin, right after the `import` statements, to provide default values for the configuration variables you expect in the settings module.
 
-** Example: **
+**Example:**
 
 ```python
 from bluesky import settings
