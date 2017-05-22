@@ -18,7 +18,7 @@ BlueSky plugins are basically plain python modules, which have at least an `init
 from bluesky import stack  #, settings, navdb, traf, sim, scr, tools
 ```
 
-Here, the docstring should be used to describe your plugin. From BlueSky, you can import the [[navdb|Navdb]], [[traf|Traffic]], and [[sim|Simulation]] objects as inputs, [[stack]] and [[scr|Screen]] as outputs, the [[settings]] module, and the [[tools]] module.
+Here, the docstring should be used to describe your plugin. From BlueSky, you can import the [[navdb|Navdb]], [[traf|Traffic]], and [[sim|Simulation]] objects as inputs, [[stack]] and [[scr|Screen]] as outputs. You can import the [[settings]] module to get access to the global BlueSky settings, and to specify default values for configuration parameters of your plugin that you want stored in the central `settings.cfg` file. The [[tools]] module provides access to BlueSky functions and constants for aerodynamic calculations, geographic calculations, network access, and data logging.
 
 ### Initialization of your plugin
 BlueSky recognises a python script as a plugin if it contains an `init_plugin()` funtion, which defines a configuration dict and a stack function dict, and returns those two when it is called.
