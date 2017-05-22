@@ -6,10 +6,10 @@ To be able to use a plugin in BlueSky, put it in your `plugins` directory (in th
 ```python
 enabled_plugins = ['plugin1', 'plugin2', ..., 'pluginn']
 ```
-Here, `'pluginn'` is the name you give your plugin.
+Here, `'pluginn'` is the name you give your plugin. These names are not case-sensitive.
 
 ## Creating plugins
-BlueSky plugins are basically plain python modules, which have at least an `init_plugin()` function that, in addition to your own plugin initialization, defines and returns two specific plugin configuration dicts. In addition, BlueSky can use the modules' docstring as a description text of the plugin in the BlueSky interface. Together with any other imports you may have, the first couple of lines of your plugin will look like this:
+BlueSky plugins are basically plain python modules, which have at least an `init_plugin()` function that, in addition to your own plugin initialization, defines and returns two specific plugin configuration dicts. In addition, BlueSky can use the docstring of the module as a description text of the plugin in the BlueSky interface. Together with any other imports you may have, the first couple of lines of your plugin will look like this:
 
 ```python
 """ BlueSky plugin template. The text you put here will be visible
