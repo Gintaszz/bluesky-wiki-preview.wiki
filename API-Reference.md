@@ -3,5 +3,5 @@
 * [[The Navdb object|navdb]]
 * [[The Screen object|screen]]
 * [[The Stack module|stack]]
-* [[The settings module|
+* [[The settings module|settings]]
 * [[BlueSky tools|tools]]
