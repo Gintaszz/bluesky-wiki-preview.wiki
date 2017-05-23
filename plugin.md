@@ -64,7 +64,7 @@ The second dict is used to add your own functions to the [[stack]]. Stack functi
             # A short usage string. This will be printed if you type HELP <name> in the BlueSky console
             'MYFUN ON/OFF',
 
-            # A list of the argument types your function accepts. For a description of this, see ...
+            # A list of the argument types your function accepts.
             '[onoff]',
 
             # The name of your function in this plugin
@@ -75,7 +75,7 @@ The second dict is used to add your own functions to the [[stack]]. Stack functi
     }
 ```
 
-In the stack function dict, the _key_ corresponds to the command name, and the _value_ is a list containing
+In the stack function dict, the _key_ corresponds to the command name, and the _value_ is a list containing:
 
 - A short usage string.
 - A list of argument types that your function accepts (see [[stack]] documentation for more information).
