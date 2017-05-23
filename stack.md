@@ -65,7 +65,8 @@ class AutoPilot:
 
 autopilot = AutoPilot()
 
-# And then connect to the stack as in the above example, passing autopilot.select_altitude as target function.
+# And then connect to the stack as in the above example,
+# passing autopilot.select_altitude as target function.
 ```
 
 ### HELP_TEXT:
