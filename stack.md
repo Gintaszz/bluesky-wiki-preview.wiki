@@ -50,6 +50,24 @@ time|Time in seconds (float)|Parses time. Accepts seconds, or time notation (12:
 
 If you need to parse an argument whose type is not listed here, either use the `'txt'` type and parse it yourself, or propose a new argument type for the stack.
 
+### FUNCTION_REFERENCE:
+A reference to the function that should be called as a result of the stacked command. This can a top-level function of a module, but also a member function of an object. Remember that in python, functions are also objects, and can be passed around just like regular objects, so in the above `ALT` example, the following would work:
+
+```python
+class AutoPilot:
+   # A lot of initialization and data here
+
+   # The alt function
+   def select_altitude(self, idx, alt, vspd=None):
+      self.selalt[idx] = alt
+      if vspd is not None:
+         self.selvs[idx]  = vspd
+
+autopilot = AutoPilot()
+
+# And then connect to the stack as in the above example, passing autopilot.select_altitude as target function.
+```
+
 ### HELP_TEXT:
 This is a more elaborate help text to the function.
 
