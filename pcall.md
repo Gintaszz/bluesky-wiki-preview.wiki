@@ -14,7 +14,7 @@ Reserved words are ABS(default) and REL for time control. By default, the timest
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 |filename|string|yes|Name of the scenario data file.
-|args|string|yes|Number of arguments, will substitute %0 %1 %2 etc wherever used in called scenario file
+|args|string|yes|Number of arguments, will substitute %0  %1  %2 etc wherever used in called scenario file
 |REL/ABS |string|no|Enable relative or absolute (the default) timestamps.
 
 [[Back to command reference.|Command Reference]]
