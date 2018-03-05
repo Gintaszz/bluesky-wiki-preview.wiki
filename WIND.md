@@ -1,13 +1,11 @@
 # WIND: wind
-Define wind at a specified position (and optionally at altitude). The result are wind speed [kts] and direction [deg].
+Define a wind vector (or a profile) at a specified position (and optionally at altitude). At one lat/lon position different wind vectors can be defined at different altitudes, will be interpolated with the inverse distance
 
 **Usage:**
 
     WIND lat,lon,alt/*,dir,spd,[alt,dir,spd,alt,...]
 
 **Arguments:**
-At one positions different wind vectors can be defined at different altitudes, will be interpolated with inverse distance
-
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 lat|float|Yes|[[Latitude|Coordinates]]
