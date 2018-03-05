@@ -107,7 +107,7 @@ This page gives a complete overview of the available commands in the following t
 | [[TRAIL]]     | Toggle aircraft trails on/off
 | [[VNAV]]      | Switch on/off VNAV mode, the vertical FMS mode
 | [[VS]]        | Vertical speed command
-| WIND          | Define a wind vector as part of the 2D or 3D wind field
+| [[WIND]]      | Define a wind vector as part of the 2D or 3D wind field
 | [[ZONEDH]]    | Set half of the vertical protected zone dimensions in ft
 | [[ZONER]]     | Set the radius of the horizontal protected zone dimensions in nm
 | [[ZOOM]]      | Zoom display in/out, you can also use +++ or -----
