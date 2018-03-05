@@ -7,7 +7,7 @@ Scenario files are text files with the extension .scn. They contain commands wit
 
 By default a number of commands are not recorded ([PAN],[ZOOM],[HOLD],[POS],[INSEDIT],[SAVEIC], [QUIT]). With SAVEIC EXCEPT NONE this list is erased (except for bare minimum INSEDIT and SAVEIC).
 
-The [PCALL] command is also not recorded itself, but all commands from the called file(s) will be recorded as well
+The [[PCALL]] command is also not recorded itself, but all commands from the called file(s) will be recorded as well
 
 **Usage:**
 
