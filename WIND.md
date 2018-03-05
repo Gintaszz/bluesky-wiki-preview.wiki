@@ -6,6 +6,7 @@ Define a wind vector (or a profile) at a specified position (and optionally at a
     WIND lat,lon,alt/*,dir,spd,[alt,dir,spd,alt,...]
 
 **Arguments:**
+
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 lat|float|Yes|[[Latitude|Coordinates]]
