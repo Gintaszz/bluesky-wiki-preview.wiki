@@ -1,4 +1,4 @@
-# SAVEIC: Save initial condition
+# SAVEIC: Save initial condition and start recording a scenario file
 Save the current state of the simulator in a scenario file and start recording from now on. Timestamps in the recorded scenario file will be relative to the time of the SAVEIC command. This allows the BlueSky console to be used as a scenario editor.
 
 Scenario files are text files with the extension .scn. They contain commands with a [[time|Entertime]] stamp, e.g:
