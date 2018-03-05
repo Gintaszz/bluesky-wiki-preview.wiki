@@ -1,11 +1,13 @@
 # SAVEIC: Save initial condition
 Save the current state of the simulator in a scenario file and start recording from now on. Times in recorded file will be relative to the time of the SAVEIC command.
 
-Scenario files are text files with the extension .scn. They contain commands with a [time|Entertime] stamp, e.g:
+Scenario files are text files with the extension .scn. They contain commands with a [[time|Entertime]] stamp, e.g:
 
 00:00:00.00>KL204 HDG 270
 
-By default a number of commands are not recorded ([PAN],[ZOOM],[HOLD],[POS],[INSEDIT],[SAVEIC], [QUIT]). With SAVEIC EXCEPT NONE this list is erased (except for bare minimum INSEDIT and SAVEIC).
+The recorded scenario file can be played with the [[IC]] command. and agina cumulatively edited and recorded if necessary.
+
+By default a number of commands are not recorded ([[PAN]],[[ZOOM]],[[HOLD]],[[POS]],[[INSEDIT]],[[SAVEIC]], [[QUIT]]). With SAVEIC EXCEPT NONE this list is erased (except for bare minimum INSEDIT and SAVEIC).
 
 The [[PCALL]] command is also not recorded itself, but all commands from the called file(s) will be recorded as well
 
