@@ -6,6 +6,10 @@ Install Python from [Python.org](https://www.python.org/downloads/). In the Wind
 
     pip install pyqt numpy scipy matplotlib pyopengl-accelerate msgpack zmq pygame
 
+In Microsoft Windows you can also right-click and select Run as Administrator the supplied file: 
+
+    install-required-modules-windows-run-as-administrator.bat
+
 ## Installation instructions for Windows, Linux and MacOS: Anaconda
 Another way to start using the BlueSky source code is to install a Python distribution such as [Anaconda](https://www.continuum.io/downloads). BlueSky runs both in Python 3. For the Windows and Linux versions of Anaconda you also have to choose between 64-bits and 32-bits, 64-bits is recommended. Anaconda also provides a stripped-down version of their distribution (Miniconda), which only installs python and the conda installation tool. You can also use miniconda, but this requires manual installation of more dependencies. As such, using the full distribution of Anaconda is recommended. The default destination for Anaconda is in your home directory, which also works fine for BlueSky.
 
