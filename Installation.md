@@ -6,7 +6,7 @@ Install Python from [Python.org](https://www.python.org/downloads/). In the Wind
 
     pip install pyqt numpy scipy matplotlib pyopengl-accelerate msgpack zmq pygame
 
-In Microsoft Windows you can also right-click and select Run as Administrator for the supplied file: 
+In Microsoft Windows you can also right-click and select "Run as Administrator" for the supplied file: 
 
     install-required-modules-windows-run-as-administrator.bat
 
