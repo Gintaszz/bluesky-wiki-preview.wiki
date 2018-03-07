@@ -11,7 +11,7 @@ The issued command can be any command for any a/c id. It could even be another A
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid|txt|Yes|Aircraft id
+acid|txt|Yes|[[Aircraft id|Aircraft-ID]]
 alt|float|Yes|[[Altitude]]
 cmdtxt|string|Yes|Full command line to be issued when condition is met 
 
