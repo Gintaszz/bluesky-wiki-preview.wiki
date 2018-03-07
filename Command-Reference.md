@@ -29,6 +29,8 @@ This page gives a complete overview of the available commands in the following t
 | [[AREA]]      | Define experiment area
 | [[ASAS]]      | Airborne Separation Assurance System switch
 | [[AT]]        | Edit, delete or show constraints at a waypoint
+| [[ATALT]]     | When an aircraft reaches a given altitude, execute the given command
+| [[ATSPD]]     | When an aircraft reaches a given speed (CAS), execute the given command
 | [[BATCH]]     | Start a scenario file as batch simulation
 | [[BENCHMARK]] | Run benchmark
 | [[BOX]]       | Define a box-shaped area
