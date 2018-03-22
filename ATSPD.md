@@ -1,4 +1,4 @@
-# ATSPD: acid AT spd give a command
+# ATSPD: acid ATSPD spd give a command
 When an aircraft reaches a given speed, execute the given command. reaching the speed is detected by a sign change of the difference between current value and target value of the condition
 
 The issued command can be any command for any a/c id. It could even be another ATSPD command which will only be active after reaching this speed.
