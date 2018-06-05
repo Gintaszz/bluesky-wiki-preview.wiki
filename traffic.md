@@ -3,7 +3,7 @@ In BlueSky, the traffic object contains all of the data related to the actual si
 
 There are traf.ntraf aircraft. For given aircraft id, the index can be found with the function: traf.id2idx(txt).
 
-Part of this traffic object are also system simulation like the airborne separation assurance system (ASAS, in traf.asas), the autopilot (in traf.ap) and the flight management system (FMS, in traf.ap.route and traf.actwp for the active waypoint data).
+Part of this traffic object are also system simulations like the airborne separation assurance system (ASAS, in traf.asas), the autopilot (in traf.ap) and the flight management system (FMS, in traf.ap.route and traf.actwp for the active waypoint data).
 
 The traffic object is accessible as a top-level import from bluesky:
 
