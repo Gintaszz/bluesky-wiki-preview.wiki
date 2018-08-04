@@ -1,5 +1,5 @@
 # The Traffic object
-In BlueSky, the traffic object contains all of the data related to the actual simulation of the traffic. Thess data can be aircraft-related (e.g., aircraft positions, velocities, etc.), but also other simulated aspects affecting the aircraft such as weather (a wind model, turbulence). In BlueSky, the traffic as whole is an object, but the properties are represented by numpy vectors to allow vectorizing. To find out more about this, look [[here|vecvsobj]]. 
+In BlueSky, the traffic object contains all of the data related to the actual simulation of the traffic. This data can be aircraft-related (e.g., aircraft positions, velocities, etc.), but also other simulated aspects affecting the aircraft such as weather (a wind model, turbulence). In BlueSky, the traffic as whole is an object, but the properties are represented by numpy vectors to allow vectorizing. To find out more about this, look [[here|vecvsobj]]. 
 
 There are traf.ntraf aircraft. For given aircraft id, the index can be found with the function: traf.id2idx(txt).
 
