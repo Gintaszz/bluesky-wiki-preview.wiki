@@ -37,4 +37,4 @@ For instance,
 
 opens the following window:
 
-![DOC_addwpt](doc_addwpt)
+![DOC_addwpt](doc_addwpt.png)
