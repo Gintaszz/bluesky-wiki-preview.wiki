@@ -14,3 +14,5 @@ For instance, "HELP ADDWPT" provides the following information:
 > Add a waypoint to route of aircraft (FMS)
 
 The first line indicates how you should type in the command. The second line gives a description of the command. 
+
+You could also access a PDF file containing all BlueSky commands, their description, and required and optional arguments using "HELP PDF".
