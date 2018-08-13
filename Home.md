@@ -14,7 +14,6 @@ This wiki provides the documentation for installing, running, and modifying Blue
     * [[Batch Simulation]]
     * [[Network Communication]]
     * [[Command Reference]]
-    * [[Tutorials]]
     * [[Troubleshooting]]
 * [[Programming BlueSky|Programming]]
     * [[Creating a BlueSky plugin|plugin]]
