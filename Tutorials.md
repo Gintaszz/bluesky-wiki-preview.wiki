@@ -1,4 +1,4 @@
-These tutorials will help you understand the use of Bluesky.
+These tutorials will help you understand the use of Bluesky. For a short introduction, see the [[quick walkthrough]].
 
 # Using Bluesky for the first time
 * [[Starting Bluesky]]
