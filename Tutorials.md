@@ -1,8 +1,8 @@
-These tutorials will help you understand the use of Bluesky. For a short introduction, see the [[quick walkthrough]].
+These tutorials will help you understand the use of BlueSky. For a short introduction, see the [[quick walkthrough]].
 
-# Using Bluesky for the first time
-* [[Starting Bluesky]]
-* [[The Bluesky Interface]]
+# Using BlueSky for the first time
+* [[Starting BlueSky]]
+* [[The BlueSky Interface]]
 * [[Aircraft settings]]
 
 # Basic usage
