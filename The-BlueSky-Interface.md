@@ -15,4 +15,4 @@ These buttons give you quick access to some commands. This consists of three tab
 ### Simulation State (green)
 The states of 8 general simulation parameters are displayed here. On the left is the current simulation time: t.
 ### Camera Controls (magenta) 
-Six buttons can be used to have the camera in the main mapview move west, east, north, south or to zoom in or out.
+Six buttons can be used to have the camera in the main mapview move west, east, north, south or to zoom in or out. You can try the use of these buttons now.
