@@ -17,3 +17,4 @@ Start BlueSky by running BlueSky.py as a Python file. BlueSky tries to open the 
 > Default UI version: 
 > 
 
+Make a choice for the standard GUI for BlueSky. If your PC supports OpenGL 3.3, the QtGL is preferred.
