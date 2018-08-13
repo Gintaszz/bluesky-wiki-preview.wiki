@@ -3,9 +3,9 @@ These tutorials will help you understand the use of BlueSky. For a short introdu
 # Using BlueSky for the first time
 * [[Starting BlueSky]]
 * [[The BlueSky Interface]]
-* [[Aircraft settings]]
 
 # Basic usage
+* [[Aircraft settings]]
 * [[Sim commands]]
 * [[Scenario files]]
 * [[Editing flight plans]]
