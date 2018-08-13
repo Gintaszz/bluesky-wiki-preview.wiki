@@ -39,3 +39,14 @@ pauses the running simulation. This command can be also run from the Simulation 
 
 starts/continues the simulation after it has been paused. This command can be also run from the Simulation Controls ([[The BlueSky Interface]]). 
 
+# Fast Forward
+
+    FF [timeinsec]
+
+fast forwards the simulation. 
+
+    FF 10 
+
+fast forwards the simulation for 10 seconds.
+
+
