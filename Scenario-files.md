@@ -1,0 +1,37 @@
+In this tutorial we will introduce scenario files, which can be used to run a simulation repeatedly.
+
+# Typing a scenario file
+Let's say that we designed a set of commands that construct a traffic situation that we want to run multiple times, to test its performance under different circumstances:
+
+    CRE KL001, F27, 51.890958,5.177844, 300, FL100, 170
+    TRAILS ON
+    ADDWPT KL001 FLYOVER
+    ADDWPT KL001 WOODY
+    ADDWPT KL001 RIVER
+    FF
+
+The resulting flight plan for this set of commands looks like the following:
+
+IMAGE
+
+If we would have to enter these commands every time in the Command Line, this could be a huge effort - specifically for larger sets. We can streamline this process by making use of scenario files.
+
+A scenario file is a text file with the extension **.scn**. They are stored in the folder bluesky/scenario. Along with your copy of BlueSky came a collection of various scenario files, which are already present. You can edit these files with any available text editor, such as notepad.
+
+In a scenario file, each text line corresponds to an entry in the Command Line, preceded by a time stamp, when it should be executed. In our case, since we do all route planning at the start, the time stamp is "0:00:00.00>" - note the precence of the > sign. But let's say that we only want to start the fast-time simulations after 5 seconds, we could change the time stamp for this command, to be "0:00:05.00>". 
+
+Note that, similar to python programming, it is possible to add comment lines, which are not interpreted by bluesky. We can do this by starting the line with the # sign.
+
+Including two comments, our scenario file could look like this:
+
+    # SCN file to create a KL001 aircraft fying over checkpoint woody
+    0:00:00.00>CRE KL001, B737, 51.890958,5.177844, 300, FL100, 170
+    0:00:00.00>TRAILS ON
+    0:00:00.00>ADDWPT KL001 FLYOVER
+    0:00:00.00>ADDWPT KL001 WOODY
+    0:00:00.00>ADDWPT KL001 RIVER
+    # Start fast forward after five seconds of normal flight.
+    0:00:05.00>FF
+
+Let's save the scenario with the name woody.scn.
+
