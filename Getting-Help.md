@@ -4,4 +4,4 @@ If you would like to get information about some specific commands or just need h
 
 This will provide you with more information on how to get the help you need:
 
-![help_command](images/bluesky_help_output.png
+![help_output](images/bluesky_help_output.png)
