@@ -2,6 +2,7 @@ If you would like to get information about some specific commands or just need h
 
     HELP 
 or 
+    
     help
 
 in the command line:
@@ -14,7 +15,9 @@ This will provide you with more information on how to get the help you need:
 
 
 For instance,
+    
     HELP ADDWPT
+
 provides the following information:
 
 > ADDWPT acid,(wpname/lat,lon/FLYBY/FLYOVER/ TAKEOFF,APT/RWY),[alt,spd,afterwp]
@@ -23,5 +26,6 @@ provides the following information:
 
 The first line indicates how you should type in the command. The second line gives a description of the command. 
 
-You could also access a PDF file containing all BlueSky commands, their description, and required and optional arguments using 
+You could also access a PDF file containing all BlueSky commands, their description, and required and optional arguments using
+ 
     HELP PDF
