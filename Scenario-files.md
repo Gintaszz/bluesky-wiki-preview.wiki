@@ -35,3 +35,5 @@ Including two comments, our scenario file could look like this:
 
 Let's save the scenario with the name woody.scn.
 
+# Opening scenario files
+
