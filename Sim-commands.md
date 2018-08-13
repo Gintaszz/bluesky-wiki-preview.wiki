@@ -43,7 +43,7 @@ starts/continues the simulation after it has been paused. This command can be al
 
     FF [timeinsec]
 
-fast forwards the simulation. 
+fast forwards the simulation. You can observe it in the Simulation State panel ([[The BlueSky Interface]]).
 
     FF 10 
 
