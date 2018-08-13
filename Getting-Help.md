@@ -10,5 +10,4 @@ For instance, "HELP CRE" provides the following information:
 
 
 > CRE acid,type,lat,lon,hdg,alt,spd
->
 > Create an aircraft
