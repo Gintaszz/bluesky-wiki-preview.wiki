@@ -6,8 +6,11 @@ This will provide you with more information on how to get the help you need:
 
 ![help_output](images/bluesky_help_output.png)
 
-For instance, "HELP CRE" provides the following information:
 
-> CRE acid,type,lat,lon,hdg,alt,spd
+For instance, "HELP ADDWPT" provides the following information:
+
+> ADDWPT acid,(wpname/lat,lon/FLYBY/FLYOVER/ TAKEOFF,APT/RWY),[alt,spd,afterwp]
 >
-> Create an aircraft
+> Add a waypoint to route of aircraft (FMS)
+
+The first line indicates how you should type in the command. The second line gives a description of the command. 
