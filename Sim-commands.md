@@ -1,6 +1,6 @@
 This page outlines the commands used for simulation control.
 
-# Initial condition
+# Initial Condition
 
     IC [IC/filename]
 
@@ -19,8 +19,23 @@ reopens the last used scenario file. This resets the simulation by deleting the 
 
     IC TEST
 
-opens the scenario file with the indicated name - _TEST.scn_. This command is case sensitive, _test_ is not the same as _TEST_. If another simulation was running prior to _IC_ command, it will be reset. 
+opens the scenario file with the indicated name - _TEST.scn_. This command is case sensitive, _test_ is not the same as _TEST_. If another simulation was running prior to **IC** command, it will be reset. 
 
     IC 
 
 followed by _Enter_ opens the _scenario_ folder, where you can select a scenario file. 
+
+You can also run **IC** command from the Simulation Controls ([[The BlueSky Interface]]), which allows to open the _scenario_ folder. 
+
+# Pause Simulation
+
+    HOLD 
+
+pauses the running simulation. This command can be also run from the Simulation Controls ([[The BlueSky Interface]]). 
+
+# Run Simulation
+
+    OP 
+
+starts/continues the simulation after it has been paused. This command can be also run from the Simulation Controls ([[The BlueSky Interface]]). 
+
