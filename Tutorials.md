@@ -1,6 +1,13 @@
-Here you can find a list of tutorials for using BlueSky in several categories.
+These tutorials will help you understand the use of Bluesky.
+
+# Using Bluesky for the first time
+* [[Starting Bluesky]]
+* [[The Bluesky Interface]]
+* [[Aircraft settings]]
 
 # Basic usage
+* [[Sim commands]]
+* [[Scenario files]]
 * [[Editing flight plans]]
 
 # Batch simulation
