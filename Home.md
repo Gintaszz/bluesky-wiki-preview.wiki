@@ -7,6 +7,7 @@ This wiki provides the documentation for installing, running, and modifying Blue
 ## Table of Contents
 * [[Introduction]]
 * [[Installation]]
+* [[Tutorials]]
 * [[Running BlueSky]]
     * [[Basic Operation]]
     * [[Data Logging]]
