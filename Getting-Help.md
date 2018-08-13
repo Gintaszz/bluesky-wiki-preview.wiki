@@ -1,12 +1,10 @@
-If you would like to get information about some specific commands or just need help, type 
+If you would like to get information about some specific commands or just need help, type in the command line
 
     HELP 
 or 
     
     help
 
-in the command line:
- 
 ![help_command](images/bluesky_help_command.png)
 
 This will provide you with more information on how to get the help you need:
