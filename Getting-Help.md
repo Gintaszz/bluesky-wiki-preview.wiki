@@ -17,4 +17,6 @@ The first line indicates how you should type in the command. The second line giv
 
 You could also access a PDF file containing all BlueSky commands, their description, and required and optional arguments using "HELP PDF".
 
+``
 `Some code`
+``
