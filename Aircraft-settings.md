@@ -61,4 +61,23 @@ We can delete an aircraft from the simulation with the [[DEL]] command. Let's re
 
 Only the first aircraft, KL001, should be flying now.
 
-# 
+# Changing aircraft parameters
+
+KL001 has covered some distance since we started the tutorial. Let us check at what location it is now. For this, we can use the [[POS]] command:
+
+    POS KL001
+
+We see that the information about the current state of KL001 is displayed in the Text Output. Let's change this:
+
+    MOVE KL001 53 3
+
+The aircraft now gets transported to the north. If we use POS KL001 again, we see that other parameters such as the flight level are not changed. Note that if we use:
+
+    HELP MOVE
+
+We see that for MOVE we can also enter the desired altitude, heading, speed and vertical speed - if we want to. But what if we only wanted to change the altitude?
+
+    MOVE KL001 KL001 FL300
+
+This command will move the aircraft to the position, where lat-lon is defined by the position of KL001. This is similar to the syntax for creating aircraft at a specific location. The altitude, then, we define with FL300.
+
