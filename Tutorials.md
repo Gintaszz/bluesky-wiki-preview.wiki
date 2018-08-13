@@ -3,6 +3,7 @@ These tutorials will help you understand the use of BlueSky. For a short introdu
 # Using BlueSky for the first time
 * [[Starting BlueSky]]
 * [[The BlueSky Interface]]
+* [[Getting Help]]
 
 # Basic usage
 * [[Aircraft settings]]
