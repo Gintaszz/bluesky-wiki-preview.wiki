@@ -18,3 +18,9 @@ Start BlueSky by running BlueSky.py as a Python file. BlueSky tries to open the 
 > 
 
 Make a choice for the standard GUI for BlueSky. If your PC supports OpenGL 3.3, the QtGL is preferred.
+
+After you make a choice for the GUI, a settings.cfg file is created automatically. This can take a minute or so. You can see the progress printed on the screen. The next time that you start BlueSky, this is not necessary anymore. 
+
+
+
+![Main](images/bluesky_main.png)
