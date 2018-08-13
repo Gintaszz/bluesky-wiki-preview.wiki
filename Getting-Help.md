@@ -1,9 +1,6 @@
 If you would like to get information about some specific commands or just need help, type in the command line
 
     HELP 
-or 
-    
-    help
 
 ![help_command](images/bluesky_help_command.png)
 
