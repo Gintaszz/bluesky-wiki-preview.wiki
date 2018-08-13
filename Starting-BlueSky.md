@@ -21,6 +21,6 @@ Make a choice for the standard GUI for BlueSky. If your PC supports OpenGL 3.3, 
 
 After you make a choice for the GUI, a settings.cfg file is created automatically. This can take a minute or so. You can see the progress printed on the screen. The next time that you start BlueSky, this is not necessary anymore. 
 
-
+Note: if you prefer to run the other GUI, regardless of your settings.cfg file, you can also run BlueSky_pygame.py or BlueSky_qtgl.py. 
 
 ![Main](images/bluesky_main.png)
