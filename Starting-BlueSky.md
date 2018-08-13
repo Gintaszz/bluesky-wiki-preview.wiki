@@ -24,3 +24,11 @@ After you make a choice for the GUI, a settings.cfg file is created automaticall
 Note: if you prefer to run the other GUI, regardless of your settings.cfg file, you can also run BlueSky_pygame.py or BlueSky_qtgl.py. 
 
 ![Main](images/bluesky_main.png)
+
+If you use QtGl, BlueSky will start and look similar to the image above. The BlueSky interface consists of several elements: 
+* Main mapview (yellow)
+* Command line (red)
+* Text Output (cyan)
+* Simulation Controls (blue)
+* Simulation State (green)
+* Camera Controls (magenta) 
