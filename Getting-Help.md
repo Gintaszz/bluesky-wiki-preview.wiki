@@ -8,6 +8,6 @@ This will provide you with more information on how to get the help you need:
 
 For instance, "HELP CRE" provides the following information:
 
-`HELP CRE`
-`CRE acid,type,lat,lon,hdg,alt,spd`
-`Create an aircraft`
+> `HELP CRE`
+> `CRE acid,type,lat,lon,hdg,alt,spd`
+> `Create an aircraft`
