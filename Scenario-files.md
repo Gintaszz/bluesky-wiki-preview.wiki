@@ -36,4 +36,13 @@ Including two comments, our scenario file could look like this:
 Let's save the scenario with the name woody.scn.
 
 # Opening scenario files
+We can open our scenario with the command [[IC]].
 
+    IC WOODY
+
+This command will tell bluesky to open the scenario woody.scn. Let's type it, and observe the experiment.
+We can use IC WOODY several times, and the scenario will every time be reloaded and performed from the start. If we would like, we could also use the following command to reload:
+
+    IC IC
+
+This command will reload the last used scenario file - even across multiple instances of BlueSky. So if we shut down the version of BlueSky and we start it again, IC IC will immediately open our woody.scn file.
