@@ -28,4 +28,4 @@ The result of this command is to build our aircraft. We will see a green pointer
 
 ![Create](images/bluesky_create_aircraft_output.png)
 
-Now, we also see that the simulation time starts running (parameter **t** in the 
+Now, we also see that the simulation time starts running (parameter **t** in the Simulation State view). 
