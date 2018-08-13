@@ -10,6 +10,7 @@ We see the result in the Text Output:
 This means that we need to supply 7 arguments in addition to CRE, if we want to create an aircraft. These are the aircraft identifier string, type, coordinates and speed vector. (Find more information about [[CRE]] here.) 
 
 Let's create an aircraft, flying above the North Sea, to the south. We enter in the Command Line:
+
     CRE KL001 B737 52 3 180 FL100 300
 
 ![Create](images/bluesky_create_aircraft.png)
