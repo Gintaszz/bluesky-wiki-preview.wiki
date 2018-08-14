@@ -35,4 +35,4 @@ If you use BADA: make sure that the line 'perf_path_bada' contains the path to t
 
 The remainder of the parameters in settings.cfg will be explained in more detail in upcoming tutorials.
 
-Next: [[The BlueSky Interface]]
+Next tutorial: [[The BlueSky Interface]]
