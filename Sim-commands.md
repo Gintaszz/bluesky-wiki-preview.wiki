@@ -108,7 +108,7 @@ to set it equal to the time on your computer or
 
 to set it equal to UTC time. 
 
-![TimeUTC](time_utc)
+![TimeUTC](time_utc.png)
 
 It is also possible to set the simulated clock time back to be equal to the simulation time by typing in 
 
