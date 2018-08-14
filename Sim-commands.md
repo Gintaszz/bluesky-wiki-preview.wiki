@@ -1,4 +1,6 @@
-Let's look at the commands that you can use to control your simulations. We will cover the commands that let you pause, start, reset, fast forward and stop your simulations. Furthermore, we will look at how to set the simulated clock time and simulation time step. 
+Let's look at the commands that you can use to control your simulations. 
+
+We will cover the commands that allow you to pause, start, reset, fast forward and stop your simulations. Furthermore, we will look at how to set the simulated (clock) time and simulation time step. 
 
 First run the BlueSky. Notice the values of the parameters in the Simulation State panel.
 
@@ -26,9 +28,10 @@ You should see a newly created aircraft as shown in the figure below.
 
 Notice how the simulation time **t** and the clock time **UTC** started increasing. This indicates that your simulation is running. Additionally, you can see that **Mode** has changed to _Operate_. 
 
+
 Now let's explore the commands you can use to control your simulation.  
 
-First let your simulation run for 10 seconds. Then type HOLD in the command line. Notice how the simulation time **t** and the clock time **UTC** have stopped and the simulation **Mode** has changed to _Hold_. You have pause your simulation :smiley:
+First let your simulation run for 10 seconds. Then type HOLD in the command line. Notice how the simulation time **t** and the clock time **UTC** have stopped and the simulation **Mode** has changed to _Hold_. You have paused your simulation :smiley:
 
 Alternatively, you can pause your simulation by pressing the Hold button in the Simulation Controls panel.
 
@@ -36,9 +39,15 @@ Alternatively, you can pause your simulation by pressing the Hold button in the 
 
 After some time your simulation has being paused, you probably would like to continue it. Type OP in the command line or press button **Op** in the Simulation Controls panel. Notice how the simulation time **t** and the clock time **UTC** started increasing and the simulation **Mode** has changed to _Operate_.
 
-While it is a lot of fun to observe your simulation running in the real time :grinning:, you might get a bit tired while waiting for your 2 hour simulation to finally finished :sleeping:. Luckily you have an option to fast-forward your simulation. 
+While it is a lot of fun to observe your simulation running in the real time :grinning:, you might get a bit tired while waiting for your 2 hour simulation to finally get finished :sleeping:. Luckily you can fast-forward your simulation. 
 
-# Fast Forward Simulati
+Similar to the previously discussed commands, you can fast-forward your simulation by typing FF in the command line or by pressing the **Fast** button in the Simulation Controls panel. 
+
+Keep in mind that you can fast-forward only a running simulation. Therefore, if your simulation is paused and you would like to fast-forward it, first restart it with Op command/button and then fast-forward it.   
+
+You can verify that you fast-forward your simulation by checking the **Speed** parameter in the Simulation State panel and by noticing how fast your aircraft left the visible part of the map :airplane:.   
+
+![FastForward](fast_forward.png)
 
     FF [timeinsec]
 
