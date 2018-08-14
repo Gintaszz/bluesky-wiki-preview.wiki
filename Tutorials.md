@@ -5,7 +5,7 @@ These tutorials will help you understand the use of BlueSky. For a short introdu
 * [[The BlueSky Interface]]
 * [[Getting Help]]
 
-# Basic usage
+# The Command Line
 * [[Aircraft settings]]
 * [[Navigation Commands]]
 * [[Sim commands]]
