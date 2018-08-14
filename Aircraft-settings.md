@@ -7,7 +7,7 @@ We see the result in the Text Output:
     CRE acid, type, lat, lon, hdg, alt, spd
     Create an aircraft
 
-This means that we need to supply 7 arguments in addition to CRE, if we want to create an aircraft. These are the aircraft identifier string, type, coordinates and speed vector. (Find more information about [[CRE]] here.) 
+This means that we need to supply 7 arguments in addition to [[CRE]], if we want to create an aircraft. These are the aircraft identifier string, type, coordinates and speed vector. 
 
 Let's create an aircraft, flying above the North Sea, to the south. We enter in the Command Line:
 
