@@ -34,3 +34,5 @@ The second setting is the choice for the performance model. Bluesky comes with a
 If you use BADA: make sure that the line 'perf_path_bada' contains the path to the BADA files. Either change the path, or place the BADA data files in the folder 'data/performance/BADA'.
 
 The remainder of the parameters in settings.cfg will be explained in more detail in upcoming tutorials.
+
+Next: [[The BlueSky Interface]]
