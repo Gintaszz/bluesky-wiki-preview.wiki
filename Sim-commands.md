@@ -6,10 +6,10 @@ First run the BlueSky. Notice the values of the parameters in the Simulation Con
 
 In this tutorial we will discuss the following parameters:
  
-**t** - simulation time
-**delta t** - simulation time step
-**Speed** - multiplication factor for fast-time simulations
-**UTC** - simulated clock time
+* **t** - simulation time
+* **delta t** - simulation time step
+* **Speed** - multiplication factor for fast-time simulations
+* **UTC** - simulated clock time
 
 The simulation time as well as the clock time are at 00:00:00, which is logical since we have not created any aircraft yet and there is nothing to simulate.
 
