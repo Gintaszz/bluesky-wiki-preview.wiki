@@ -60,13 +60,9 @@ You can change the value of the **Speed** parameter yourself by typing DTMULT in
 So, you have been working on your simulation for a while now and the BlueSky main mapview has become too crowded with all the aircraft and you wish there was a way to just clear the mapview. Luckily there is a command for that as well! Type RESET in the command line to reset your simulation without closing the BlueSky. 
 
   
+When you have finished your simulation and would like to close the BlueSky, you could type QUIT in the command line or simply close the BlueSky window. 
 
-# Stop Simulation
-
-    QUIT
-
-stops the simulation and closes the BlueSky window. 
-
+**Note**: It might be safer to use the QUIT command since some commands you have typed in before might run until the BlueSky is stopped. Command QUIT provides a safe environment for these commands to complete properly. 
 
 # Set Clock Time
 
