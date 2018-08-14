@@ -10,7 +10,7 @@ In this tutorial we will discuss the following parameters:
  
 * **t** - simulation time
 * **delta t** - simulation time step
-* **Speed** - multiplication factor for fast-time simulations
+* **Speed** - multiplication factor for (fast-time) simulations
 * **UTC** - simulated clock time
 * **Mode** - simulation mode
 
@@ -75,7 +75,7 @@ Additionally, you could specify by how many seconds your simulation should be fa
 
     FF 10
 
- in the command line will fast forward your simulation by 10 seconds. Alternatively, you could use **Fast 10** button in the Simulation Controls panel for this purpose. 
+in the command line will fast forward your simulation by 10 seconds. Alternatively, you could use **Fast 10** button in the Simulation Controls panel for this purpose. 
 
 You can change the value of the **Speed** parameter yourself by typing 
 
