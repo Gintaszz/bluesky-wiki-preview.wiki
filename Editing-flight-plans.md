@@ -1,12 +1,7 @@
 ![Route](images/bluesky_route.png)
-This tutorial will show you how to create an aircraft and modify its route. Start BlueSky and create an aircraft. To get info on how do this, type `CRE` without any arguments. This will give you the help text on the CRE (create) command, showing:
-
-    CRE acid, type, lat, lon, hdg, alt, spd
-
-Using this syntax, we can define an aircraft in the following way:
+This tutorial will show you how to create an aircraft and modify its route. Let's start BlueSky and create an aircraft:
 
     CRE KL204, B744,52,4,180,2000,220
-<a class="bsbutton" href="STACK:CRE KL204, B744,52,4,180,2000,220">► Stack </a>
 
 This creates a Boeing 747-400 with call sign KL204 at position lat,lon = N52, E4, flying south (180) at 2000 ft with a (calibrated) airspeed of 220 kts. One comma or spaces separate the different arguments for all commands. With existing aircraft it is possible to click on an aircraft and then enter the command without the aircraft id.
 
