@@ -49,7 +49,8 @@ The after waypoint can also be used as the final argument in the addwpt command,
 
     KL001 ADDWPT LFJS, , , LFAH
 
-The [[AT]] command allows viewing, editing or removing speed or altitude constraints
+The [[AT]] command allows viewing, editing or removing speed or altitude constraints:
+
     KL001 AT LFAF
     KL001 AT TOLEN SPD 240
     KL001 AT EBBR DEL ALT
