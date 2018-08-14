@@ -50,7 +50,7 @@ Here the runway heading will be entered as heading because of the use of the wil
 
 The screen now looks the following:
 
-IMAGE
+![Cr14](images/cre_kl001-kl004.png)
 
 The last aircraft creation option that we will discuss now, is to click the screen. First, enter the following:
 
@@ -79,6 +79,7 @@ We see that the information about the current state of KL001 is displayed in the
 
     MOVE KL001 53 3
 
+![move](images/move_kl001.png)
 The aircraft now gets transported to the north. If we use POS KL001 again, we see that other parameters such as the flight level are not changed. Note that if we use:
 
     HELP MOVE
@@ -88,5 +89,6 @@ We see that for MOVE we can also enter the desired altitude, heading, speed and 
     MOVE KL001 KL001 FL300
 
 This command will move the aircraft to the position, where lat-lon is defined by the position of KL001. This is similar to the syntax for creating aircraft at a specific location. We set the altitude with FL300.
+![move2](images/move_kl001_fl300.png)
 
 Next tutorial: [[Navigation Commands]]
