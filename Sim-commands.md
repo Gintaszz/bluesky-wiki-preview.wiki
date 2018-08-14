@@ -14,7 +14,7 @@ In this tutorial we will discuss the following parameters:
 * **UTC** - simulated clock time
 * **Mode** - simulation mode
 
-The simulation time **t** as well as the clock time **UTC** are at 00:00:00, which is logical since we have not created any aircraft yet and there is nothing to simulate. You can also see that the simulation is in the _Init_ **Mode** or in other words is in its initial state.  
+The simulation time **t** as well as the clock time **UTC** are at 00:00:00, which is logical since we have not created any aircraft yet and there is nothing to simulate. You can also see that the simulation **Mode** is _Init_ or in other words the simulation is in its initial state.  
 
 To start your simulation, let's create an aircraft with the call sign KL001 by typing the following command in the command line
 
@@ -31,6 +31,8 @@ Notice how the simulation time **t** and the clock time **UTC** started increasi
 
 Now let's explore the commands you can use to control your simulation.  
 
+# Pausing simulation 
+
 First let your simulation run for 10 seconds. Then type 
 
     HOLD 
@@ -41,7 +43,15 @@ Alternatively, you can pause your simulation by pressing the Hold button in the 
 
 ![Simulation_controls](bluesky_simulation_controls.png)
 
-After some time your simulation has being paused, you probably would like to continue it. Type OP in the command line or press button **Op** in the Simulation Controls panel. Notice how the simulation time **t** and the clock time **UTC** started increasing and the simulation **Mode** has changed to _Operate_.
+# Starting Simulation
+
+After some time your simulation has being paused, you probably would like to continue it. Type
+
+    OP 
+
+in the command line or press button **Op** in the Simulation Controls panel. Notice how the simulation time **t** and the clock time **UTC** started increasing and the simulation **Mode** has changed to _Operate_.
+
+# Fast Forwarding Simulation 
 
 While it is a lot of fun to observe your simulation running in the real time :grinning:, you might get a bit tired while waiting for your 2 hour simulation to finally get finished :sleeping:. Luckily you can fast-forward your simulation. 
 
@@ -73,11 +83,15 @@ You can change the value of the **Speed** parameter yourself by typing
 
 in the command line to set the **Speed** parameter to 10. Note, however, that you cannot change this parameter value while command FF is being executed. 
 
+# Resetting Simulation
+
 So, you have been working on your simulation for a while now and the BlueSky main mapview has become too crowded with all the aircraft and you wish there was a way to just clear the mapview. Luckily there is a command for that as well! Type 
 
     RESET 
 
 in the command line to reset your simulation without closing the BlueSky. 
+
+# Setting Simulation Clock Time
 
 It is also possible to change the simulated clock time **UTC** in the Simulation State panel. Initially, the simulated clock time starts at 00:00:00 just like the simulation time. 
 To change it, type TIME in the command line followed by your choice of time. There are 5 options. 
@@ -99,6 +113,8 @@ to set it equal to UTC time.
 It is also possible to set the simulated clock time back to be equal to the simulation time by typing in 
 
     TIME RUN
+
+# Quitting Simulation
 
 When you have finished your simulation and would like to close the BlueSky, you could type 
 
