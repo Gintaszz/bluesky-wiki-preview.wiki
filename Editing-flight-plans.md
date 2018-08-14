@@ -20,6 +20,8 @@ If we would start the simulation now with the `OP` command, the aircraft would s
     KL001 ORIG EHAM RW06
     KL001 ORIG EHAM/RW06
 
+We can now have the aircraft navigate directly to LFPG, in a straight line. But let's give the aircraft an FMS route to fly.
+
 By double clicking on an aircraft (or entering its call sign or a POS command with the call sign) we see its route being displayed. Currently only one route is displayed at the time.
 Now we can start entering actual waypoints with [[ADDWPT]], the syntax is:
 
@@ -31,37 +33,36 @@ The speed is the speed for the leg towards this waypoint. The altitude will be r
 
 For the waypoint name also a lat-lon can be entered, e.g. by clicking on the display. For lat-lon it is also possible to type degrees’minutes’seconds’ like this: 52’16’13,004’15’40 (latitude: North is positive, longitude: East is positive).
 
-Some example statements of how to do this are given below:
+Let us set a route for the aircraft, with several different syntaxes:
 
-    KL001 ADDWPT NV
-    KL001 ADDWPT WOODY,FL100,250
-    KL001 ADDWPT 51’50’15,003’55’00
-    KL001 ADDWPT CMB,,0.80
-    KL001 ADDWPT NEA FL370
+    KL001 ADDWPT TOLEN
+    KL001 ADDWPT EBBR,FL100,250
+    KL001 ADDWPT 50.3, 4.49
+    KL001 ADDWPT LFAF,,0.80
+    KL001 ADDWPT BSN FL200
 
 By default, waypoints are added at the end of the route (but before the destination). You can use the [[AFTER]] command to insert a waypoint after a waypoint in the route:
 
-    KL001 AFTER CMB ADDWPT CIV
+    KL001 AFTER LFAF ADDWPT LFAH
 
 The after waypoint can also be used as the final argument in the addwpt command, so after the speed constraint:
 
-    KL001 ADDWPT CIV , , , CMB
+    KL001 ADDWPT LFJS, , , LFAH
 
 The [[AT]] command allows viewing, editing or removing speed or altitude constraints
-    KL001 AT NEA
-    KL001 AT CMB SPD M74
-    KL001 AT NEA DEL ALT
+    KL001 AT LFAF
+    KL001 AT TOLEN SPD 240
+    KL001 AT EBBR DEL ALT
     KL001 AT WOODY FL070/250
-    KL001 AT NEA ----/----
+    KL001 AT TOLEN ----/----
     KL001 AT WOODY FL070/----
-    KL001 DELWPT CIV
+    KL001 DELWPT LFJS
 
 During the flight it is possible to control which waypoint should be active (i.e. flown to) with the [[DIRECT]] command:
 
-    KL001 DIRECT CMB
-    KL001 DIRECT KL2040001
+    KL001 DIRECT LFAH
 
-A lat/lon waypoint will be given a waypoint-name using the call sign of the aircraft followed by sequence number with leading zeros, e.g. KL001. This name can then be used as reference in the [[AT]], [[AFTER]], [[DELWPT]] or last argument of the [[ADDWPT]] command. The complete route can be deleted with [[DELRTE]]: 
+A lat-lon waypoint will be given a waypoint-name using the call sign of the aircraft followed by sequence number with leading zeros, e.g. KL001. This name can then be used as reference in the [[AT]], [[AFTER]], [[DELWPT]] or last argument of the [[ADDWPT]] command. The complete route can be deleted with [[DELRTE]]: 
 
     DELRTE KL001
 
