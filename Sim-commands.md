@@ -20,7 +20,7 @@ To start your simulation, let's create an aircraft with the call sign KL001 by t
 
     CRE KL001 B737 52 3 180 FL100 300
 
-You can find more about the aircraft creation command at [[Creating a single aircraft]].
+You can find more about the aircraft creation command at [[Aircraft settings]].
 
 You should see a newly created aircraft as shown in the figure below.
 
