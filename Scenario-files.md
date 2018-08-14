@@ -58,3 +58,5 @@ Now, a scenario with the name woody2.scn is saved. We can check the bluesky/scen
     IC WOODY2
 
 This opens the recent scenariofile. What we can see is, that the scenario saves the state of the current situation - so at the moment when we enter [[SAVEIC]] in the command line, the traffic situation at that moment is saved and stored.
+
+Next tutorial: [[Editing Flight Plans]]
