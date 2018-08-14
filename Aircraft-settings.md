@@ -89,3 +89,4 @@ We see that for MOVE we can also enter the desired altitude, heading, speed and 
 
 This command will move the aircraft to the position, where lat-lon is defined by the position of KL001. This is similar to the syntax for creating aircraft at a specific location. We set the altitude with FL300.
 
+Next tutorial: [[Navigation Commands]]
