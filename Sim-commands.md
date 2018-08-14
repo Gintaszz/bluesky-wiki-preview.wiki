@@ -32,14 +32,6 @@ the simulation is fast forwarded by the maximum time interval possible for the s
 
 stops the simulation and closes the BlueSky window. 
 
-# Save Current Simulation 
-
-    SAVEIC [filename]
-
-saves a current traffic situation into a scenario file under 'filename' into the _scenario_ folder. 
-
-**Note**: After all traffic commands are entered and the simulation needs to be stopped, it is important to stop the simulation with **QUIT** command or by selecting a different scenario file. If the BlueSky simulation window is simply closed, the scenario file might not be properly saved.   
-
 # Reset Simulation
 
     RESET 
