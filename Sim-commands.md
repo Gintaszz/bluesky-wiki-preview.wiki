@@ -31,7 +31,11 @@ Notice how the simulation time **t** and the clock time **UTC** started increasi
 
 Now let's explore the commands you can use to control your simulation.  
 
-First let your simulation run for 10 seconds. Then type HOLD in the command line. Notice how the simulation time **t** and the clock time **UTC** have stopped and the simulation **Mode** has changed to _Hold_. You have paused your simulation :smiley:
+First let your simulation run for 10 seconds. Then type 
+
+    HOLD 
+
+in the command line. Notice how the simulation time **t** and the clock time **UTC** have stopped and the simulation **Mode** has changed to _Hold_. You have paused your simulation :smiley:
 
 Alternatively, you can pause your simulation by pressing the Hold button in the Simulation Controls panel.
 
@@ -41,7 +45,11 @@ After some time your simulation has being paused, you probably would like to con
 
 While it is a lot of fun to observe your simulation running in the real time :grinning:, you might get a bit tired while waiting for your 2 hour simulation to finally get finished :sleeping:. Luckily you can fast-forward your simulation. 
 
-Similar to the previously discussed commands, you can fast-forward your simulation by typing FF in the command line or by pressing the **Fast** button in the Simulation Controls panel. 
+Similar to the previously discussed commands, you can fast-forward your simulation by typing 
+
+    FF 
+
+in the command line or by pressing the **Fast** button in the Simulation Controls panel. 
 
 Keep in mind that you can fast-forward only a running simulation. Therefore, if your simulation is paused and you would like to fast-forward it, first restart it with Op command/button and then fast-forward it.   
 
@@ -53,37 +61,51 @@ The value of the **Speed** parameter indicates the multiplication factor for the
 
 When the simulation is fast forwarded with FF command without any arguments it will run forever unless interrupted/stopped by another command or the BlueSky window is closed. 
 
-Additionally, you could specify by how many seconds your simulation should be fast forwarded. Typing FF 10 in the command line will fast forward your simulation by 10 seconds. Alternatively, you could use **Fast 10** button in the Simulation Controls panel for this purpose. 
+Additionally, you could specify by how many seconds your simulation should be fast forwarded. Typing 
 
-You can change the value of the **Speed** parameter yourself by typing DTMULT in the command line. Note, however, that you cannot change this parameter value while command FF is being executed. 
+    FF 10
 
-So, you have been working on your simulation for a while now and the BlueSky main mapview has become too crowded with all the aircraft and you wish there was a way to just clear the mapview. Luckily there is a command for that as well! Type RESET in the command line to reset your simulation without closing the BlueSky. 
+ in the command line will fast forward your simulation by 10 seconds. Alternatively, you could use **Fast 10** button in the Simulation Controls panel for this purpose. 
 
-  
-When you have finished your simulation and would like to close the BlueSky, you could type QUIT in the command line or simply close the BlueSky window. 
+You can change the value of the **Speed** parameter yourself by typing 
 
-**Note**: It might be safer to use the QUIT command since some commands you have typed in before might run until the BlueSky is stopped. Command QUIT provides a safe environment for these commands to complete properly. 
+    DTMULT 10
 
-# Set Clock Time
+in the command line to set the **Speed** parameter to 10. Note, however, that you cannot change this parameter value while command FF is being executed. 
 
-    TIME RUN(default)/HH:MM:SS.hh/REAL/UTC 
+So, you have been working on your simulation for a while now and the BlueSky main mapview has become too crowded with all the aircraft and you wish there was a way to just clear the mapview. Luckily there is a command for that as well! Type 
 
-sets the clock time, denoted **UTC** on the Simulation State panel ([[The BlueSky Interface]]). 
+    RESET 
 
-    TIME RUN 
+in the command line to reset your simulation without closing the BlueSky. 
 
-sets the clock time equal to the simulation time, denoted **t** on the Simulation State panel ([[The BlueSky Interface]]).
+It is also possible to change the simulated clock time **UTC** in the Simulation State panel. Initially, the simulated clock time starts at 00:00:00 just like the simulation time. 
+To change it, type TIME in the command line followed by your choice of time. There are 5 options. 
 
-    TIME 22:22:22 
+Type in TIME followed by the values for hours, minutes and seconds in the HH:MM:SS format to set a specific time or TIME followed by the value for hours to set a specific hour. 
 
-sets the clock time equal to 22 hours, 22 minutes, and 22 seconds.
+Furthermore, you could type in 
 
     TIME REAL 
 
-sets the clock time equal to the time on your computer.
+to set it equal to the time on your computer or 
 
     TIME UTC 
 
-sets the clock time equal to the UTC time. 
+to set it equal to UTC time. 
+
+![TimeUTC](time_utc)
+
+It is also possible to set the simulated clock time back to be equal to the simulation time by typing in 
+
+    TIME RUN
+
+When you have finished your simulation and would like to close the BlueSky, you could type 
+
+    QUIT 
+
+in the command line or simply close the BlueSky window. 
+
+**Note**: It might be safer to use the QUIT command since some commands you have typed in before might run until the BlueSky is stopped. Command QUIT provides a safe environment for these commands to complete properly.
 
 Next tutorial: [[Scenario Files]]
