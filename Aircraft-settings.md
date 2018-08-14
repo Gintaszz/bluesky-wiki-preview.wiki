@@ -18,11 +18,11 @@ Let's create an aircraft, flying above the North Sea, to the south. We enter in 
 This command is good to build our aircraft, with the following settings:
 * Identifier KL001
 * Type Boeing 737
-* Latitude 52
-* Longitude
+* Latitude 52 degrees
+* Longitude 3 degrees
 * Heading 180 (to the south)
 * Flight Level 100
-* Velocity 300 kts
+* Speed 300 kts
 
 The result of this command is to build our aircraft. We will see a green pointer icon, representing the aircraft and flying to the south:
 
