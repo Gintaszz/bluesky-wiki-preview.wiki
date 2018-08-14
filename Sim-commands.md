@@ -49,17 +49,17 @@ You can verify that you fast-forward your simulation by checking the **Speed** p
 
 ![FastForward](fast_forward.png)
 
-    FF [timeinsec]
+The value of the **Speed** parameter indicates the multiplication factor for the fast-time simulation. In the example shown above it is 76.9. In general, this value will be large, but may slightly vary.  
 
-fast forwards the simulation. You can observe it on the Simulation State panel ([[The BlueSky Interface]]). If the command is given an argument
+When the simulation is fast forwarded with FF command without any arguments it will run forever unless interrupted/stopped by another command or the BlueSky window is closed. 
 
-    FF 10 
+Additionally, you could specify by how many seconds your simulation should be fast forwarded. Typing FF 10 in the command line will fast forward your simulation by 10 seconds. Alternatively, you could use **Fast 10** button in the Simulation Controls panel for this purpose. 
 
-the simulation is fast forwarded by 10 seconds. When command is given without an argument
+You can change the value of the **Speed** parameter yourself by typing DTMULT in the command line. Note, however, that you cannot change this parameter value while command FF is being executed. 
 
-    FF
+So, you have been working on your simulation for a while now and the BlueSky main mapview has become too crowded with all the aircraft and you wish there was a way to just clear the mapview. Luckily there is a command for that as well! Type RESET in the command line to reset your simulation without closing the BlueSky. 
 
-the simulation is fast forwarded by the maximum time interval possible for the simulation.  
+  
 
 # Stop Simulation
 
@@ -67,11 +67,6 @@ the simulation is fast forwarded by the maximum time interval possible for the s
 
 stops the simulation and closes the BlueSky window. 
 
-# Reset Simulation
-
-    RESET 
-
-resets the simulation.
 
 # Set Clock Time
 
