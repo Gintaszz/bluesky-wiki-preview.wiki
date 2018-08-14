@@ -9,6 +9,7 @@ Let's create an aircraft at the airport.
 
     CRE AC01 B744 EGNS 90 2500 200
 
+![Accre](images/cre_ac01.png)
 We now see an aircraft at the EGNS airport, heading to the east.
 Let's increase the altitude and speed of the aircraft:
 
@@ -21,6 +22,9 @@ We give the aircraft a route:
     AC01 ADDWPT EGLL FL300
     AC01 ADDWPT EHAM
 
+When we click on the aircraft, we can see the route being displayed in magenta. 
+
+![addwpt](images/ac01_addwpt.png)
 This takes a bit long. Let's set the simulation to fast forward:
 
     FF
