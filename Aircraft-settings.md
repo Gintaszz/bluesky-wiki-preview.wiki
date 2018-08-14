@@ -42,13 +42,19 @@ A third option is available as well:
 
 This aircraft is now created on the location of the first aircraft, KL001. Only the lat-lon coordinates of KL001 are used, we still have to provide the altitude. 
 
+Also runways can be used as location, in similar fashion like lat-lon as two arguments:
+
+    CRE KL004 , B737, EHAM, RW06,*,100,200
+
+Here the runway heading will be entered as heading because of the use of the wildcard ( * ) as heading.
+
 The screen now looks the following:
 
 IMAGE
 
 The last aircraft creation option that we will discuss now, is to click the screen. First, enter the following:
 
-    CRE KL004 B737
+    CRE KL005 B737
 
 Now, BlueSky is expecting us to enter the coordinates. Click anywhere on the screen to choose a location, and we see that the lat-lon coordinates are automatically entered in the Command Line. Now finish the line by adding the heading, altitude and speed parameters and press enter.
 
@@ -59,6 +65,7 @@ We can delete an aircraft from the simulation with the [[DEL]] command. Let's re
     DEL KL002
     DEL KL003
     DEL KL004
+    DEL KL005
 
 Only the first aircraft, KL001, should be flying now.
 
