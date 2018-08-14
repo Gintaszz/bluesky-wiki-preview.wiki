@@ -1,4 +1,33 @@
-This page outlines the commands used for simulation control.
+Let's look at the commands that you can use to control your simulations. We will cover the commands that let you pause, start, reset, fast forward and stop your simulations. Furthermore, we will look at how to set the simulated clock time and simulation time step. 
+
+First run the BlueSky. Notice the values of the parameters in the Simulation Controls panel.
+
+![Simulation_controls](bluesky_simulation_controls.png)
+
+In this tutorial we will discuss the following parameters:
+ 
+**t** - simulation time
+**delta t** - simulation time step
+**Speed** - multiplication factor for fast-time simulations
+**UTC** - simulated clock time
+
+The simulation time as well as the clock time are at 00:00:00, which is logical since we have not created any aircraft yet and there is nothing to simulate.
+
+To start our simulation, let's create an aircraft with the call sign KL001 by typing the following command in the command line
+
+    CRE KL001 B737 52 3 180 FL100 300
+
+You can find more about the aircraft creation command at [[Creating a single aircraft]].
+
+You should see a newly created aircraft as shown on the figure below.
+
+![Create_aircraft](bluesky_create_aircraft_output.png)
+
+Notice how the simulation time **t** and the clock time **UTC** started changing. This indicates that our simulation is running. 
+
+Now let's explore the commands we can use to control our simulation.   
+
+Type HOLD in the command line 
 
 # Pause Simulation
 
