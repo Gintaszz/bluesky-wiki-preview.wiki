@@ -4,7 +4,7 @@ We will cover the commands that allow you to pause, start, reset, fast forward a
 
 First run the BlueSky. Notice the values of the parameters in the Simulation State panel.
 
-![Simulation_state](bluesky_simulation_state.png)
+![Simulation_state](images/bluesky_simulation_state.png)
 
 In this tutorial we will discuss the following parameters:
  
@@ -24,7 +24,7 @@ You can find more about the aircraft creation command at [[Aircraft settings]].
 
 You should see a newly created aircraft as shown in the figure below.
 
-![Create_aircraft](bluesky_create_aircraft_output.png)
+![Create_aircraft](images/bluesky_create_aircraft_output.png)
 
 Notice how the simulation time **t** and the clock time **UTC** started increasing. This indicates that your simulation is running. Additionally, you can see that **Mode** has changed to _Operate_. 
 
@@ -41,7 +41,7 @@ in the command line. Notice how the simulation time **t** and the clock time **U
 
 Alternatively, you can pause your simulation by pressing the Hold button in the Simulation Controls panel.
 
-![Simulation_controls](bluesky_simulation_controls.png)
+![Simulation_controls](images/bluesky_simulation_controls.png)
 
 # Starting Simulation
 
@@ -65,7 +65,7 @@ Keep in mind that you can fast-forward only a running simulation. Therefore, if 
 
 You can verify that you fast-forward your simulation by checking the **Speed** parameter in the Simulation State panel and by noticing how fast your aircraft left the visible part of the map :airplane:.   
 
-![FastForward](fast_forward.png)
+![FastForward](images/fast_forward.png)
 
 The value of the **Speed** parameter indicates the multiplication factor for the fast-time simulation. In the example shown above it is 76.9. In general, this value will be large, but may slightly vary.  
 
@@ -108,7 +108,7 @@ to set it equal to the time on your computer or
 
 to set it equal to UTC time. 
 
-![TimeUTC](time_utc.png)
+![TimeUTC](images/time_utc.png)
 
 It is also possible to set the simulated clock time back to be equal to the simulation time by typing in 
 
