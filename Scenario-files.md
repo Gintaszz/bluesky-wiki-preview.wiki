@@ -41,8 +41,20 @@ We can open our scenario with the command [[IC]].
     IC WOODY
 
 This command will tell bluesky to open the scenario woody.scn. Let's type it, and observe the experiment.
-We can use IC WOODY several times, and the scenario will every time be reloaded and performed from the start. If we would like, we could also use the following command to reload:
+We can use IC WOODY several times, and the scenario will every time be reloaded and performed from the start. If we like, we can also use the following command to reload:
 
     IC IC
 
 This command will reload the last used scenario file - even across multiple instances of BlueSky. So if we shut down the version of BlueSky and we start it again, IC IC will immediately open our woody.scn file.
+
+# Saving scenario files
+
+As discussed above, scenarios can be created with a text editor. Next to that, a second method of building scenarios exists. If we type in the Command Line:
+
+    SAVEIC WOODY2
+
+Now, a scenario with the name woody2.scn is saved. We can check the bluesky/scenario folder to verify that the file is indeed there. We can also try to open the file:
+
+    IC WOODY2
+
+This opens the recent scenariofile. What we can see is, that the scenario saves the state of the current situation - so at the moment when we enter [[SAVEIC]] in the command line, the traffic situation at that moment is saved and stored.
