@@ -11,7 +11,7 @@ Each of the options is briefly described below:
 ## Manual installation of Python 3 and modules
 Install Python from [Python.org](https://www.python.org/downloads/). In the Windows installer the PATH to be added.  Python will also install the python package manager pip. To install the modules use the `pip install 'modulename'` in a Console with sufficient rights (administrator). Then open a Console (or in Windows Run a Command Prompt as Adminstrator) and run the followwing commands:
 
-    pip install pyqt numpy scipy matplotlib pyopengl pyopengl-accelerate msgpack zmq pygame
+    pip install pyqt numpy scipy matplotlib pyopengl pyopengl-accelerate msgpack zmq pygame pandas
 
 In Microsoft Windows you can also right-click and select "Run as Administrator" for the supplied file: 
 
@@ -26,7 +26,7 @@ In addition to the basic installation of Anaconda, BlueSky also requires you to 
 
 If you have the stripped-down version of Anaconda you need more packages:
 
-    conda install pyqt numpy scipy matplotlib pyopengl pyopengl-accelerate msgpack pyzmq
+    conda install pyqt numpy scipy matplotlib pyopengl pyopengl-accelerate msgpack pyzmq pandas
 
 Conda does not know the pygame library. The pygame versions use a single process version of the GUI with less requirements in your hardware. For example you think your computer might not be able to run the lateste OpenGL version of BlueSky you need pygame grahics library (based on SDL):
 
@@ -48,7 +48,14 @@ Both Linux and MacOS have their own extensive package management systems. Especi
 ### MacOS: MacPorts
 If you prefer you can also install the required dependencies using MacPorts. Assuming you already have MacPorts installed, use _port_ to install the following additional dependencies:
 
-    sudo port install py36-pyqt5 py36-opengl-accelerate py36-game
+    sudo port install python37
+    sudo port select --set python python37
+    sudo port install py37-scipy
+    sudo port install py37-pyqt5 +webengine
+    sudo port install py37-matplotlib +qt5
+    sudo port install py37-opengl py37-opengl-accelerate
+    sudo port install py37-game
+    sudo port install py37-zmq py37-msgpack py37-pandas
 
 ### Linux: Your distribution's package manager
 Each Linux distribution has its own package management software. You can use it to install the required dependencies for BlueSky. Typically python is already available by default on a Linux system. In addition, BlueSky relies on pyqt>=4.7, PyOpenGL>=3.1.1, numpy, scipy, matplotlib, and optionally pygame.
