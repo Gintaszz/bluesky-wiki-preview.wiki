@@ -20,18 +20,17 @@ In Microsoft Windows you can also right-click and select "Run as Administrator" 
 ## Python installation using distribution bundle Anaconda
 Another way to start using the BlueSky source code is to install a Python distribution such as [Anaconda](https://www.continuum.io/downloads). The anaconda bundle is provided both as a python2 and a python3 version. BlueSky runs only in Python 3. For the Windows and Linux versions of Anaconda you also have to choose between 64-bits and 32-bits, 64-bits is recommended. Anaconda also provides a stripped-down version of their distribution (Miniconda), which only installs python and the conda installation tool. You can also use miniconda, but this requires manual installation of more dependencies. As such, using the full distribution of Anaconda is recommended. The default destination for Anaconda is in your home directory, which also works fine for BlueSky.
 
-In addition to the basic installation of Anaconda, BlueSky also requires you to install a couple of additional libraries. You can use the _conda_ command-line tool for this. In a terminal (in Windows: command line or PowerShell), execute the following commands:
+In addition to the basic installation of Anaconda, BlueSky also requires you to install a couple of additional libraries. You can use the _conda_ command-line tool for this. However for pyopengl the current version in conda does not work, so for these use pip install. In a terminal (in Windows: Anaconda prompt or PowerShell), execute the following commands:
 
-     conda install pyopengl pyopengl-accelerate
+     pip install pyopengl pyopengl-accelerate
 
 If you have the stripped-down version of Anaconda you need more packages:
 
-    conda install pyqt numpy scipy matplotlib pyopengl pyopengl-accelerate msgpack pyzmq pandas
+    conda install pyqt numpy scipy matplotlib msgpack pyzmq pandas
 
-Conda does not know the pygame library. The pygame versions use a single process version of the GUI with less requirements in your hardware. For example you think your computer might not be able to run the lateste OpenGL version of BlueSky you need pygame grahics library (based on SDL):
+Conda does not know the pygame library. The pygame versions use a single process version of the GUI with less requirements in your hardware. For example if you think your computer might not be able to run the latest OpenGL version of BlueSky,  then you need pygame graphics library (based on SDL):
 
     pip install pygame
-
 
 On Linux, using Anaconda has some issues. If you still prefer Anaconda over the native package manager of your Linux distribution, you can use these fixes:
 
