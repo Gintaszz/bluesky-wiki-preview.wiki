@@ -24,9 +24,10 @@ In addition to the basic installation of Anaconda, BlueSky also requires you to 
 
      pip install pyopengl pyopengl-accelerate
 
-If you have the stripped-down version of Anaconda you need more packages:
+If you have the Miniconda you need more packages:
 
-    conda install pyqt numpy scipy matplotlib msgpack pyzmq pandas
+    conda install pyqt numpy scipy matplotlib pandas
+    pip install msgpack pyzmq pygame
 
 Conda does not know the pygame library. The pygame versions use a single process version of the GUI with less requirements in your hardware. For example if you think your computer might not be able to run the latest OpenGL version of BlueSky,  then you need pygame graphics library (based on SDL):
 
