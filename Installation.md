@@ -2,6 +2,7 @@ In this page:
 1. [Dependencies](#Dependencies)
 2. [Install Python 3](#Install-Python-3)
 3. [Get BlueSky](#Get-BlueSky)
+4. [Troubleshoot](#Troubleshoot)
 
 If you new to Python, please first go to [Install Python 3](#Install-Python-3) section first. 
 
