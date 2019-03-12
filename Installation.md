@@ -1,5 +1,12 @@
+In this page:
+1. [Dependencies](#Dependencies)
+2. [Install Python 3](#Install-Python-3)
+3. [Get BlueSky](#Get-BlueSky)
+
 # Dependencies
-If you do not have a running Python 3 environment, please skip to "Install Python 3" section. If you have a running Python 3 environment, the following Python libraries are required:
+If you new to Python, please skip this and go to [Install Python 3](#Install-Python-3) section first. 
+
+If already have a running Python 3 environment, the following Python libraries are required:
 
 - scipy
 - pandas
@@ -10,9 +17,6 @@ If you do not have a running Python 3 environment, please skip to "Install Pytho
 - PyOpenGL>=3.1.1
 - pygame.
 
-# Get BlueSky
-
-Download the BlueSky source from GitHub by cloning, forking, or just downloading the zip file [here](https://github.com/ProfHoekstra/bluesky/archive/master.zip). Instructions to run BlueSky are described in [[Running BlueSky|Running BlueSky]].
 
 # Install Python 3
 
@@ -57,14 +61,28 @@ Each Linux distribution has its own package management software. You can use it 
 ## Anaconda or Miniconda (all OS)
 Another way to start using the BlueSky source code is to install a Python distribution such as [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html). Make sure the Python 3 version of these distributions is installed. Miniconda is a stripped-down version of the Anaconda, where more libraries need to be installed manually. 
 
-For Anaconda, after installation, open Anaconda Prompt (or shell console) and run following command to install additional libraries:
+### Anaconda
+After installation, open Anaconda Prompt (or shell console) and run following command to install additional libraries:
 
      pip install pyopengl pyopengl-accelerate pygame
 
-For Miniconda, open the Prompt (or shell console) and run following commands to install additional libraries:
+### Miniconda
+After installation, open the Prompt (or shell console) and run following commands to install additional libraries:
 
     conda install pyqt numpy scipy matplotlib pandas
     pip install msgpack pyzmq pygame
+
+
+# Get BlueSky
+
+1. Clone the BlueSky source repository:
+
+        git clone https://github.com/ProfHoekstra/bluesky.git
+
+2. Download a zip file of the main branch:  
+
+    https://github.com/ProfHoekstra/bluesky/archive/master.zip. 
+
 
 
 # Troubleshoot
@@ -76,7 +94,6 @@ This is a specific error with Anaconda on some Linux. Running BlueSky gives you 
     export QT_PLUGIN_PATH=/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms/
 
 Possibly, your conda files also need updating, which can be performed by following [these](http://docs.glueviz.org/en/stable/known_issues.html#d-viewers-not-working-on-linux-with-pyqt5) instructions.
-
 
 
 
