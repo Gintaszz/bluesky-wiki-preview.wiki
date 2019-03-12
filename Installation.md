@@ -17,9 +17,10 @@ Download the BlueSky source from GitHub by cloning, forking, or just downloading
 # Install Python 3
 
 There are three installation options for python (two for windows)
-* Manual installation of python from [Python.org](https://www.python.org/downloads/)
-* Installation of a python application bundle such as Anaconda
-* Installation using the native package manager of the OS (recommended for Linux, not available for Windows)
+* Manual installation of python from [Python.org](https://www.python.org/downloads/) (recommended for Windows only)
+* Installation using the native package manager of the OS (recommended for Linux only)
+* Installation of a python application bundle such as Anaconda or Miniconda (all platform)
+
 
 ## Windows
 
