@@ -3,7 +3,7 @@
 BlueSky is developed in Python 3, and as such runs on a variety of platforms. If you just want to try BlueSky without having to worry about source code and dependencies you can also use the [BlueSky package releases](https://github.com/ProfHoekstra/bluesky/releases), which are available for Windows and MacOS.
 
 ## Dependencies
-If you do not have a running Python 3 enviroment, please skip to "Install Python 3" section. If you have a running Python 3 enviroment, following Python libraries are required:
+If you do not have a running Python 3 environment, please skip to "Install Python 3" section. If you have a running Python 3 environment, the following Python libraries are required:
 
 - scipy
 - pandas
@@ -16,7 +16,7 @@ If you do not have a running Python 3 enviroment, please skip to "Install Python
 
 ## Install BlueSky
 
-Download the BlueSky source from GitHub by cloning, forking, or just downloading the zip file [here](https://github.com/ProfHoekstra/bluesky/archive/master.zip). Instructions to run BlueSky are described in the next [[chapter|Running BlueSky]].
+Download the BlueSky source from GitHub by cloning, forking, or just downloading the zip file [here](https://github.com/ProfHoekstra/bluesky/archive/master.zip). Instructions to run BlueSky are described in [[Running BlueSky|Running BlueSky]].
 
 ## Install Python 3
 
@@ -27,7 +27,7 @@ There are three installation options for python (two for windows)
 
 ### Windows
 
-Install Python from [Python.org](https://www.python.org/downloads/). In the Windows installer the PATH to be added.  Python will also install the python package manager pip. To install the modules use the `pip install 'modulename'` in a Console with sufficient rights (**administrator**). Then open a Console (or in Windows Run a Command Prompt as Adminstrator) and run the followwing commands:
+Install Python from [Python.org](https://www.python.org/downloads/). In the Windows installer the PATH to be added.  Python will also install the python package manager pip. To install the modules use the `pip install 'modulename'` in a Console with sufficient rights (**administrator**). Then open a Console (or in Windows Run a Command Prompt as Administrator) and run the following commands:
 
     pip install pyqt pyqtwebengine numpy scipy matplotlib pyopengl pyopengl-accelerate msgpack zmq pygame pandas
 
@@ -50,21 +50,21 @@ If you prefer you can also install the required dependencies using MacPorts. Ass
     sudo port install py37-game
     sudo port install py37-zmq py37-msgpack py37-pandas
 
-You can aslo use the Anaconda or Miniconda Python distribution. Please see later section.
+You can also use the Anaconda or Miniconda Python distribution. Please see later section.
 
 
 ### Linux
-Each Linux distribution has its own package management software. You can use it to install the required dependencies for BlueSky.
+Each Linux distribution has its own package management software. You can use it to install the required dependencies for BlueSky. Make sure to have all the dependency libraries installed.
 
 
-### Anaconda or Miniconda
-Another way to start using the BlueSky source code is to install a Python distribution such as [Anaconda](https://www.continuum.io/downloads). The anaconda bundle is provided both as a python2 and a python3 version. BlueSky runs only in Python 3. For the Windows and Linux versions of Anaconda you also have to choose between 64-bits and 32-bits, 64-bits is recommended. Anaconda also provides a stripped-down version of their distribution (Miniconda), which only installs python and the conda installation tool. You can also use miniconda, but this requires manual installation of more dependencies. As such, using the full distribution of Anaconda is recommended. The default destination for Anaconda is in your home directory, which also works fine for BlueSky.
+### Anaconda or Miniconda (all OS)
+Another way to start using the BlueSky source code is to install a Python distribution such as [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html). Make sure the Python 3 version of these distributions is installed. Miniconda is a stripped-down version of the Anaconda, where more libraries need to be installed manually. 
 
-In addition to the basic installation of Anaconda, BlueSky also requires you to install a couple of additional libraries. You can use the _conda_ command-line tool for this. However for pyopengl the current version in conda does not work, so for these use pip install. In a terminal (in Windows: Anaconda prompt or PowerShell), execute the following commands:
+For Anaconda, after installation, open Anaconda Prompt (or shell console) and run following command to install additional libraries:
 
      pip install pyopengl pyopengl-accelerate pygame
 
-If you have the Miniconda you need more packages:
+For Miniconda, open the Prompt (or shell console) and run following commands to install additional libraries:
 
     conda install pyqt numpy scipy matplotlib pandas
     pip install msgpack pyzmq pygame
@@ -72,9 +72,9 @@ If you have the Miniconda you need more packages:
 
 ## Troubleshoot
 
-On Linux, using Anaconda has some issues. If you still prefer Anaconda over the native package manager of your Linux distribution, you can use these fixes:
+##  'xcb' plugin for OpenGL could not be found
 
-Running BlueSky on Linux using Anaconda can give you an error saying that the 'xcb' plugin for OpenGl could not be found. You can fix this by adding the following to your console profile file (either `~/.bashrc`, `~/.profile`, or `~/.bash_profile`):
+This is a specific error with Anaconda on some Linux. Running BlueSky gives you an error saying that the 'xcb' plugin for OpenGL could not be found. You can fix this by adding the following to your console profile file (either `~/.bashrc`, `~/.profile`, or `~/.bash_profile`):
 
     export QT_PLUGIN_PATH=/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms/
 
