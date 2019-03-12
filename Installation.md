@@ -3,9 +3,9 @@ In this page:
 2. [Install Python 3](#Install-Python-3)
 3. [Get BlueSky](#Get-BlueSky)
 
-# Dependencies
-If you new to Python, please skip this and go to [Install Python 3](#Install-Python-3) section first. 
+If you new to Python, please first go to [Install Python 3](#Install-Python-3) section first. 
 
+# Dependencies
 If already have a running Python 3 environment, the following Python libraries are required:
 
 - scipy
