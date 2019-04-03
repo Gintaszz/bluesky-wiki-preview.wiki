@@ -65,13 +65,13 @@ Another way to start using the BlueSky source code is to install a Python distri
 ### Anaconda
 After installation, open Anaconda Prompt (or shell console) and run following command to install additional libraries:
 
-     pip install pyopengl pyopengl-accelerate pygame
+     pip install pyopengl pyopengl-accelerate pygame pyqtwebengine
 
 ### Miniconda
 After installation, open the Prompt (or shell console) and run following commands to install additional libraries:
 
     conda install pyqt numpy scipy matplotlib pandas
-    pip install msgpack pyzmq pygame
+    pip install msgpack pyzmq pygame pyqtwebengine
 
 
 # Get BlueSky
