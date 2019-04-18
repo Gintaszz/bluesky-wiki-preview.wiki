@@ -5,7 +5,6 @@ BlueSky is meant as a tool to perform research on Air Traffic Management and Air
 This wiki provides the documentation for installing, running, and modifying BlueSky.
 
 ## Table of Contents
-* [[Introduction]]
 * [[Installation]]
 * [[Tutorials]]
 * [[Running BlueSky]]
