@@ -66,3 +66,12 @@ aspd |m/s|Aircraft selected speed (CAS)
 ama  |-|Aircraft selected speed above crossover altitude (Mach)
 apalt|m|Aircraft selected altitude
 avs  |m/s|Aircraft selected vertical speed
+
+**Child objects**
+The traffic object has several child objects with specific functionality:
+* [[Aircraft performance|performance]]
+* [[Autopilot logic|ap]]
+* [[Pilot logic|pilot]]
+* [[ADS-B model|adsb]]
+* [[Wind model|windapi]]
+* [[Turbulence model|turbulence]]
