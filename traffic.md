@@ -1,31 +1,35 @@
 # The Traffic object
-In BlueSky, the traffic object contains all of the data related to the actual simulation of the traffic. This data can be aircraft-related (e.g., aircraft positions, velocities, etc.), but also other simulated aspects affecting the aircraft such as weather (a wind model, turbulence). In BlueSky, the traffic as whole is an object, but the properties are represented by numpy vectors to allow vectorizing. To find out more about this, look [[here|vecvsobj]]. 
+In BlueSky, the Traffic object is a global singleton (only one instance exists) that contains all of the data related to the actual simulation of the traffic. This data can be aircraft-related (e.g., aircraft positions, velocities, etc.), but can also include other simulated aspects affecting the aircraft such as weather (a wind model, turbulence) or aircraft performance models.
 
-There are traf.ntraf aircraft. For given aircraft id, the index can be found with the function: traf.id2idx(txt).
+The Traffic object offers a number of methods to help with managing all aircraft at once. However, inside the object the various parameters are represented by numpy vectors that contain the value of that parameter for all existing aircraft. This enables the use of fast numpy vector calculations wherever these traffic parameters are used. (To find out more about this, look [[here|vecvsobj]].) 
 
-Part of this traffic object are also system simulations like the airborne separation assurance system (ASAS, in traf.asas), the autopilot (in traf.ap) and the flight management system (FMS, in traf.ap.route and traf.actwp for the active waypoint data).
+The number of aircraft that exist in the simulation at any given time is represented in the Traffic object by the variable ```ntraf```. In the simulation each aircraft has a unique identifier which is shown in the aircraft label on the radar screen (and which can be used to send [[commands|Navigation-Commands]] to the aircraft). For an aircraft with identifier ```AC123```, the index of this aircraft in all parameter vectors can be found using the Traffic object member function ```id2idx("AC123")```.
 
-The traffic object is accessible as a top-level import from bluesky:
-
+The Traffic object is accessible as a top-level import from the bluesky package:
 
 ```python
 from bluesky import traf
 
-# Do stuff with traf
-i = traf.id2idx("KL204")
-print(traf.lat[i])
+# Get number of aircraft
+num_ac = traf.ntraf
+
+# Get the index of the aircraft with identifier KL204 and print its latitude
+idx = traf.id2idx("KL204")
+print(traf.lat[idx])
 ...
 ```
 
-## Traffic members
-The following data are available in the traffic object:
+Part of the Traffic object are also system simulations like the Airborne Separation Assurance System (ASAS, in ```traf.asas```), the autopilot (in ```traf.ap```) and the flight management system (FMS, in ```traf.ap.route``` and ```traf.actwp``` for the active waypoint data).
+
+## Traffic member variables
+The variables are available as part of the traffic object:
 
 **Basic aircraft information**
 
 |Name|Unit|Description
 |----|------|-----------------
-id   |string| Aircraft callsign
-type |string| Aircaft type
+id   |string| Aircraft identifier / callsign
+type |string| Aircraft type
 
 **Aircraft location and orientation**
 
@@ -36,6 +40,7 @@ lon|deg| Aircraft longitude
 alt|m  | Aircraft altitude
 hdg|deg| Aircraft heading
 trk|deg| Aircraft track angle
+distflown|m | Aircraft distance flown
 
 **Aircraft velocities**
 
@@ -43,8 +48,8 @@ trk|deg| Aircraft track angle
 |----|----|-----------------
 tas    |m/s| Aircraft true airspeed
 gs     |m/s| Aircraft ground speed
-gsnorth|m/s| Aircraft ground speed
-gseast |m/s| Aircraft ground speed
+gsnorth|m/s| Aircraft ground speed north component
+gseast |m/s| Aircraft ground speed east component
 cas    |m/s| Aircraft calibrated airspeed
 M      |-| Aircraft mach number
 vs     |m/s| Aircraft vertical speed
@@ -53,8 +58,8 @@ vs     |m/s| Aircraft vertical speed
 
 |Name|Unit|Description
 |----|----|-----------------
-p    |N/m2|Air pressure
-rho  |kg/m3|Air density
+p    |N/m^2|Air pressure
+rho  |kg/m^3|Air density
 Temp |K|Air temperature
 dtemp|K|Delta-t for non-ISA conditions
 
@@ -62,10 +67,17 @@ dtemp|K|Delta-t for non-ISA conditions
 
 |Name|Unit|Description
 |----|----|-----------------
-aspd |m/s|Aircraft selected speed (CAS)
-ama  |-|Aircraft selected speed above crossover altitude (Mach)
-apalt|m|Aircraft selected altitude
-avs  |m/s|Aircraft selected vertical speed
+selspd |m/s or -|Aircraft selected speed (CAS or Mach)
+selalt|m|Aircraft selected altitude
+selvs  |m/s|Aircraft selected vertical speed
+
+**Aircraft navigation settings**
+
+|Name|Unit|Description
+|----|----|-----------------
+swlnav|boolean|Lateral navigation (LNAV) guidance mode is on/off
+swvnav|boolean|Vertical navigation (VNAV) guidance is on/off
+swvnavspd|boolean|Vertical navigation speed guidance is on/off
 
 **Child objects**
 The traffic object has several child objects with specific functionality:
