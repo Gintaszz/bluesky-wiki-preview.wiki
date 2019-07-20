@@ -22,7 +22,7 @@ If already have a running Python 3 environment, the following Python libraries a
 # Install Python 3
 
 There are three installation options for python (two for windows)
-* Manual installation of python from [Python.org](https://www.python.org/downloads/) (recommended for Windows only)
+* Manual installation of python from [Python.org](https://www.python.org/downloads/, recommended for Windows only) Select Python 3.6 (and not Python 3.7) as pyopengl-accelerate is not yet compatible with Python 3.7 and will not install.
 * Installation using the native package manager of the OS (recommended for Linux only)
 * Installation of a python application bundle such as Anaconda or Miniconda (all platform)
 
