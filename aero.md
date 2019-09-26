@@ -7,9 +7,9 @@ This module contains a set of standard aerodynamic functions and constants used 
 ## Constants 
 
 ## Conversions
-In addition, the module contains some useful speed conversion tools.
+In addition, the module contains some useful speed conversion tools. These conversion tools can be 
 
-* True airspeed to Mach number conversion (mach2tas)
+* True airspeed \[m/s\] to Mach number conversion (mach2tas)
 * Equivalent airspeed to true airspeed (eas2tas)
 * True airspeed to equivalent airspeed (tas2eas)
 * Calibrated airspeed to true airspeed (cas2tas)
