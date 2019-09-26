@@ -4,6 +4,7 @@ Aircraft data is vectorized in Bluesky. This means that many arrays exist in the
 To give a visual example of the aircraft data structure:
 
 |Aircraft Name| KLM01 | TUD02 | CNS03 | ATM04 | JBM05|
+|--|--|--|--|--|--|
 
 |Altitude\[m\]| 123.45 | 7000.00 | 505.26 | 5682.89 | 1357.91|
 
