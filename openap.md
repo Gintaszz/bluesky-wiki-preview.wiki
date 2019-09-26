@@ -12,7 +12,8 @@ The OpenAP performance model allows for using different types of aircraft and ob
 
 Get the aircraft and engine data:
 
-``` from openap import prop
+```
+from openap import prop
 
 aircraft = prop.aircraft('A320')
 engine = prop.engine('CFM56-5B4')
