@@ -35,7 +35,7 @@ Install Python from [Python.org](https://www.python.org/downloads/). In the Wind
 
 In Microsoft Windows you can also right-click and select "Run as Administrator" for the supplied file: 
 
-    install-required-modules-windows-run-as-administrator.bat
+    setup-python.bat
 
 **Note** For Python version 3.6 and lower, `pyopengl-accelerate` will get successfully installed. For Python version 3.7, the installation of `pyopengl-accelerate` fails with an error message _Microsoft Visual C++ 14.0 is required_. This, however, does not affect the normal run of BlueSky.  
 
