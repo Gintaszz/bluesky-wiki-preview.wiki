@@ -66,6 +66,9 @@ e = es[list(es.keys())[0]]
     """
    
 coeff_a, coeff_b, coeff_c = thrust.compute_eng_ff_coeff(e['ff_idl'], e['ff_app'], e['ff_co'], e['ff_to'])
+
+# ----- compute duel flow -----
+self.fuelflow = engnum * (coeff_a * self.thrustratio**2  + coeff_b * self.thrustratio + ff_coeff_c)
 ```
 
 
