@@ -17,7 +17,7 @@ performance_model = 'openap'
 + Aircraft
 + Engines
 + Drag polar
-+ Kinematic (based on the results of a data-driven statistical model (WRAP))
++ Kinematic (based on the results of a data-driven statistical model ([Wrap](https://github.com/junzis/wrap))
 + Navigation
 
 # Available Aircraft Types
