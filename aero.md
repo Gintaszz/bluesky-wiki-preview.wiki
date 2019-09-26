@@ -25,11 +25,19 @@ BlueSky tools contains some useful aeronautic constants:
 * Rearth = 6371000.           (m average earth radius)
 * a0 = np x sqrt(gamma x R x T0)   sea level speed of sound ISA
 
+***
+
 ## Functions 
+The aerodynamic functions in this module include:
+
+* Computing the speed of sound \[m/s\] for a given altitude \[m\]. This can be done by calling the function _vvsound()_
+
+
+
 
 ## Conversions
 In addition, the module contains some useful speed conversion tools. 
-$$e=mc^2$$,
+
 * True airspeed \[m/s\] to Mach number \[-\] conversion (mach2tas)
 * Equivalent airspeed \[m/s\] to true airspeed \[m/s\] (eas2tas)
 * True airspeed \[m/s\] to equivalent airspeed \[m/s\] (tas2eas)
