@@ -2,18 +2,34 @@ The [geo.py](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/bluesky/tool
 
 Some standard geographic functions available include:
 
-1. Calculating the earth's radius \[m\] with the World Geodetic System [WGS'84](https://en.wikipedia.org/wiki/World_Geodetic_System) geoid definition. The input used in this function is the latitude \[deg\].
+1. Calculating the earth's radius \[m\] with the World Geodetic System [WGS'84](https://en.wikipedia.org/wiki/World_Geodetic_System) geoid definition. The input used in this function is the latitude \[deg\]. External [reference](http://www.movable-type.co.uk/scripts/latlong.html?from=49.1715000,-121.7493500&to=49.18258,-121.75441). 
 
-### Usage:
+### Example 1:
 ```python 
 ...
 IN: lat1 = 53 
-# call function
+# call function and compute earth's radius using WGS84 definition 
 Radius = rwgs84(lat1)
-Print(Radius)
+print(Radius)
 OUT: 6364538.974408425
 ...
 ```
+2. Calculating the bearing and distance using WGS84 definition.
+
+### Example 2:
+```python 
+...
+IN: 45, 12, 52, 2 (latd1,lond1, latd2, lond2)
+# call function and compute the bearing and distance \[nm\] 
+qdr, dist = qdrdist(45, 12, 52, 2 )
+
+print(qdr,dist)
+OUT: -39.76323481565359 577.2634174193117
+...
+```
+3. Calculating the distance using the [haversine](https://en.wikipedia.org/wiki/Haversine_formula) formulae and average radius using WSG84. 
+
+
 
 
 
