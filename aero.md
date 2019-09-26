@@ -31,9 +31,9 @@ h = np.array([0, 1000, 2000])
 tas = np.array([100,450,300])
 
 # Compute aero results and print:
-p, rho, T  = vatmos(h)
 a = vvsound(h)
 m = vtas2mach(tas,h)
+p, rho, T  = vatmos(h)
 print('vvsound:',a)
 print('mach:',m)
 print('p',p)
