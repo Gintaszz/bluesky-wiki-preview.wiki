@@ -43,7 +43,7 @@ The name of each aircraft object identifies the name which should be used to cre
 + **phase**: a wrapper around segment, providing identification of all flight phases
 + **traj**: package contains a set of tools related with trajectory generation
 
-Use of navigation library:
+## Example - Use of navigation library:
 
 ```python
 from openap import nav
@@ -55,7 +55,7 @@ print(nav.closest_fix(52.011, 4.357))
 
 # Examples
 
-Get the aircraft and engine data:
+## Get the aircraft and engine data:
 
 ```python
 from openap import prop
@@ -66,7 +66,7 @@ engine = prop.engine('CFM56-5B4')
 print(aircraft[’wing’][’span’])
 print(engine[’max_thrust’])
 ```
-Compute maximum aircraft engine thrust:
+## Compute maximum aircraft engine thrust:
 
 ```python
 from openap import Thrust
@@ -80,7 +80,7 @@ T = thrust.cruise(tas=230, alt=32000)
 where the inputs of the function are true airspeed (in knots), altitude (in feet), and rate of climb
 (in feet/minute). The outputs are maximum thrust forces (in Newton).
 
-Compute the aircraft drag:
+## Compute the aircraft drag:
 
 ```python
 from openap import Drag
@@ -95,7 +95,7 @@ the inputs of this functions are mass (in kilogram), true airspeed (in knots), a
 The outputs are drag force (in Newton).
 
 
-Compute the fuel flow:
+## Compute the fuel flow:
 
 ```python
 from openap import FuelFlow
@@ -110,7 +110,7 @@ FF = ff.enroute(mass=60000, tas=230, alt=32000, path_angle=0)
 the inputs of this functions are thrust (in Newton), mass (in kilogram), true airspeed (in knots),
 altitude (in feet), flight path angle (in degrees), and throttle setting (between 0 and 1).
 
-Inferring flight phase:
+## Inferring flight phase:
 
 ```python
 from openap import FlightPhase
@@ -123,7 +123,7 @@ indices = FP.flight_phase_indices() # return the set of indices each phase start
 where we first set the trajectory data. The last two functions produce the flight phase labels, and
 the indices of the data point when a different flight phase starts.
 
-Accessing the WRAP parameters:
+## Accessing the WRAP parameters:
 
 ```python
 from openap import WRAP
@@ -160,4 +160,65 @@ param = wrap.finalapp_vs()
 param = wrap.landing_speed()
 param = wrap.landing_distance()
 param = wrap.landing_acceleration()
+```
+
+# Example data
+
+## Aircraft property data structure
+
+```python
+aircraft: Airbus A320
+fuselage:
+length: 37.57
+height: 4.14
+width: 3.95
+wing:
+area: 124
+span: 35.8
+mac: 4.29
+sweep: 25
+t/c: null
+flaps:
+type: single-slotted
+area: 21.1
+bf/b: 0.780
+limits:
+MTOW: 78000
+MLW: 66000
+OEW: 42600
+MFC: 24210
+MMO: 0.82
+ceiling: 12500
+cruise:
+height: 11000
+mach: 0.78
+engine:
+type: turbofan
+mount: wing
+number: 2
+default: CFM56-5A3
+options:
+A320-111: CFM56-5-A1
+A320-211: CFM56-5-A1
+A320-212: CFM56-5A3
+```
+
+## Drag polar data structure
+
+```python
+aircraft: Airbus A320
+cd0:
+clean: 0.018
+initclimb: 0.020
+finalapp: 0.024
+k:
+clean: 0.039
+initclimb: 0.036
+finalapp: 0.034
+e:
+clean: 0.798
+initclimb: 0.850
+finalapp: 0.902
+gears: 0.017
+mach_crit: 0.632
 ```
