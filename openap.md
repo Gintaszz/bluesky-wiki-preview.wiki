@@ -8,6 +8,18 @@ The OpenAP performance model allows for using different types of aircraft and ob
 + Kinematic (WRAP)
 + Navigation
 
+Libraries
++ **prop**: aircraft and engine properties
++ **thrust**: model to compute aircraft thrust
++ *drag**: model to compute aircraft drag
++ **fuel**: model to compute fuel consumption
++ **kinematic**: a utility library to access WRAP data
++ **aero**: common aeronautical conversions
++ **nav**: model to access navigation information
++ **segment**: a utility library to determine climb, cruise, descent, level flight
++ **phase**: a wrapper around segment, providing identification of all flight phases
++ **traj**: package contains a set of tools related with trajectory generation
+
 # Examples
 
 Get the aircraft and engine data:
