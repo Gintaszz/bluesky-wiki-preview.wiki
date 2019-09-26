@@ -2,6 +2,8 @@ The OpenAP performance model allows for using different types of aircraft and ob
 
 OpenAP is one of the performance models available in Bluesky.
 
+For more information refer to [OpenAP: The open-source aircraft performance model and associated toolkit](https://www.researchgate.net/publication/332013573_OpenAP_The_open-source_aircraft_performance_model_and_associated_toolkit)
+
 # Enable OpenAP
 
 In settings.cfg select the following option:
