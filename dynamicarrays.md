@@ -90,14 +90,14 @@ class Autopilot(DynamicArrays):
 
 ```
 
-Following this code, the autopilot now has a ```self.trk``` and a ```self.spd``` parameter (different from ```traf.trk``` and ```traf.spd```), which are automatically appended when new aircraft are created. But before that, the autopilot must be included in the Aircraft Parameter Register in ```traffic.py```:
+Following this code, the autopilot now has a ```self.trk``` and a ```self.spd``` parameter (different from ```traf.trk``` and ```traf.spd```), which are automatically appended when new aircraft are created. But before that, the autopilot must be included in the Aircraft Parameter Register. This adds two lines with 'Autopilot' to ```traffic.py```:
 
 ```python
 ...
 from bluesky.tools.dynamicarrays import DynamicArrays
 from bluesky.tools.dynamicarrays import RegisterElementParameters
 
-from .autopilot import Autopilot # <========================== new line
+from .autopilot import Autopilot
 ...
 
 class Traffic(DynamicArrays):
@@ -109,7 +109,7 @@ class Traffic(DynamicArrays):
             self.alt     = np.array([])  # altitude [m]
             ...
 
-            self.ap = Autopilot() # <========================== new line
+            self.ap = Autopilot() 
 
         self.ntraf = 0 # The number of aircraft in the simulation
 
@@ -121,3 +121,61 @@ The [create](CRE), [delete](DEL) and [reset](reset) functions in [Stack](stack) 
 ## Data types and creation values
 The Dynamic Arrays recognize aircraft state vectors of different data types. When new aircraft are created, standard values are appended to the arrays. These values depend on the data type of the vector:
 
+| Data Type     | Create Value  |
+| ------------- |:-------------:|
+| float         | 0.0           |
+| int           | 0             |
+| bool          | False         |
+| string        | ""            | 
+
+If any other values are required at creation, it is possible to directly set those afterwards. This can be seen in the autopilot class, for example:
+
+```python
+...
+class Autopilot(DynamicArrays):
+...
+    def create(self, n=1):
+        super(Autopilot, self).create(n)
+
+        # FMS directions
+        self.tas[-n:] = bs.traf.tas[-n:]
+        ...
+...
+```
+Please note that the array ```self.tas``` is first appended by ``` super().create(), which will append values of ```0.0``` to the end of the ```self.tas``` array. These values are then replaced by other values by the line ```self.tas[-n:] = bs.traf.tas[-n:]```.
+
+## Other Data Types
+Sometimes it is necessary to create aircraft arrays with other data types than those defined in the section above. An exampe of this can also be found in autopilot.py. For each aircraft, the autopilot stores a route parameter. The route object can have any size (some aircraft have complicated routes programmed, and others have simple routes), and it is therefore impossible to replace it with standard data types such as floats, ints or strings.
+
+To generate a route array for each aircraft, and to delete it, the code is added outside of the ```RegisterElementsParameters```:
+
+```python
+...
+from bluesky.tools.dynamicarrays import DynamicArrays, RegisterElementParameters
+
+class Autopilot(DynamicArrays):
+    def __init__(self):
+        # From here, define object arrays
+        with RegisterElementParameters(self):
+
+            # FMS directions
+            self.trk = np.array([])
+            self.spd = np.array([])
+            ...
+
+        # Route objects
+        self.route = []
+
+    def create(self, n=1):
+        super(Autopilot, self).create(n)
+        ...
+
+        # Route objects
+        self.route.extend([Route()] * n)
+
+    def delete(self, idx):
+        super(Autopilot, self).delete(idx)
+        
+        # Route objects
+        del self.route[idx]
+```
