@@ -166,7 +166,7 @@ param = wrap.landing_acceleration()
 
 ## Aircraft property data structure
 
-```python
+```yml
 aircraft: Airbus A320
 fuselage:
 length: 37.57
@@ -205,7 +205,7 @@ A320-212: CFM56-5A3
 
 ## Drag polar data structure
 
-```python
+```yml
 aircraft: Airbus A320
 cd0:
 clean: 0.018
