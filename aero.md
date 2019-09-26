@@ -25,11 +25,11 @@ BlueSky tools contains some useful aeronautic constants:
 * gamma2 = 3.5                (gamma/(gamma-1) for air)
 * beta = -0.0065              (\[K/m\] ISA temp gradient below tropopause)
 * Rearth = 6371000.           (m average earth radius)
-* a0  = np.sqrt(gamma $\prod$ R $\prod$ T0)   sea level speed of sound ISA
-\beta
+* a0 = np.sqrt(gamma $\prod$ R $\prod$ T0)   sea level speed of sound ISA
+
 ## Conversions
 In addition, the module contains some useful speed conversion tools. 
-
+$$e=mc^2$$,
 * True airspeed \[m/s\] to Mach number \[-\] conversion (mach2tas)
 * Equivalent airspeed \[m/s\] to true airspeed \[m/s\] (eas2tas)
 * True airspeed \[m/s\] to equivalent airspeed \[m/s\] (tas2eas)
