@@ -7,6 +7,7 @@ To give a visual example of the aircraft data structure:
 <tr><th>Aircraft Name </th><th> Altitude </th><th> Vertical Speed </th> </tr> 
 <tr><td>
 
+|--|
 |KLM01|
 |TUD19|
 |CNS03|
@@ -14,13 +15,17 @@ To give a visual example of the aircraft data structure:
 |JBM90|
 
 </td><td>
+|--|
 |123.45|
 |234.56|
 |000.00|
 |1357.7|
 |2468.00|
 </td><td>
-|b|1|2|3| 
-|--|--|--|--|
-|a|s|d|f|
+|--|
+|0.00|
+|0.00|
+|0.00|
+|0.00|
+|0.00|
 </td></tr> </table>
