@@ -37,6 +37,7 @@ Although ```traffic.py``` is the central module for aircraft state operations, v
 class Traffic(DynamicArrays):
 ...
     def UpdateGroundSpeed(self, simdt): 
+        ...
         # self.gsnorth: groundspeed in north direction [m/s]
         # self.tas: true airspeed [m/s]
         # self.hdg: aircraft heading [degrees]
@@ -44,6 +45,7 @@ class Traffic(DynamicArrays):
         self.gsnorth  = self.tas * np.cos(np.radians(self.hdg)) + windnorth
 ...
     def UpdatePosition(self, simdt):
+        ...
         # self.lat: latitude [deg]
         # simdt: simulation time step [s]
         # self.gsnorth: groundspeed in north direction [m/s]
@@ -51,6 +53,7 @@ class Traffic(DynamicArrays):
         self.lat = self.lat + np.degrees(simdt * self.gsnorth / Rearth)
 ...
     def UpdateAirSpeed(self, simdt, simt):
+        ...
         # Update heading
         # self.hdg: heading [deg]
         # simdt: simulation time step [s]
