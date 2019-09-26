@@ -2,11 +2,11 @@ The OpenAP performance model allows for using different types of aircraft and ob
 
 # Databases
 
-..*Aircraft
-..*Engines
-..*Drag polar
-..*Kinematic (WRAP)
-..*Navigation
++ Aircraft
++ Engines
++ Drag polar
++ Kinematic (WRAP)
++ Navigation
 
 # Examples
 
