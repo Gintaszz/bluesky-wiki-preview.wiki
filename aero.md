@@ -32,6 +32,8 @@ The aerodynamic functions in this module include:
 * Air density computation for a given altitude. This is done by calling the function _vdensity()_
 * Pressure, air density and temperature computation for a given altitude. This is done by calling the function _vatmos()_
 
+***
+
 ## Conversions
 In addition, the module contains some useful speed conversion tools. 
 
