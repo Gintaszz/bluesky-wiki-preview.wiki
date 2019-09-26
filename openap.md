@@ -21,13 +21,11 @@ performance_model = 'openap'
 # Available Aircraft Types
 
 Types of fix wing aircraft are defined in:
-
-(bluesky\data\performance\OpenAP\fixwing\aircraft.json)
+[a link](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/data/performance/OpenAP/fixwing/aircraft.json)
 
 For rotors aircraft, the types are defined in:
-```python
-bluesky\data\performance\OpenAP\rotor\aircraft.json
-```
+[a link](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/data/performance/OpenAP/rotor/aircraft.json)
+
 The name of each aircraft object identifies the name which should be used to create each aircraft type.
 
 
