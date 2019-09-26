@@ -12,15 +12,14 @@ The OpenAP performance model allows for using different types of aircraft and ob
 
 Get the aircraft and engine data:
 
-```from openap import prop
+``` from openap import prop
 
 aircraft = prop.aircraft('A320')
 engine = prop.engine('CFM56-5B4')
 ```
-
 Compute maximum aircraft engine thrust:
 
-```from openap import Thrust
+``` from openap import Thrust
 
 thrust = Thrust(ac='A320', eng='CFM56-5B4')
 
@@ -28,10 +27,9 @@ T = thrust.takeoff(tas=100, alt=0)
 T = thrust.climb(tas=200, alt=20000, roc=1000)
 T = thrust.cruise(tas=230, alt=32000)
 ```
-
 Compute the aircraft drag:
 
-```from openap import Drag
+``` from openap import Drag
 
 drag = Drag(ac='A320')
 
@@ -39,10 +37,9 @@ D = drag.clean(mass=60000, tas=200, alt=20000, path_angle=5)
 D = drag.nonclean(mass=60000, tas=150, alt=100, flap_angle=20,
                   path_angle=10, landing_gear=True)
 ```
-
 Compute the fuel flow:
 
-```from openap import FuelFlow
+``` from openap import FuelFlow
 
 ff = FuelFlow(ac='A320', eng='CFM56-5B4')
 
@@ -51,10 +48,9 @@ FF = ff.takeoff(tas=100, alt=0, throttle=1)
 FF = ff.enroute(mass=60000, tas=200, alt=20000, path_angle=3)
 FF = ff.enroute(mass=60000, tas=230, alt=32000, path_angle=0)
 ```
-
 Accessing the WRAP parameters:
 
-```from openap import WRAP
+``` from openap import WRAP
 
 wrap = WRAP(ac='A320')
 
