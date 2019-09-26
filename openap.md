@@ -11,7 +11,7 @@ The OpenAP performance model allows for using different types of aircraft and ob
 Libraries
 + **prop**: aircraft and engine properties
 + **thrust**: model to compute aircraft thrust
-+ *drag**: model to compute aircraft drag
++ **drag**: model to compute aircraft drag
 + **fuel**: model to compute fuel consumption
 + **kinematic**: a utility library to access WRAP data
 + **aero**: common aeronautical conversions
