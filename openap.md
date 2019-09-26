@@ -20,7 +20,8 @@ engine = prop.engine('CFM56-5B4')
 ```
 Compute maximum aircraft engine thrust:
 
-``` from openap import Thrust
+``` 
+from openap import Thrust
 
 thrust = Thrust(ac='A320', eng='CFM56-5B4')
 
@@ -30,7 +31,8 @@ T = thrust.cruise(tas=230, alt=32000)
 ```
 Compute the aircraft drag:
 
-``` from openap import Drag
+``` 
+from openap import Drag
 
 drag = Drag(ac='A320')
 
@@ -40,7 +42,8 @@ D = drag.nonclean(mass=60000, tas=150, alt=100, flap_angle=20,
 ```
 Compute the fuel flow:
 
-``` from openap import FuelFlow
+``` 
+from openap import FuelFlow
 
 ff = FuelFlow(ac='A320', eng='CFM56-5B4')
 
@@ -51,7 +54,8 @@ FF = ff.enroute(mass=60000, tas=230, alt=32000, path_angle=0)
 ```
 Accessing the WRAP parameters:
 
-``` from openap import WRAP
+``` 
+from openap import WRAP
 
 wrap = WRAP(ac='A320')
 
