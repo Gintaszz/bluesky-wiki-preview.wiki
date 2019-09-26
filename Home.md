@@ -25,4 +25,5 @@ This wiki provides the documentation for installing, running, and modifying Blue
         * [[The Stack module|stack]]
         * [[The settings module|settings]]
         * [[BlueSky tools|tools]]
+        * [[OpenAP aircraft performance module|openap]]
 * [[Projects that use(d) BlueSky|Projects]]
