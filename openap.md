@@ -31,10 +31,10 @@ For rotors aircraft, the types are defined in:
 The name of each aircraft object identifies the name which should be used to create each aircraft type.
 
 
-# Libraries
-+ **thrust**: model to compute aircraft thrust
-+ **drag**: model to compute aircraft drag
-+ **fuel**: model to compute fuel consumption
-+ **kinematic**: a utility library to access WRAP data
-+ **phase**: a wrapper around segment, providing identification of all flight phases=
+# Calculations
++ **thrust**: aircraft net thrust calculated based on drag
++ **drag**: aircraft drag calculation based on OpenAP drag polar
++ **fuel**: fuel flow calcutation
++ **limtis**: flight envelop based on WRAP model
++ **phase**: flight phase calculation based on altitude, speed, vertical rate
 
