@@ -1,5 +1,5 @@
 # Aerodynamic functions 
-*E*~0~=*mc*^2^
+
 This module contains a set of standard aerodynamic functions and constants used in aeronautics.
 
 ## Functions 
@@ -25,7 +25,7 @@ BlueSky tools contains some useful aeronautic constants:
 * gamma2 = 3.5                (gamma/(gamma-1) for air)
 * beta = -0.0065              (\[K/m\] ISA temp gradient below tropopause)
 * Rearth = 6371000.           (m average earth radius)
-* a0 = np.sqrt(gamma $\prod$ R $\prod$ T0)   sea level speed of sound ISA
+* a0 = np x sqrt(gamma x R x T0)   sea level speed of sound ISA
 
 ## Conversions
 In addition, the module contains some useful speed conversion tools. 
