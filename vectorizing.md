@@ -34,44 +34,31 @@ The benefit of having all aircraft data in arrays is that updating the altitude 
 Although ```traffic.py``` is the central module for aircraft state operations, vectorization is used in many different classes and files in Bluesky, e.g. in conflict resolution, aerodynamics and performance limits. A few examples of usage in ```traffic.py``` are given below:
 
 ```python
-class Traffic(DynamicArrays):
-...
-    def UpdateGroundSpeed(self, simdt): 
-        ...
-        # self.gsnorth: groundspeed in north direction [m/s]
-        # self.tas: true airspeed [m/s]
-        # self.hdg: aircraft heading [degrees]
-        # windnorth: wind speed in north direction [m/s]
-        self.gsnorth  = self.tas * np.cos(np.radians(self.hdg)) + windnorth
-...
-    def UpdatePosition(self, simdt):
-        ...
-        # self.lat: latitude [deg]
-        # simdt: simulation time step [s]
-        # self.gsnorth: groundspeed in north direction [m/s]
-        # Rearth: Radius of the standard earth model [m]
-        self.lat = self.lat + np.degrees(simdt * self.gsnorth / Rearth)
-...
-    def UpdateAirSpeed(self, simdt, simt):
-        ...
-        # Update heading
-        # self.hdg: heading [deg]
-        # simdt: simulation time step [s]
-        # turnrate: turning speed [deg/s]
-        # self.swhdgsel: boolean switch whether a specific heading should be followed [-]
-        # delhdg: difference between current and desired heading [deg]
-        self.hdg = (self.hdg + simdt * turnrate * self.swhdgsel * np.sign(delhdg)) % 360.
-...
-```
-```python
-...
-def vatmos(h):  # h in m
-...
-    # Pressure
-    # p: air pressure [Pa]
-    # rho: air density [kg/m3]
-    # R: universal gas constant [-]
-    # T: temperature [K]
-    p = rho * R * T
-...
+
+# self.gsnorth: groundspeed in north direction [m/s]
+# self.tas: true airspeed [m/s]
+# self.hdg: aircraft heading [degrees]
+# windnorth: wind speed in north direction [m/s]
+self.gsnorth  = self.tas * np.cos(np.radians(self.hdg)) + windnorth
+
+# self.lat: latitude [deg]
+# simdt: simulation time step [s]
+# self.gsnorth: groundspeed in north direction [m/s]
+# Rearth: Radius of the standard earth model [m]
+self.lat = self.lat + np.degrees(simdt * self.gsnorth / Rearth)
+
+# Update heading
+# self.hdg: heading [deg]
+# simdt: simulation time step [s]
+# turnrate: turning speed [deg/s]
+# self.swhdgsel: boolean switch whether a specific heading should be followed [-]
+# delhdg: difference between current and desired heading [deg]
+self.hdg = (self.hdg + simdt * turnrate * self.swhdgsel * np.sign(delhdg)) % 360.
+
+# Pressure
+# p: air pressure [Pa]
+# rho: air density [kg/m3]
+# R: universal gas constant [-]
+# T: temperature [K]
+p = rho * R * T
 ```
