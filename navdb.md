@@ -31,7 +31,7 @@ awupfl|int|highest flight level
 ## Airport properties
 Name|Value|Description
 ----|-----|-----------
-apid|string|4-character identifier
+apid|string|ICAO 4-character identifier
 apname|string|full name
 aplat|deg|latitude
 aplon|deg|longitude
@@ -56,3 +56,8 @@ coname|string|full name
 cocode2|string|2-character (A2) code
 cocode3|string|3-character (A3) code
 conr|integer|country number
+
+## Runway threshold data
+Name|Value|Description
+----|-----|-----------
+rwythresholds|-|runway threshold data: ICAO airport code, runway identifier, latitude, longitude, bearing
