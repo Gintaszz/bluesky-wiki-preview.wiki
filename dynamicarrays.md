@@ -1,4 +1,6 @@
 # Dynamic Arrays
+_Dynamic Arrays are the preferred way in Bluesky to store vectorized aircraft data. Functions for appending, shortening and resetting Dynamic Arrays are automatically executed. This greatly reduces the size of the code, while improving readability and flexibility._
+
 Aircraft state information in Bluesky is vectorized as much as possible. This means that many arrays exist that contain aircraft parameters. Examples of these parameters are the aircraft name, speed and fuel consumption. At the moment of writing, Bluesky contains over 100 different state parameters. 
 
 Let's say that a simulation contains 42 different aircraft at a given time. This means that now over 100 arrays of length 42 exist.
