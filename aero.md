@@ -2,7 +2,7 @@
 This module contains a set of standard aerodynamic functions, constants and conversions used in aeronautics.
 
 ## Constants 
-BlueSky tools contains some useful aeronautic constants:
+The constants used in BlueSky consist of:
 
 * kts = 0.514444              (m/s of 1 knot)
 * ft  = 0.3048                (m of 1 foot)
