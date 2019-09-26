@@ -41,8 +41,16 @@ The name of each aircraft object identifies the name which should be used to cre
 ## Example - Use of thrust library:
 
 Compute fuel flow:
+
 ```python
-from openap import thrust
+from openap import  coeff,thrust
+
+actype = 'A320'
+self.coeff = coeff.Coefficient()
+
+# populate fuel flow model
+es = self.coeff.acs_fixwing[actype]['engines']
+e = es[list(es.keys())[0]]
  
  """Compute fuel flow based on engine icao fuel flow model
   Args:
