@@ -43,7 +43,15 @@ The name of each aircraft object identifies the name which should be used to cre
 + **phase**: a wrapper around segment, providing identification of all flight phases
 + **traj**: package contains a set of tools related with trajectory generation
 
+Use of navigation library:
 
+```python
+from openap import nav
+print(nav.airport(’EHAM’))
+print(nav.closest_airport(52.011, 4.357))
+print(nav.fix(’EH155’))
+print(nav.closest_fix(52.011, 4.357))
+```
 
 # Examples
 
