@@ -19,7 +19,7 @@ performance_model = 'openap'
 + Kinematic (based on the results of a data-driven statistical model (WRAP))
 + Navigation
 
-Libraries
+# Libraries
 + **prop**: aircraft and engine properties
 + **thrust**: model to compute aircraft thrust
 + **drag**: model to compute aircraft drag
