@@ -5,7 +5,8 @@ This module contains a set of standard aerodynamic functions and constants used 
 ## Functions 
 
 ## Constants 
-The aeronautic constants consist of:
+BlueSky tools contains some useful aeronautic constants:
+
 * kts = 0.514444              (m/s of 1 knot)
 * ft  = 0.3048                (m of 1 foot)
 * fpm = ft/60.                (feet per minute)
@@ -25,7 +26,7 @@ The aeronautic constants consist of:
 * beta = -0.0065              (\[K/m\] ISA temp gradient below tropopause)
 * Rearth = 6371000.           (m average earth radius)
 * a0  = np.sqrt(gamma $\prod$ R $\prod$ T0)   sea level speed of sound ISA
-
+\beta
 ## Conversions
 In addition, the module contains some useful speed conversion tools. 
 
