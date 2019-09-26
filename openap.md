@@ -20,6 +20,16 @@ performance_model = 'openap'
 + Kinematic (based on the results of a data-driven statistical model (WRAP))
 + Navigation
 
+Use of navigation library:
+
+```python
+from openap import nav
+print(nav.airport(’EHAM’))
+print(nav.closest_airport(52.011, 4.357))
+print(nav.fix(’EH155’))
+print(nav.closest_fix(52.011, 4.357))
+```
+
 # Available Aircraft Types
 
 Types of fix wing aircraft are defined in:
@@ -52,6 +62,9 @@ from openap import prop
 
 aircraft = prop.aircraft('A320')
 engine = prop.engine('CFM56-5B4')
+
+print(aircraft[’wing’][’span’])
+print(engine[’max_thrust’])
 ```
 Compute maximum aircraft engine thrust:
 
@@ -64,6 +77,9 @@ T = thrust.takeoff(tas=100, alt=0)
 T = thrust.climb(tas=200, alt=20000, roc=1000)
 T = thrust.cruise(tas=230, alt=32000)
 ```
+where the inputs of the function are true airspeed (in knots), altitude (in feet), and rate of climb
+(in feet/minute). The outputs are maximum thrust forces (in Newton).
+
 Compute the aircraft drag:
 
 ```python
@@ -75,6 +91,10 @@ D = drag.clean(mass=60000, tas=200, alt=20000, path_angle=5)
 D = drag.nonclean(mass=60000, tas=150, alt=100, flap_angle=20,
                   path_angle=10, landing_gear=True)
 ```
+the inputs of this functions are mass (in kilogram), true airspeed (in knots), and altitude (in feet).
+The outputs are drag force (in Newton).
+
+
 Compute the fuel flow:
 
 ```python
@@ -87,6 +107,22 @@ FF = ff.takeoff(tas=100, alt=0, throttle=1)
 FF = ff.enroute(mass=60000, tas=200, alt=20000, path_angle=3)
 FF = ff.enroute(mass=60000, tas=230, alt=32000, path_angle=0)
 ```
+the inputs of this functions are thrust (in Newton), mass (in kilogram), true airspeed (in knots),
+altitude (in feet), flight path angle (in degrees), and throttle setting (between 0 and 1).
+
+Inferring flight phase:
+
+```python
+from openap import FlightPhase
+FP = FlightPhase()
+FP.set_trajectory(ts, alt, spd, roc)
+labels = FP.phaselabel() # produce the phase label for each data point
+indices = FP.flight_phase_indices() # return the set of indices each phase starts
+```
+
+where we first set the trajectory data. The last two functions produce the flight phase labels, and
+the indices of the data point when a different flight phase starts.
+
 Accessing the WRAP parameters:
 
 ```python
