@@ -113,3 +113,9 @@ class Traffic(DynamicArrays):
 
 ...
 ```
+
+The [create](CRE), [delete](DEL) and [reset](reset) functions in [Stack](stack) all refer to the top level functions in ```traffic.py```. Since the autopilot is now registered as an subclass that contains aircraft parameters, these top level functions will automatically be carried down to the autopilot. In this way, all of the 100+ state arrays for the aircraft can be automatically updated whenever the number of aircraft changes.
+
+## Data types and creation values
+The Dynamic Arrays recognize aircraft state vectors of different data types. When new aircraft are created, standard values are appended to the arrays. These values depend on the data type of the vector:
+
