@@ -26,8 +26,11 @@ In addition, the module contains some useful speed conversion tools.
 
 ## Examples
 ```python
+# Create arrays of altitude h and tas:
 h = np.array([0, 1000, 2000])
 tas = np.array([100,450,300])
+
+# Compute aero results and print:
 p, rho, T  = vatmos(h)
 print('vvsound:',vvsound(h))
 print('mach:',vtas2mach(tas,h))
