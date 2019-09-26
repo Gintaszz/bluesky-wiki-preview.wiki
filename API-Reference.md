@@ -6,4 +6,4 @@
 * [[The Network module|network]]
 * [[The settings module|settings]]
 * [[BlueSky tools|tools]]
-* [[Aircraft Performance model]]
+* [[OpenAP aircraft performance module|openap]]
