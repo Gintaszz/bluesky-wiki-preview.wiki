@@ -1,4 +1,5 @@
-This module contains a set of standard aerodynamic functions and constants used in aeronautics.
+# Aerodynamic functions 
+This module contains a set of standard aerodynamic functions, constants and conversions used in aeronautics.
 
 ## Constants 
 BlueSky tools contains some useful aeronautic constants:
@@ -27,12 +28,9 @@ BlueSky tools contains some useful aeronautic constants:
 ## Functions 
 The aerodynamic functions in this module include:
 
-* Computing the speed of sound \[m/s\] for a given altitude \[m\]. This can be done by calling the function _vvsound()_
-* Computing the air density for a given altitude. This can be done by calling the function _vdensity()_
-* 
-
-
-
+* Speed of sound \[m/s\] computation for a given altitude \[m\]. This is done by calling the function _vvsound()_
+* Air density computation for a given altitude. This is done by calling the function _vdensity()_
+* Pressure, air density and temperature computation for a given altitude. This is done by calling the function _vatmos()_
 
 ## Conversions
 In addition, the module contains some useful speed conversion tools. 
