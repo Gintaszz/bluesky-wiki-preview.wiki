@@ -3,4 +3,113 @@ Aircraft state information in Bluesky is vectorized as much as possible. This me
 
 Let's say that a simulation contains 42 different aircraft at a given time. This means that now over 100 arrays of length 42 exist.
 
-Whenever a new aircraft is [created](CRE), the initial values of the aircraft should be appended to all state vectors. When an aircraft is [removed](DEL) from the simulation, its index should be found and all the state values should be removed from the arrays.  When the simulation is [reset](RESET), all 
+Whenever a new aircraft is [created](CRE), the initial values of the aircraft should be appended to all state vectors. When an aircraft is [removed](DEL) from the simulation, its index should be found and all the state values should be removed from the arrays.  When the simulation is [reset](RESET), all state arrays should be replaced by arrays of length 0.
+
+This would require three new lines of code for each aircraft parameter in the simulation. That would make the files large and fragile, and vulnerable for type errors. The solution is to use Dynamic Arrays.
+
+## Principle
+Any subclass of traffic.py that contains aircraft state parameters can be a child class of the Dynamic Arrays class. When using the Parameter Register in the Dynamic Arrays class, state arrays will be **automatically** appended, shortened or reset if the number of aircraft in the simulation changes.
+
+## Usage
+We will use the files of the [traffic](traffic) and [autopilot](ap) modules as examples in the explanation. Let's focus on the traffic file first. When creating these modules, the classes are initialized as Dynamic Arrays:
+
+```python
+...
+from bluesky.tools.dynamicarrays import DynamicArrays
+...
+
+class Traffic(DynamicArrays):
+    def __init__(self):
+...
+```
+
+Now that the traffic class is a Dynamic Array, we can call the Register. Every parameter that is initialized within the Register indentation will be saved as an aircraft parameter, of which the length should be the same as the number of aircraft.
+
+```python
+...
+from bluesky.tools.dynamicarrays import DynamicArrays
+from bluesky.tools.dynamicarrays import RegisterElementParameters
+
+...
+
+class Traffic(DynamicArrays):
+    def __init__(self):
+        with RegisterElementParameters(self):
+            # Initialize all the aircraft parameters
+            self.lat     = np.array([])  # latitude [deg]
+            self.lon     = np.array([])  # longitude [deg]
+            self.alt     = np.array([])  # altitude [m]
+            ...
+
+        self.ntraf = 0 # The number of aircraft in the simulation
+
+...
+```
+
+After this code, traffic is now a dynamic array. This means that when the number of aircraft changes, the corresponding functions in DynamicArrays.py can be called:
+
+```python
+class Traffic(DynamicArrays):
+    ...
+    def delete(self, acid):
+        """Delete an aircraft"""
+
+        # Look up index of aircraft
+        idx = self.id2idx(acid)
+
+        # Delete all aircraft parameters
+        super(Traffic, self).delete(idx)
+
+        # Decrease number of aircraft
+        self.ntraf = self.ntraf - 1
+
+...
+```
+
+The line ```super(Traffic, self).delete(idx) ``` calls the function of the parent class of Traffic: the Dynamic Array. This function deletes all aircraft with index ```idx```. Similar super functions exist for create() and reset().
+
+## Usage for subclasses of traffic
+In Bluesky, traffic is the top class for all code about flight. Modules that add code about atm operations are subclasses of Traffic. An example of this is the [autopilot](ap) module. This module contains state information about the autopilot in the simulation, and is therefore also a Dynamic Array:
+
+```python
+from bluesky.tools.dynamicarrays import DynamicArrays, RegisterElementParameters
+
+class Autopilot(DynamicArrays):
+    def __init__(self):
+        self.dt = 1.01   # interval for fms
+
+        # From here, define object arrays
+        with RegisterElementParameters(self):
+
+            # FMS directions
+            self.trk = np.array([])
+            self.spd = np.array([])
+            ...
+
+```
+
+Following this code, the autopilot now has a ```self.trk``` and a ```self.spd``` parameter (different from ```traf.trk``` and ```traf.spd```), which are automatically appended when new aircraft are created. But before that, the autopilot must be included in the Aircraft Parameter Register in ```traffic.py```:
+
+```python
+...
+from bluesky.tools.dynamicarrays import DynamicArrays
+from bluesky.tools.dynamicarrays import RegisterElementParameters
+
+from .autopilot import Autopilot # <========================== new line
+...
+
+class Traffic(DynamicArrays):
+    def __init__(self):
+        with RegisterElementParameters(self):
+            # Initialize all the aircraft parameters
+            self.lat     = np.array([])  # latitude [deg]
+            self.lon     = np.array([])  # longitude [deg]
+            self.alt     = np.array([])  # altitude [m]
+            ...
+
+            self.ap = Autopilot() # <========================== new line
+
+        self.ntraf = 0 # The number of aircraft in the simulation
+
+...
+```
