@@ -32,26 +32,34 @@ The name of each aircraft object identifies the name which should be used to cre
 
 
 # Libraries
-+ **prop**: aircraft and engine properties
 + **thrust**: model to compute aircraft thrust
 + **drag**: model to compute aircraft drag
 + **fuel**: model to compute fuel consumption
 + **kinematic**: a utility library to access WRAP data
-+ **aero**: common aeronautical conversions
-+ **nav**: model to access navigation information
-+ **segment**: a utility library to determine climb, cruise, descent, level flight
-+ **phase**: a wrapper around segment, providing identification of all flight phases
-+ **traj**: package contains a set of tools related with trajectory generation
++ **phase**: a wrapper around segment, providing identification of all flight phases=
 
-## Example - Use of navigation library:
+## Example - Use of thrust library:
 
+Compute fuel flow:
 ```python
-from openap import nav
-print(nav.airport(’EHAM’))
-print(nav.closest_airport(52.011, 4.357))
-print(nav.fix(’EH155’))
-print(nav.closest_fix(52.011, 4.357))
+from openap import thrust
+ 
+ """Compute fuel flow based on engine icao fuel flow model
+  Args:
+        thrust_ratio (1D-array): thrust ratio between 0 and 1
+        n_engines (1D-array): number of engines on the aircraft
+        ff_idl (1D-array): fuel flow - idle thrust
+        ff_app (1D-array): fuel flow - approach
+        ff_co (1D-array): fuel flow - climb out
+        ff_to (1D-array): fuel flow - takeoff
+
+    Returns:
+        list of coeff: [a, b, c], fuel flow calc: ax^2 + bx + c
+    """
+   
+coeff_a, coeff_b, coeff_c = thrust.compute_eng_ff_coeff(e['ff_idl'], e['ff_app'], e['ff_co'], e['ff_to'])
 ```
+
 
 # Examples
 
