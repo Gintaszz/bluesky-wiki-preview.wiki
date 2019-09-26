@@ -28,7 +28,8 @@ class Traffic(DynamicArrays):
 
 ```
 (For the purpose of ```DynamicArrays```, see [this link](dynamicarrays))
-The benefit of having all aircraft data in arrays is that updating the altitude is much faster when vectorized arrays are used, then when each aircraft computes its altitude on its own. Also the line of code stays the same, independent of the number of aircraft in the simulation.
+
+The benefit of having all aircraft data in arrays is that updating the altitude is much faster when vectorized arrays are used, than when each aircraft computes its altitude on its own. Also the line of code stays the same, independent of the number of aircraft in the simulation. This applies to all kinds of computations that are performed on the aircraft states, ranging from fuel consumption to navigation.
 
 Although ```traffic.py``` is the central module for aircraft state operations, vectorization is used in many different classes and files in Bluesky, e.g. in conflict resolution, aerodynamics and performance limits. A few examples of usage in ```traffic.py``` are given below:
 
