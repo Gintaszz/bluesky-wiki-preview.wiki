@@ -35,4 +35,12 @@ class Box(Shape):
         self.lon1 = max(coordinates[1], coordinates[3])
 ...
 ``` 
+Now that the shape has been defined, we can call the Register. 
+
+```python 
+...
+from bluesky.tools.areafilter import areafilter 
+...
+```
+As shown in this example, different shapes can be incorporated to the areafilter.py. 
 
