@@ -147,10 +147,11 @@ Please note that the array ```self.tas``` is first appended by ``` super().creat
 ## Other Data Types
 Sometimes it is necessary to create aircraft arrays with other data types than those defined in the section above. An exampe of this can also be found in autopilot.py. For each aircraft, the autopilot stores a route parameter. The route object can have any size (some aircraft have complicated routes programmed, and others have simple routes), and it is therefore impossible to replace it with standard data types such as floats, ints or strings.
 
-To generate a route array for each aircraft, and to delete it, the code is added outside of the ```RegisterElementsParameters```:
+To generate a route array for each aircraft, and to delete it, the code is added outside of the ```RegisterElementsParameters```. In the example below, these are the lines with ```self.route```:
 
 ```python
 ...
+from .route import Route
 from bluesky.tools.dynamicarrays import DynamicArrays, RegisterElementParameters
 
 class Autopilot(DynamicArrays):
