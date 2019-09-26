@@ -61,14 +61,3 @@ conr|integer|country number
 Name|Value|Description
 ----|-----|-----------
 rwythresholds|-|runway threshold data: ICAO airport code, runway identifier, latitude, longitude, bearing
-
-The Navdatabase object allows to:
-* [define a custom waypoint](https://github.com/TUDelft-CNS-ATM/bluesky/wiki/DEFWPT)
-* [get a waypoint id to access its data](getwpidx)
-* [get an airport id to access its data](getaptidx)
-* [get the closest waypoint to a given location](getwpinear)
-* [get the closest airport to a given location](getapinear)
-* [get waypoints' indices inside a specified box](getwpinside)
-* [get airports' indices inside a specified box](getapinside)
-* [get a list of all runways of a given airport](listairway)
-* [get a list of connecting airway legs](listconnections)
