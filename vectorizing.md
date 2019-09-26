@@ -7,14 +7,67 @@ To give a visual example of the aircraft data structure:
 |--|--|--|--|--|--|
 
 |Altitude\[m\]| 123.45 | 7000.00 | 505.26 | 5682.89 | 1357.91|
+|--|--|--|--|--|--|
 
 |Vertical Speed \[m/s\]| 24.12| 00.00 | 00.00 | -4.78 | 00.00|
+|--|--|--|--|--|--|
 
+These aircraft vectors can be lists, for example for storing aircraft names. They can also be Numpy arrays, for storing numeric values. When performing computations in the simulations, Numpys array operations can be used to perform computations for all aircraft at once. The core of these aircraft computations is in the file ```traffic.py```. In the simulation step, the code looks like the following:
 
-| Aircraft Name || Altitude \[m\]|| Vertical speed \[m/s\]|
-| ------------- |--|:-------------:|--| :-----:|
-| KLM01      || 123.45 || 24.12 |
-| TUD02      || 7000.00      ||   00.00 |
-| CNS03      || 505.26       ||    00.00 |
-| ATM04      || 5682.89      ||    -4.78 |
-| JBM05      || 1357.91      ||    00.00 |
+```python
+...
+class Traffic(DynamicArrays):
+...
+    def UpdatePosition(self, simdt):
+        # Update position:
+        # self.alt: altitude [m]
+        # self.vs: vertical speed [m/s]
+        # simdt: simulation time step [s]
+        self.alt = self.alt + self.vs * simdt
+        ...
+
+```
+(For the purpose of ```DynamicArrays```, see [this link](dynamicarrays))
+The benefit of having all aircraft data in arrays is that updating the altitude is much faster when vectorized arrays are used, then when each aircraft computes its altitude on its own. Also the line of code stays the same, independent of the number of aircraft in the simulation.
+
+Although ```traffic.py``` is the central module for aircraft state operations, vectorization is used in many different classes and files in Bluesky, e.g. in conflict resolution, aerodynamics and performance limits. A few examples of usage in ```traffic.py``` are given below:
+
+```python
+class Traffic(DynamicArrays):
+...
+    def UpdateGroundSpeed(self, simdt): 
+        # self.gsnorth: groundspeed in north direction [m/s]
+        # self.tas: true airspeed [m/s]
+        # self.hdg: aircraft heading [degrees]
+        # windnorth: wind speed in north direction [m/s]
+        self.gsnorth  = self.tas * np.cos(np.radians(self.hdg)) + windnorth
+...
+    def UpdatePosition(self, simdt):
+        # self.lat: latitude [deg]
+        # simdt: simulation time step [s]
+        # self.gsnorth: groundspeed in north direction [m/s]
+        # Rearth: Radius of the standard earth model [m]
+        self.lat = self.lat + np.degrees(simdt * self.gsnorth / Rearth)
+...
+    def UpdateAirSpeed(self, simdt, simt):
+        # Update heading
+        # self.hdg: heading [deg]
+        # simdt: simulation time step [s]
+        # turnrate: turning speed [deg/s]
+        # self.swhdgsel: boolean switch whether a specific heading should be followed [-]
+        # delhdg: difference between current and desired heading [deg]
+        self.hdg = (self.hdg + simdt * turnrate * self.swhdgsel * np.sign(delhdg)) % 360.
+...
+```
+```python
+...
+def vatmos(h):  # h in m
+...
+    # Pressure
+    # p: air pressure [Pa]
+    # rho: air density [kg/m3]
+    # R: universal gas constant [-]
+    # T: temperature [K]
+    p = rho * R * T
+...
+```
