@@ -1,2 +1,2 @@
 # Dynamic Arrays
-page about da's
+Aircraft state information in Bluesky is vectorized as much as possible. This means that many arrays exist that contain aircraft parameters. Examples of these parameters are the aircraft name, speed and fuel consumption. At the moment of writing, Bluesky contains over 100 different state parameters. Therefore, if a simulation would contain 42 different aircraft at a given time, over 100 arrays of length 42 exist.
