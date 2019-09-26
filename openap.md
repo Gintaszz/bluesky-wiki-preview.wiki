@@ -10,7 +10,6 @@ In settings.cfg select the following option:
 performance_model = 'openap'
 ```
 
-
 # Databases
 
 + Aircraft
@@ -23,15 +22,13 @@ performance_model = 'openap'
 
 Types of fix wing aircraft are defined in:
 
-```python
-bluesky\data\performance\OpenAP\fixwing\aircraft.json
-```
+(bluesky\data\performance\OpenAP\fixwing\aircraft.json)
 
 For rotors aircraft, the types are defined in:
 ```python
 bluesky\data\performance\OpenAP\rotor\aircraft.json
 ```
-The name of each aircraft object identifies the name which should be used to create each aicraft.
+The name of each aircraft object identifies the name which should be used to create each aircraft type.
 
 
 # Libraries
