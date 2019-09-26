@@ -1,5 +1,5 @@
 # Aerodynamic functions 
-
+*E*~0~=*mc*^2^
 This module contains a set of standard aerodynamic functions and constants used in aeronautics.
 
 ## Functions 
