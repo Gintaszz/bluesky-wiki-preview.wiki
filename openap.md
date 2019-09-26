@@ -1,11 +1,22 @@
-The OpenAP performance model allows for using different types of aircraft and obtaining the performance results.
+The OpenAP performance model allows for using different types of aircraft and obtaining the performance results. For each aircraft type, parameters such as dimensions, limits, nominal cruise condition, and engine options are given.
+
+OpenAP is one of the performance models available in Bluesky.
+
+# Enable OpenAP
+
+In settings.cfg select the following option:
+```python
+# Select the performance model. options: 'openap', 'bada', 'legacy'
+performance_model = 'openap'
+```
+
 
 # Databases
 
 + Aircraft
 + Engines
 + Drag polar
-+ Kinematic (WRAP)
++ Kinematic (based on the results of a data-driven statistical model (WRAP))
 + Navigation
 
 Libraries
