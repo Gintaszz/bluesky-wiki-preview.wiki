@@ -1,6 +1,6 @@
 # The navdb object
 
-The Navdatabase object serves as a global navigation database. It contains data on waypoints, airports, airways, flight information regions (FIRs), and ICAO country codes.
+The Navdatabase object serves as a global navigation database. It contains data on waypoints, airports, airways, flight information regions (FIRs), and ICAO country codes.  
 
 ## Waypoint/Navaid properties 
 Name|Value|Description
@@ -43,7 +43,7 @@ apelev|m|field elevation above mean sea level
 ## FIR properties
 Name|Value|Description
 ----|-----|-----------
-fir|string|fir name
+fir|string|FIR name
 firlat0|deg|start latitude of a line of border
 firlon0|deg|start longitude of a line of border
 firlat1|deg|end latitude of a line of border
