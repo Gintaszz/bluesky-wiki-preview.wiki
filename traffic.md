@@ -86,5 +86,5 @@ The traffic object has several child objects with specific functionality:
 * [[Pilot logic|pilot]]
 * [[ASAS/CD&R|asasapi]]
 * [[ADS-B model|adsb]]
-* [[Wind model|windapi]]
+* [[Wind model|windsim]]
 * [[Turbulence model|turbulence]]
