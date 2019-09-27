@@ -27,7 +27,29 @@ print(qdr,dist)
 OUT: -39.76323481565359 577.2634174193117
 ...
 ```
-3. Calculating the distance using the [haversine](https://en.wikipedia.org/wiki/Haversine_formula) formulae and average radius using WSG84. 
+3. Calculating the distance using the [haversine](https://en.wikipedia.org/wiki/Haversine_formula) formulae with input lat/lon in degrees and major semi-axis (a = 6378137.0). An example is given below:
+
+### Example 3: 
+```python
+...
+IN: 45, 12, 52, 2 (latd1,lond1, latd2, lond2)
+# call function and compute distance \[m\] 
+d = latlondist(45,12,52,2)
+print(d)
+OUT: 1069091.8490605652
+...
+```
+4. Calculating the gravity acceleration at a given latitude according to [WGS'84](https://en.wikipedia.org/wiki/World_Geodetic_System) definition with input: gravity acceleration at the equator, which is 9.7803m/s^2; the earth's eccentricity, which is around 6.694e-3; and a constant k (0.001932), which is derived from the flattening. An example of this equation is shown below:
+
+```python 
+...
+IN: 45 (latd)
+# call function and compute gravity acceleration for the given latitude \[deg\]
+gravity = wgsg(45)
+print(gravity)
+OUT: 9.806172153520823
+...
+```
 
 
 
