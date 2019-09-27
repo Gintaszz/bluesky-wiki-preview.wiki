@@ -10,3 +10,9 @@ The following scenario is an example of how to define the full path of an aicraf
 00:00:01.11>LNAV,AC0001,ON
 00:00:01.11>VNAV,AC0001,ON
 ```
+
+The aircraft starts at an altitude of 300ft and will climb towards 36000ft. The altitude will be reached as soon as other altitude constraints allow it for climbs and as late as possible for descents (standard Top of Climb and Top of Descent logic).
+
+The speed at each waypoint is the speed for the leg towards this waypoint.
+
+Once the cruising phase is finished, aircraft will descend towards the ground.
