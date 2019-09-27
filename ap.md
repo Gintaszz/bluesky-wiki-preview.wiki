@@ -17,8 +17,22 @@ vnavvs|float| Vertical speed used by VNAV \[m/s\]
 ----|-----|-----------
 orig|string|Four letter code of origin airport \[-\]
 dest|string|Four letter code of destination airport \[-\]
-
-Next to that, the autopilot also contains a [Route](route) object for each aircraft, which in its turn consists of a number of [waypoint](waypoint) objects.
+----|-----|-----------
+route|[Route](route) object| contains a number of [waypoints](waypoint) for navigation
 
 ## Autopilot Logic
+The autopilot makes the aircraft fly toward the intended destination. 
 
+* When the [route](route) object contains waypoints, the aircraft will fly the trajectory from waypoint to waypoint. The specific flight plan data for each leg of the journey is found within the [waypoint](waypoint) objects. If no route information is provided for an aircraft, it will continue flying in the current direction.
+
+* The user can activate or deactivate lateral navigation with the use of the [LNAV] command. Vertical navigation can be enabled or disabled with the [VNAV] command. If an aircraft was flying a route when navigation was turned off, it will maintain its current direction. If, at a later point in the simulation, navigation is turned on again, the aircraft will resume its route to the old waypoint.
+
+* If LNAV is turned off, VNAV is automatically turned off as well.
+
+* When an aircraft is given a [HDG],[ALT] or [SPD] command, the aircraft will automatically turn navigation off and follow the new directions.
+
+* If the current waypoint is above the aircraft (and VNAV is on), the aircraft will start climbing to the desired altitude. If the current waypoint is below the aircraft, the aircraft wil descend as late as possible, limited by the given [VS] and groundspeed.
+
+* If an aircraft does not have a route, but is given a [destination](DEST), it will consider this destination the only waypoint of a new route, and start flying in that direction. 
+
+* At the end of the route, if no more waypoints exist, the aircraft will contain flying in the current directions.
