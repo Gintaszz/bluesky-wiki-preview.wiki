@@ -1,6 +1,6 @@
 # WindSim object
 
-The WindSim object allows to simulate the wind conditions, such as wind speed and wind direction at a given position. Additionally, the wind conditions can be specified at an altitude. If no altitude is provided, the same wind will apply for all altitudes at this position. WindSim inherits from its parent class Windfield and has the following properties and methods:
+The WindSim object allows to simulate the wind conditions, such as wind speed and wind direction at a given position and altitude. WindSim inherits from its parent class Windfield and has the following properties and methods:
 
 ## WindSim properties
 |Name|Value|Description
@@ -23,12 +23,30 @@ Wind vector can be defined as a part of the wind field using method `add`:
 
 ```python
 wind.add(52, 4, 0, 270, 50)
+# the last three arguments can be repeated
+wind.add(52, 4, 0, 270, 50, 1000, 300, 60)
 ```
-and retrieved using method `get`:
+## add arguments
+|Name|Unit|Description
+|----|------|-----------------
+lat|deg|latitude
+lon|deg|longitude
+windalt|ft|altitude
+winddir|deg|wind direction 
+windspd|kt|wind speed
+
+Wind conditions can be retrieved using method `get`:
 ```
 wind.get(52, 4, 0)
 >>> WIND AT 52.00000, 4.00000: 270/50
 ```
+
+## add arguments
+|Name|Unit|Description
+|----|------|-----------------
+lat|deg|latitude
+lon|deg|longitude
+alt|ft|altitude
 
 
 
