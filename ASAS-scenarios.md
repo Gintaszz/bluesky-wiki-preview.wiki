@@ -12,10 +12,18 @@ There are, currently, three CD&R models which you may use:
 + SSD
 + SWARM
 
-In order to enable one of this, use:
+Note that for SSD to be used, package [pyclipper]{https://pypi.org/project/pyclipper/} must be installed
+
+In order to enable one of these models, use:
 
 ```
 RESO [MVP, SSD, SWARM]
+```
+
+SSD  has a visual component, where the velocities vectors which would lead to conflict are displayed. This may be used through the following command:
+
+```
+SSD [ALL, aicraftid]
 ```
 
 The following may be used to test conflict resolution models:
@@ -35,4 +43,10 @@ The following may be used to test conflict resolution models:
 00:00:00.00>RMETHH BOTH
 
 00:00:00.00>RMETHV OFF
+```
+
+Priority rules
+
+```
+
 ```
