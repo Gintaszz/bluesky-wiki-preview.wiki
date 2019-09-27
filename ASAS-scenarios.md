@@ -12,7 +12,7 @@ There are, currently, three CD&R models which you may use:
 + SSD
 + SWARM
 
-Note that for SSD to be used, package [pyclipper]{https://pypi.org/project/pyclipper/} must be installed
+Note that for SSD to be used, package [pyclipper](https://pypi.org/project/pyclipper/) must be installed
 
 In order to enable one of these models, use:
 
