@@ -81,7 +81,7 @@ swvnavspd|boolean|Vertical navigation speed guidance is on/off
 
 **Child objects**
 The traffic object has several child objects with specific functionality:
-* [[Aircraft performance|performance]]
+* [[OpenAP aircraft performance module|openap]]
 * [[Autopilot logic|ap]]
 * [[Pilot logic|pilot]]
 * [[ASAS/CD&R|asasapi]]
