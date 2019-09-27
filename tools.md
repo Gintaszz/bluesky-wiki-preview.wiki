@@ -18,6 +18,5 @@ The tools module contains several functions:
 * [[Signal|signal]]
 * [[Simulation time|simtime]]
 * [[Split|splitarg]]
-* [[Traffic arrays|trafficarrays]]
 * [[Variable explorer|varexplorer]]
 * [[Wall time|walltime]]
