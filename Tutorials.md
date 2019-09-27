@@ -12,3 +12,4 @@ These tutorials will help you understand the use of BlueSky. For a short introdu
 * [[Scenario files]]
 * [[Editing flight plans]]
 * [[ASAS scenarios]]
+* [[Full flight path scenarios]]
