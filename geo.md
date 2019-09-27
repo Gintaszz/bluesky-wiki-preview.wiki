@@ -1,4 +1,11 @@
-The [geo.py](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/bluesky/tools/geo.py) module is a BlueSky tool that defines a set of standard geographic functions and constants for coding in BlueSky. 
+The [geo.py](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/bluesky/tools/geo.py) module is a BlueSky tool that defines a set of standard geographic functions and constants for coding in BlueSky. The tool can be imported using:
+
+```python 
+...
+from bluesky.tools import geo
+...
+```
+
 
 Some standard geographic functions available include:
 
@@ -50,7 +57,7 @@ print(gravity)
 OUT: 9.806172153520823
 ...
 ```
-
+There are also some useful formula for getting some fast approximations; for example the reference position of your aircraft and distance. More information on this can be found in [geo.py](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/bluesky/tools/geo.py). 
 
 
 
