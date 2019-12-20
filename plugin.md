@@ -147,6 +147,26 @@ def update():
 
 Of course it is perfectly possible to avoid going through the stack here, and instead directly modify the data in, e.g., the `traf` object. In fact, there will be more advanced situations where this is even required. Nevertheless, going through the stack is preferred, as the syntax of stack commands doesn't change, while the layout of the code and objects behind it may, making direct modifications from inside a plugin a brittle implementation.
 
-### Subclassing BlueSky core implementations
+## Subclassing BlueSky core implementations
+In BlueSky, several core classes can be subclassed to add or replace functionality. Currently, these are 
+[[Conflict Detection|asascd]], [[Conflict Resolution|asascr]], the [[Wind model|windsim]], the [[Turbulence model|turbulence]], the [[ADSB model|adsb]], the [[Route|route]] object, the [[Autopilot logic|ap]], and the [[ActiveWaypoint|activewp]] object.
+
+Subclassing is performed in a regular manner. For example, subclassing the Route object in a plugin, your code could look like this:
+
+    from bluesky.traffic import Route
+
+    class MyRoute(Route):
+        def __init__(self):
+            super().__init__()
+            # my initialisation here
+
+        def delwpt(self,delwpname,iac=None):
+            success = super().delwpt(delwpname, iac)
+            # do something with your own data
+            return success
+
+When running BlueSky, and loading this plugin, the new route implementation becomes available, and can be selected with the `IMPLEMENTATION` command:
+
+    IMPL ROUTE MYROUTE
 
 The complete example can be found [here](https://github.com/ProfHoekstra/bluesky/blob/master/plugins/example.py), and in the `plugins` folder in your BlueSky installation.
