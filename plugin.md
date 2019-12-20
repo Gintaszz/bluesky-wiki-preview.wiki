@@ -153,18 +153,19 @@ In BlueSky, several core classes can be subclassed to add or replace functionali
 
 Subclassing is performed in a regular manner. For example, subclassing the Route object in a plugin, your code could look like this:
 
-    from bluesky.traffic import Route
+```python
+from bluesky.traffic import Route
 
-    class MyRoute(Route):
-        def __init__(self):
-            super().__init__()
-            # my initialisation here
+class MyRoute(Route):
+    def __init__(self):
+        super().__init__()
+        # my initialisation here
 
-        def delwpt(self,delwpname,iac=None):
-            success = super().delwpt(delwpname, iac)
-            # do something with your own data
-            return success
-
+    def delwpt(self,delwpname,iac=None):
+        success = super().delwpt(delwpname, iac)
+        # do something with your own data
+        return success
+```
 When running BlueSky, and loading this plugin, the new route implementation becomes available, and can be selected with the `IMPLEMENTATION` command:
 
     IMPL ROUTE MYROUTE
