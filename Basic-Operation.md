@@ -49,13 +49,13 @@ Bluesky can simulate [[wind]] for the aircraft. A wind vector field can be desig
 ## Experiments
 Being a scientific ATM simulator, Bluesky is optimized for performing experiments and storing the results. 
 
-### Aircraft heads-up display
-A HUD can be displayed on the screen, showing situational awareness from the point of view of a specified aircraft. This view is useful for human-in-the-loop experiments that aim to simulate complex air traffic scenarios.
+### Aircraft centered, track up, navigation display
+A navigation display can be displayed on the screen with the ND command, showing the situational awareness from the point of view of a specified aircraft. This view is useful for human-in-the-loop experiments that aim to simulate complex air traffic scenarios.
 
 ### Data Logging
 A variety of options is available for data logging in Bluesky. Instantaneous logs that save snapshots of the traffic situation every time, as well as event logs that may be used to save data for example at the end of flights, the start of conflicts and possible losses of separation.
 
 ### Experiment Regions
-[[Experiment regions|AREA]] can be defined in Bluesky, that allow the user to focus his/her research to all aircraft/events that occur within the region. Aircraft that leave those regions are deleted automatically. Regions can be threedimensional, having an upper and lower bound.
+[[Experiment regions|AREA]] can be defined in Bluesky, that allow the user to focus his/her research to all aircraft/events that occur within the region. Aircraft that leave those regions are deleted automatically. Regions can be three-dimensional, having an upper and lower bound.
 
 [[Back to the homepage|Home]]
