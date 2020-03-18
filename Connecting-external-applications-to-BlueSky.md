@@ -103,3 +103,5 @@ if __name__ == '__main__':
     # Start the Qt main loop
     app.exec_()
 ```
+
+Download a full version of this example [here](https://github.com/TUDelft-CNS-ATM/bluesky/tree/master/extra/textclient).
