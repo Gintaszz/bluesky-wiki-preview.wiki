@@ -17,6 +17,7 @@ This wiki provides the documentation for installing, running, and modifying Blue
 * [[Programming BlueSky|Programming]]
     * [[Optimization through Vectorized Operations|vectorizing]]
     * [[Creating a BlueSky plugin|plugin]]
+    * [[Connecting to BlueSky|extconn]]
     * [[API Reference]]
         * [[The Traffic object|traffic]]
         * [[The Simulation object|simulation]]
