@@ -3,7 +3,7 @@ BlueSky gives complete control over the simulation through its own 'scripting la
 
 Stack commands can come from four sources:
 * From scenario files. These consist of a time-stamped list of TrafScript commands, which together can be run as a complete scenario.
-* From network communication to/from BlueSky. BlueSky can be connected over TCP to send it simulation commands.
+* From network communication to/from BlueSky. BlueSky can be connected over TCP to send it simulation commands. See for an example [[here|Connecting external applications to BlueSky]].
 * Directly from the interface. The BlueSky interface has a command line, that can be used to interact with the simulation using TrafScript commands.
 * From inside a plugin, using the `stack()` function defined below.
 
