@@ -1,11 +1,11 @@
 # ADDWPT: Addwpt
-Add a waypoint to the (FMS) route of an aircraft. It can be specified using an existing waypoint in the navigation database, or a custom latitude/longitude. Additional options control how the aircraft should fly past this waypoint.
+Add a waypoint to the (FMS) route of an aircraft. It can be specified using an existing waypoint in the navigation database, or a custom latitude/longitude. Additional options control how the aircraft should fly past this waypoint. FLyturn measn you can specify TURNRAD and TURNSPD as well, which are also set with this command
 
 For more information on editing routes, look at [[this|Editing flight plans]] tutorial.
 
 **Usage:**
 
-    ADDWPT acid, (wpname/lat,lon/FLYBY/FLYOVER/TAKEOFF),[alt,spd,afterwp]
+    ADDWPT acid, (wpname/lat,lon/FLYBY/FLYOVER/FLYTURN/TAKEOFF/TURNRAD nm/TURNSPD spd),[alt,spd,afterwp]
 
 **Arguments:**
 
