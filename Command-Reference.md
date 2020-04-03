@@ -31,6 +31,7 @@ This page gives a complete overview of the available commands in the following t
 | [[AT]]        | Edit, delete or show constraints at a waypoint
 | [[ATALT]]     | When an aircraft reaches a given altitude, execute the given command
 | [[ATSPD]]     | When an aircraft reaches a given speed (CAS), execute the given command
+| [[BANK]]      | Set bank angle limit in degrees of vehicle to be used by autopilot
 | [[BATCH]]     | Start a scenario file as batch simulation
 | [[BENCHMARK]] | Run benchmark
 | [[BOX]]       | Define a box-shaped area
