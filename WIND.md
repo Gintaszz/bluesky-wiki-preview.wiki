@@ -11,7 +11,7 @@ Define a wind vector (or a profile) at a specified position (and optionally at a
 |--------|------|---|---------------------------------------------------
 lat|float|Yes|[[Latitude|Coordinates]]
 lon|float|Yes|[[Longitude|Coordinates]]
-alt|float/txt|Yes|* means all altidues[Altitude]]
+alt|float/txt|Yes|* means all altitudes[Altitude]]
 dir|float/txt|Yes|Wind direction[[float]]
 spd|float/txt|Yes|Wind speeds[[Speed]
 
