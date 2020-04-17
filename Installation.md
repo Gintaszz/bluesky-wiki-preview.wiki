@@ -72,8 +72,8 @@ After installation, open Anaconda Prompt (or shell console) and run following co
 ### Miniconda
 After installation, open the Prompt (or shell console) and run following commands to install additional libraries:
 
-    conda install pyqt numpy scipy matplotlib pandas
-    pip install msgpack pyzmq pygame pyqtwebengine
+    conda install pyqt numpy scipy matplotlib pandas pyopengl pyopengl-accelerate
+    pip install msgpack pyzmq pygame pyqtwebengine zmq
 
 
 # Get BlueSky
