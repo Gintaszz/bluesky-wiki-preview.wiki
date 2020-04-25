@@ -1,19 +1,21 @@
 # LISTRTE: Listrte
-The command will show waypoints list of the aircraft route. The list consists of maximum 7 waypoints per page. It will return information such as:
+The command will show FMS flight plan as a list of waypoints in the aircraft route. The list consists of maximum 7 waypoints per page. It will return information such as:
 - Waypoint name
 - Altitude
 - Speed
+- Waypoint type: FLYBY(C),FLYOVER(|),FLYTURN(U)
 
 When the list is longer, the automatic command for the next page will be displayed.
 
 **Usage:**
 
-    LISTRTE acid
+    LISTRTE acid [pagenr=0]
 
 **Arguments:**
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid|txt|Yes|[[Aircraft id]]
+acid|txt|Yes|[[Aircraft id]
+pagenr|int|No|[nr of group of  waypoints, ENTER shows next group]
 
 [[Back to command reference.|Command Reference]]
