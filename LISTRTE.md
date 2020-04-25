@@ -9,13 +9,13 @@ When the list is longer, the automatic command for the next page will be display
 
 **Usage:**
 
-    LISTRTE acid [pagenr=0]
+    LISTRTE acid [pagenr]
 
 **Arguments:**
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|txt|Yes|[[Aircraft id]
-pagenr|int|No|[nr of group of  waypoints, ENTER shows next group]
+pagenr|int|No|[default 0, optional nr of group of  waypoints, ENTER shows next group]
 
 [[Back to command reference.|Command Reference]]
