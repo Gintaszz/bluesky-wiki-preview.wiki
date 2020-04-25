@@ -65,7 +65,7 @@ This page gives a complete overview of the available commands in the following t
 | INSEDIT       | Insert text op edit line in command window
 | INSTLOG       | Turn instant data logging on
 | [[LINE]]      | Draw a line on the radar screen
-| [[LISTRTE]]   | Show list of route in window per page of 5 waypoints
+| [[LISTRTE]]   | Show aircraft FMS flight plan, list its route waypoints incl/\. alt, speed (per group of 5 waypoints)
 | [[LNAV]]      | LNAV switch for autopilot
 | [[MCRE]]      | Multiple random create of _n_ aircraft in current view
 | METRIC        | Complexity metrics module
