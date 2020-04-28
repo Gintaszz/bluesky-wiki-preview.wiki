@@ -13,11 +13,11 @@ For creating multiple randomly located aircraft, see [[MCRE]].
 |--------|------|---|---------------------------------------------------
 acid|txt|yes| Unique aircraft callsign
 type|txt|yes| [ICAO aircraft type designator](https://en.wikipedia.org/wiki/List_of_ICAO_aircraft_type_designators)
-lat|float|yes| [[Latitude|Coordinates]]
-lon|float|yes| [[Longitude|Coordinates]]
+lat|float|yes| [Latitude|Coordinates](https://github.com/TUDelft-CNS-ATM/bluesky/wiki/Coordinates)
+lon|float|yes| [Longitude|Coordinates](https://github.com/TUDelft-CNS-ATM/bluesky/wiki/Coordinates)
 hdg|float|yes| Heading [deg] [1]
-alt|float/txt|yes| Altitude [2]
-spd|float|yes| [[Aircraft speed|Speed]]
+alt|float/txt|yes| [Altitude](https://github.com/TUDelft-CNS-ATM/bluesky/wiki/Altitude) [2]
+spd|float|yes| [Aircraft speed](https://github.com/TUDelft-CNS-ATM/bluesky/wiki/Speed)
 
 [1] The heading of the aircraft can be given by clicking the screen with the mouse. The aircraft will fly from its start coordinates, heading towards the clicked location.
 
