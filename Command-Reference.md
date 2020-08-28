@@ -106,8 +106,8 @@ This page gives a complete overview of the available commands in the following t
 | [[SYMBOL]]    | Toggle aircraft symbol
 | SYN           | Macro for generating geometric traffic scenarios
 | TAXI          | Switch on/off ground/low altitude mode, prevents auto-delete at 1500 ft
-| [[TIME]]      | Set simulated clock time
-| [[TRAIL]]     | Toggle aircraft trails on/off
+| [[THR]]       | Set throttle setting or throttle AUTO(=default)
+| [[TIME]]      | Set simulated clock time| [[TRAIL]]     | Toggle aircraft trails on/off
 | [[VNAV]]      | Switch on/off VNAV mode, the vertical FMS mode
 | [[VS]]        | Vertical speed command
 | [[WIND]]      | Define a wind vector as part of the 2D or 3D wind field
