@@ -11,6 +11,6 @@ By default, the autothrottle system is on, but this command allows to override t
 |Name|Type|Required|Description|
 |---|---|---|---|
 |acid|string|yes|Aircraft id
-|Throttle|AUTO/IDLE/float|No|The throttle setting
+|throttle|AUTO/IDLE/float|No|The throttle setting
 
 [[Back to command reference.|Command Reference]]
