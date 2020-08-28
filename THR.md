@@ -4,7 +4,7 @@ By default, the autothrottle system is on, but this command allows to override t
 
 **Usage:**
 
-    THR acid throttle
+    THR acid [throttle]
 
 **Arguments:**
 
