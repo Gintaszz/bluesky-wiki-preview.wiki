@@ -68,6 +68,10 @@ class Example(core.Entity):
     ''' Example new entity object for BlueSky. '''
     def __init__(self):
         super().__init__()
+```
+## Adding new traffic states in your plugin
+In the constructor of your entity you can introduce new per-aircraft states using the `settrafarrays()` method:
+```python
         # All classes deriving from Entity can register lists and numpy arrays
         # that hold per-aircraft data. This way, their size is automatically
         # updated when aircraft are created or deleted in the simulation.
