@@ -38,7 +38,7 @@ def init_plugin():
     # Addtional initilisation code
 ```
 
-The configuration dict specified in the init function is used to define the basic properties of the module, and to connect its update function(s). In this dict, `plugin_name` and `plugin_type` specify the name and type of the module, respectively. The plugin name can be anything, but is not case sensitive. The plugin type for now is limited to 'sim', but may in the future also include 'gui'. By default, your plugin's update function(s) are called every timestep of the simulation. If your plugin needs less frequent updates use `update_interval` to provide an update interval.
+The configuration dict specified in the init function is used to define the basic properties of the module, and to connect its update function(s). In this dict, `plugin_name` and `plugin_type` specify the name and type of the module, respectively. The plugin name can be anything, but is not case sensitive. The plugin type for now is limited to 'sim', but may in the future also include 'gui'. 
 
 ```python
     # Configuration parameters
@@ -47,73 +47,74 @@ The configuration dict specified in the init function is used to define the basi
         'plugin_name':     'EXAMPLE',
 
         # The type of this plugin.
-        'plugin_type':     'sim',
-
-        # Plugin update interval in seconds.
-        'update_interval': 2.5,
-
-        # Update at the end of a timestep.
-        'update':          update,
-
-        # Update at the beginning of a timestep.
-        'preupdate':       preupdate
+        'plugin_type':     'sim'
         }
 ```
 
-Finally, there are two types of update function you can provide in the configuration dict. The `'update'` function is called _**after**_ traffic is updated. Use this if you want to do things as a result of what happens in traffic. If you need to do something _**before**_ traffic is updated please use `'preupdate'`. Updating before traffic can, for instance, be useful if your plugin generates commands that control. Updating after traffic can, for instance, be useful if you do something as a result of aircraft actions, such as logging data. Note, that neither update function is mandatory; you can provide only one, or even neither if all you want is to add stack functions to BlueSky.
-
-The second dict is used to add your own functions to the [[stack]]. Stack functions are the core of BlueSky, and provide the means to create and control a simulation. For a list of the default BlueSky stack functions, look [[here|Command Reference]].
-
+The `init_plugin()` ends by returning the configuration dict:
 ```python
-    stackfunctions = {
-        # The command name for your function
-        'MYFUN': [
-            # A short usage string. This will be printed if you type HELP <name> in the BlueSky console
-            'MYFUN ON/OFF',
-
-            # A list of the argument types your function accepts.
-            '[onoff]',
-
-            # The name of your function in this plugin
-            myfun,
-
-            # a longer help text of your function.
-            'Print something to the bluesky console based on the flag passed to MYFUN.']
-    }
+    # init_plugin() should always return the config dict.
+    return config
 ```
 
-In the stack function dict, the _key_ corresponds to the command name, and the _value_ is a list containing:
+After the `init_plugin()` you can define the actual implementation of your plugin. Although you can make a plugin with only module-level functions, the most powerful way to create new implementations in BlueSky is by creating a new *Entity*: an object that is only created once (a singleton, like, e.g., the built-in Traffic object, the Simulation object, ...). You can specify its implementation in two ways:
 
-- A short usage string.
-- A list of argument types that your function accepts (see [[stack]] documentation for more information).
-- A reference to the function you want to connect to the stack.
-- A longer help text of your function.
+- By deriving from `core.Entity`. You do this when you are implementing new functionality for BlueSky.
+- By subclassing an existing implementation in BlueSky. You do this when you want to replace some functionality in BlueSky. (A good example is creating a new Conflict Resolution algorithm, by deriving from `bluesky.traffic.asas.ConflictResolution`. See the plugins/asas folder for examples).
 
-Functions linked to the BlueSky stack in this way are expected to return either nothing, just a boolean indicating success, or a boolean and an accompanying string that will be printed to the BlueSky console. The functioning of the stack is explained in more detail [[here|stack]].
-
-The `init_plugin()` ends by returning the two dicts:
+In this example we will implement new functionality, by inheriting from `core.Entity`. We will create a class that introduces a new state to each aircraft, storing the number of passengers on board.
 ```python
-    # init_plugin() should always return these two dicts.
-    return config, stackfunctions
+class Example(core.Entity):
+    ''' Example new entity object for BlueSky. '''
+    def __init__(self):
+        super().__init__()
+        # All classes deriving from Entity can register lists and numpy arrays
+        # that hold per-aircraft data. This way, their size is automatically
+        # updated when aircraft are created or deleted in the simulation.
+        with self.settrafarrays():
+            self.npassengers = np.array([])
 ```
+In the constructor, we can use Entities `settrafarrays()` to inform BlueSky that we are specifying one or more new states for each aircraft. We do this using a `with` statement.
 
-After the `init_plugin()` you can define the actual implementation of your plugin. In this case, we define an `update()`, and a `preupdate()` function, and one additional stack function `myfun()`.
+## Detailed control over aircraft creation
+An Entity class can implement a `create` function to gain more control over the initialisation of states of new aircraft:
+```python
+    def create(self, n=1):
+        ''' This function gets called automatically when new aircraft are created. '''
+        # Don't forget to call the base class create when you reimplement this function!
+        super().create(n)
+        # After base creation we can change the values in our own states for the new aircraft
+        self.npassengers[-n:] = [randint(0, 150) for _ in range(n)]
+```
+In the create function, you generally start by calling the create function of the parent class, to appropriately resize the aircraft states. After that you can make changes to each state for the new aircraft.
+
+## Periodically timed functions
+In a simulation, often calculations have to be made every timestep, or at a lower periodic interval. You can indicate your own functions as periodic functions using the `core.timed_function` decorator:
 
 ```python
-### Periodic update functions that are called by the simulation. You can replace
-### this by anything, so long as you communicate this in init_plugin
-
-def update():
-    stack.stack('ECHO MY_PLUGIN update: creating a random aircraft')
-    stack.stack('MCRE 1')
-
-def preupdate():
-    pass
-
-### Other functions of your plugin
-def myfun(flag=True):
-    return True, 'My plugin received an o%s flag.' % ('n' if flag else 'ff')
+    @core.timed_function(name='example', dt=5)
+    def update(self):
+        ''' Periodic update function for our example entity. '''
+        stack.stack('ECHO Example update: creating a random aircraft')
+        stack.stack('MCRE 1')
 ```
+Optional arguments to this decorator are the name by which the timer of this function becomes visible within bluesky, and the default update interval of this function. You can change this interval during the simulation with the `DT` stack command.
+
+## Defining new stack functions
+Stack functions are the core of BlueSky, and provide the means to create and control a simulation. For a list of the default BlueSky stack functions, look [[here|Command Reference]]. In a plugin, you can also create new stack commands, using the `stack.command` decorator:
+```python
+    @stack.command
+    def passengers(self, acid: 'acid', count: int = -1):
+        ''' Set the number of passengers on aircraft 'acid' to 'count'. '''
+        if count < 0:
+            return True, f'Aircraft {traf.id[acid]} currently has {self.npassengers[acid]} passengers on board.'
+
+        self.npassengers[acid] = count
+        return True, f'The number of passengers on board {traf.id[acid]} is set to {count}.'
+```
+Here, we create a stack command `PASSENGERS`, which takes two arguments, of which the second argument is optional. We can indicate the type of each argument using python's argument annotations (the colon-syntax: `count: int`). For this function these are the following annotations:
+- The `acid` argument takes a bluesky-specific type, annotated with `'acid'`: This tells bluesky to expect an aircraft callsign, which it converts to the corresponding traffic array index, which is passed on to the function.
+- The `count` argument takes a default integer.
 
 ## Inputs and outputs
 Its likely that you are designing a plugin to interact in some way with objects in the simulation. By default, you can access data from the simulation as _**input**_ by directly accessing the corresponding objects. For example, if I want to access the position of all aircraft in the simulation, I would do the following:
@@ -123,7 +124,7 @@ from bluesky import traf, scr
 import numpy as np
 # ...
 
-def update():
+def update(self):
     # I want to print the average position of all aircraft periodically to the
     # BlueSky console
     scr.echo('Average position of traffic lat/lon is: %.2f, %.2f'
@@ -138,7 +139,7 @@ Sending commands through the [[stack]] is the default way to _**output**_ to the
 from bluesky import stack
 # ...
 
-def update():
+def update(self):
     # ... exiting stuff happens before here, where an aircraft ID is found, and a waypoint name
     ac  = 'MY_AC'
     wpt = 'SPY'
@@ -148,7 +149,7 @@ def update():
 Of course it is perfectly possible to avoid going through the stack here, and instead directly modify the data in, e.g., the `traf` object. In fact, there will be more advanced situations where this is even required. Nevertheless, going through the stack is preferred, as the syntax of stack commands doesn't change, while the layout of the code and objects behind it may, making direct modifications from inside a plugin a brittle implementation.
 
 ## Subclassing BlueSky core implementations
-In BlueSky, several core classes can be subclassed to add or replace functionality. Currently, these are 
+In BlueSky, several core classes can be subclassed to add or replace functionality. Currently, these are the performance model,
 [[Conflict Detection|asascd]], [[Conflict Resolution|asascr]], the [[Wind model|windsim]], the [[Turbulence model|turbulence]], the [[ADSB model|adsb]], the [[Route|route]] object, the [[Autopilot logic|ap]], and the [[ActiveWaypoint|activewp]] object.
 
 Subclassing is performed in a regular manner. For example, subclassing the Route object in a plugin, your code could look like this:
