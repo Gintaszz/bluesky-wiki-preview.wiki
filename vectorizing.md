@@ -16,18 +16,17 @@ These aircraft vectors can be lists, for example for storing aircraft names. The
 
 ```python
 ...
-class Traffic(DynamicArrays):
+class Traffic(Entity):
 ...
-    def UpdatePosition(self, simdt):
+    def update_pos(self):
         # Update position:
         # self.alt: altitude [m]
         # self.vs: vertical speed [m/s]
         # simdt: simulation time step [s]
-        self.alt = self.alt + self.vs * simdt
+        self.alt = self.alt + self.vs * bs.sim.simdt
         ...
 
 ```
-(For the purpose of ```DynamicArrays```, see [this link](dynamicarrays))
 
 The benefit of having all aircraft data in arrays is that updating the altitude is much faster when vectorized arrays are used, than when each aircraft computes its altitude on its own. Also the line of code stays the same, independent of the number of aircraft in the simulation. This applies to all kinds of computations that are performed on the aircraft states, ranging from fuel consumption to navigation.
 
