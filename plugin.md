@@ -2,8 +2,8 @@
 The easiest way to extend BlueSky is to create a self-contained plugin. In BlueSky, a plugin can:
 
 - Add new commands to the [[command stack|stack]], in addition to the [[standard commands|Command Reference]].
-- Define new per-aircraft states.
-- Define functions that are periodically called by the simulation.
+- Define [new per-aircraft states](#adding-new-traffic-states-in-your-plugin).
+- Define functions that are [periodically called by the simulation](#periodically-timed-functions).
 - Re-implement parts of BlueSky by [subclassing BlueSky classes](#subclassing-bluesky-core-implementations).
 
 Inside a plugin you have direct access to the [[Traffic]], [[Simulation]], [[Screen]], and [[Navdb]] simulation objects. In a plugin, you can also import the [[stack]] module to interact with the simulation by stacking commands, import [[settings]] to get access to application-wide settings (and add your own, plugin-specific settings), and import [[tools]] to get access to BlueSky tools such as aerodynamic functions, geographic functions, datalogging, networking, and more. The example below is also available in the `plugins` folder in the BlueSky distribution, and [here](https://github.com/ProfHoekstra/bluesky/blob/master/plugins/example.py).
