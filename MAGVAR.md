@@ -1,14 +1,12 @@
 # MAGVAR: Magnetic variation (declination)
-Get magnetic variation on a position in degrees
+Get magnetic variation on a position in degrees. Will be shown in console.
 
 **Usage:**
 
-    MAGVAR lat,lon
+    MAGVAR latlon/acid/airport/waypoint
 
 **Arguments:**
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-|[latlon]|Position
-
-[[Back to command reference.|Command Reference]]
+|latlon/acid/airport/waypoint|location|yes|position where magnetic variation is wanted
