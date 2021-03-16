@@ -67,6 +67,7 @@ This page gives a complete overview of the available commands in the following t
 | [[LINE]]      | Draw a line on the radar screen
 | [[LISTRTE]]   | Show aircraft FMS flight plan, list its route waypoints incl/\. alt, speed (per group of 5 waypoints)
 | [[LNAV]]      | LNAV switch for autopilot
+| [[MAGVAR]]    | Get magnetic variation/declination at position
 | [[MCRE]]      | Multiple random create of _n_ aircraft in current view
 | METRIC        | Complexity metrics module
 | [[MOVE]]      | Move an aircraft to a new position
