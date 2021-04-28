@@ -30,6 +30,7 @@ This page gives a complete overview of the available commands in the following t
 | [[ASAS]]      | Airborne Separation Assurance System switch
 | [[AT]]        | Edit, delete or show alt/speed constraints at a waypoint or add any command lines to be issued when passing this waypoint in the flight plan
 | [[ATALT]]     | When an aircraft reaches a given altitude, execute the given command
+| [[ATDIST]]    | When an aircraft reaches a certain distance to a position, execute the given command
 | [[ATSPD]]     | When an aircraft reaches a given speed (CAS), execute the given command
 | [[BANK]]      | Set bank angle limit in degrees of vehicle to be used by autopilot
 | [[BATCH]]     | Start a scenario file as batch simulation
