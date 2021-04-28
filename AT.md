@@ -21,14 +21,14 @@ wpname|txt|Yes|Waypoint name
 contraint type|SPD/ALT|Yes|Edit speed, altitude or both contraints
 spd/alt|float|Yes|Aircraft [[Speed]], [[altitude]] or both of them
 
-**Arguments 3: Delete spd/alt constraints at a waypoint**
+**Arguments 3: Delete spd/alt constraints & Stack commands at a waypoint**
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|txt|Yes|[[Aircraft id]]
 wpname|txt|Yes|Waypoint name
 DEL|DEL|Yes|Delete constraint
-contraint type|SPD/ALT|Yes|Delete speed, altitude or both contraints
+contraint type|SPD/ALT/STACK|Yes|Delete speed, altitude or both contraints
 
 **Arguments 4: Add command lines to the stack at this waypoint, these will be executed when passing this waypoint**
 
