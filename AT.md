@@ -52,6 +52,7 @@ KL204 AT LOPIK STACK ECHO HELLO WORLD => "ECHO HELLO WORLD" will be issued when 
 
 KL204 AT LOPIK  => shows everything entered at this waypoint
 
-See also: ADDWPT, ORIG, DEST, LNAV, VNAV
+See also: ADDWPT, ORIG, DEST, LNAV, VNAV for route editing features
+See also: ATALT, ATSPD, ATDIST and DELAY for other conditional commands to be issued than AT ... DO/STACK
 
 [[Back to command reference.|Command Reference]]
