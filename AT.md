@@ -1,4 +1,4 @@
-# AT: At
+# AT: At waypoint add a alt/speed VNAV constraint or add a command to the stack to be issued when passing
 Edit, delete or show speed or altitude constraints at a waypoint in the route. It can also be used to make a list of command lines to be issued when the waypoint in the flight plan is passed by the aircraft before the AT.
 
 **Usage:**
