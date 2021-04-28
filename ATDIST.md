@@ -12,7 +12,7 @@ The issued command can be any command for any a/c id. It could even be another A
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 acid|txt|Yes|Aircraft id
-pos|latlon|Yes|[[[Latlon|Coordinates]]]
+pos|latlon|Yes|[[Coordinates]]
 dist|float|Yes|[[Altitude]]
 cmdtxt|string|Yes|Full command line to be issued when condition is met 
 
