@@ -5,7 +5,8 @@ Set an RTA at a given waypoint in the route
 **Usage:**
 
     acid RTA wpname rtatime
-**or:** 
+**or:**
+ 
     RTA acid wpname rtatime
 
 |Name|Type|Required|Description
