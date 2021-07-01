@@ -63,6 +63,7 @@ This page gives a complete overview of the available commands in the following t
 | [[HELP]]      | Show help on a command, show pdf or write list of commands to file
 | [[HOLD]]      | Pause the simulation
 | [[IC]]        | Revert to initial conditions of scenario
+| [[IMPL]]      | Replace implementation of classes in Bluesky.
 | INSEDIT       | Insert text op edit line in command window
 | INSTLOG       | Turn instant data logging on
 | [[LINE]]      | Draw a line on the radar screen
