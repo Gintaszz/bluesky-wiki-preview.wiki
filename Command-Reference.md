@@ -141,6 +141,7 @@ HEADING | HDG | Heading command (autopilot)
 HMETH | RMETHH | Set resolution method to be used horizontally
 HRESOM | RMETHH | Set resolution method to be used horizontally
 HRESOMETH | RMETHH | Set resolution method to be used horizontally
+IMPL | IMPLEMENTATION | Replace implementation of classes in Bluesky.
 LOAD | IC | Initial condition: (re)start simulation and open scenario file
 OPEN | IC | Initial condition: (re)start simulation and open scenario file
 PAUSE | HOLD | Pause(hold) simulation
