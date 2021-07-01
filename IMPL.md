@@ -1,6 +1,6 @@
 # IMPL: Impl
 
-Command to implement plugins for any replaceable class in Bluesky.
+Command to implement plugins for any replaceable class in Bluesky. Note that classes need to have the `replaceable = True` attribute. 
 
 **Usage:**
 
