@@ -48,6 +48,17 @@ Specifying the TURNRADIUS or TURNSPEEED for  all waypoints added after this comm
 
     ADDWPT KL364 TURNSPEED 220
 
+**Related commands:**
+
+|Name|Description
+|--------|---------------------------------------------------
+|[[AT]]|Command to define commands when happen when an aircraft reaches a certain position/state.
+|[[ATALT]]|Command to define commands when an aircraft reaches a certain altitude.
+|[[ATDIST]]|Command to define commands when an aircraft reaches a certain distance from a location.
+|[[ATSPD]]|Command to define commands when an aircraft reaches a certain speed.
+
+
+
 
 
 [[Back to command reference.|Command Reference]]
