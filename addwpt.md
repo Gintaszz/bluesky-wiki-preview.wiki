@@ -22,7 +22,7 @@ For more information on editing routes, look at [[this|Editing flight plans]] tu
 |spd|float|no|Speed constraint for this waypoint
 |afterwp|txt|no|Insert the new waypoint after waypoint 'afterwp'
 
-**Examples**
+**Examples:**
 
 Adding a waypoint by name:
 
