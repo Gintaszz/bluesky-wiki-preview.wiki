@@ -22,5 +22,31 @@ For more information on editing routes, look at [[this|Editing flight plans]] tu
 |spd|float|no|Speed constraint for this waypoint
 |afterwp|txt|no|Insert the new waypoint after waypoint 'afterwp'
 
+**Examples**
+Adding a waypoint by name:
+
+    ADDWPT KL364 WP1
+
+Adding a waypoint by coordinates (lat, lon):
+
+    ADDWPT KL364 42.57 16.47
+
+Adding a waypoint with an altitude and speed constraint by name:
+
+    ADDWPT KL364 WP1 FL100 250
+
+Adding a waypoint with an altitude and speed constraint by coordinates (lat, lon):
+
+    ADDWPT KL364 42.57 16.47 FL100 250
+
+Changing the ADDWPT mode (in this case, to FLYTURN) for all waypoints added after this command is issued:
+
+    ADDWPT KL364 FLYTURN
+
+Specifying the TURNRADIUS or TURNSPEEED for  all waypoints added after this command is issued:
+
+    ADDWPT KL364 TURNSPEED 220
+
+
 
 [[Back to command reference.|Command Reference]]
