@@ -23,6 +23,7 @@ For more information on editing routes, look at [[this|Editing flight plans]] tu
 |afterwp|txt|no|Insert the new waypoint after waypoint 'afterwp'
 
 **Examples**
+
 Adding a waypoint by name:
 
     ADDWPT KL364 WP1
