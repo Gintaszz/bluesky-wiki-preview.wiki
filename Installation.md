@@ -72,7 +72,7 @@ After installation, open Anaconda Prompt (or shell console) and run following co
 ### Miniconda
 After installation, open the Prompt (or shell console) and run following commands to install additional libraries:
 
-    conda install pyqt numpy scipy matplotlib pandas pyopengl pyopengl-accelerate
+    conda install pyqt numpy scipy matplotlib pandas pyopengl pyopengl-accelerate rtree
     pip install msgpack pyzmq pygame pyqtwebengine zmq
 
 
