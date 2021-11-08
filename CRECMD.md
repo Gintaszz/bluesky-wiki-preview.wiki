@@ -2,13 +2,13 @@
 
 Ad a command to the cre-command list. For example:
 
-CRECMD COLOR 255,0,0
+CRECMD COLOUR 255,0,0
 
 CRECMD VNAV OFF
 
 Then when an aircraft is creted which is named "KL204", BlueSky will automatically issue the following commands:
 
-KL204 COLOR 255,0,0
+KL204 COLOUR 255,0,0
 
 KL204 VNAV OFF
 
