@@ -7,7 +7,9 @@ CRECMD COLOR 255,0,0
 CRECMD VNAV OFF
 
 Then when an aircraft is creted which is named "KL204", BlueSky will automatically issue the following commands:
+
 KL204 COLOR 255,0,0
+
 KL204 VNAV OFF
 
 And this will happen for each aircraft when it's created.
