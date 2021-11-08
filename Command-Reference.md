@@ -39,7 +39,9 @@ This page gives a complete overview of the available commands in the following t
 | [[CALC]]      | Simple in-line math calculator
 | [[CDMETHOD]]  | Set conflict detection method
 | [[CIRCLE]]    | Define a circle-shaped area
+| [[CLRCRECMD]] | Clear CRECMD list
 | [[CRE]]       | Create an aircraft
+| [[CRECMD]]    | Add a command to the list of commands to be issued for each aircraft immediately after creation
 | [[CRECONFS]]  | Create an aircraft that is in conflict with an existing aircraft
 | [[DEFWPT]]    | Define a waypoint only for this run
 | [[DEL]]       | Delete command
