@@ -12,7 +12,8 @@ KL204 VNAV OFF
 
 And this will happen for each aircraft when it's created.
 
-CRECMD ?     - will show the current list of cre-commands. 
+CRECMD ?     - will show the current list of cre-commands.
+ 
 CLRCRECMD    - will clear the list.
 
 **Usage:**
