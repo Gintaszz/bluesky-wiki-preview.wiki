@@ -24,6 +24,6 @@ CLRCRECMD    - will clear the list.
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-cmdtxt|string|Yes|Full command line with traffic command to be issued upon creation, a/c id of new aircraft will be added before this line when condition is met 
+cmdtxt|string|Yes|Full command line with traffic command to be issued upon creation, a/c id of new aircraft will be added before this line
 
 [[Back to command reference.|Command Reference]]
