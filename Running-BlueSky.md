@@ -31,15 +31,13 @@ You can now start BlueSky by running:
 
     python BlueSky.py
 
-If this is the first time you run BlueSky, you will be presented with a menu where you can choose between the different graphical flavours of BlueSky. Your choice is stored in `settings.cfg`, so you will get this question only once. Alternatively, you can run either version directly by calling:
+If this is the first time you run BlueSky, it will generate a configuration file `settings.cfg` in the root BlueSky folder, with all of the default settings. Once created you can modify startup settings in this file. 
+
+The above method starts BlueSky with the default Qt+OpenGL-based gui. If for some reason this version has issues on your computer you can also try running an alternative PyGame-based gui, by running:
 
     python BlueSky_pygame.py
 
-or
-
-    python BlueSky_qtgl.py
-
-The first time you run the QTGL version of BlueSky it will generate visualisation data for things like airport layouts. This generally takes a couple of minutes.
+The first time you run the Qt+OpenGL version of BlueSky it will generate visualisation data for things like airport layouts. This generally takes a couple of minutes.
 
 Congratulations, you have BlueSky running. To get the most out of BlueSky, have a look at:
 * [[Basic Operation]]
