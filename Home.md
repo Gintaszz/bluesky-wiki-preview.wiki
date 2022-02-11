@@ -8,6 +8,7 @@ This wiki provides the documentation for installing, running, and modifying Blue
 * [[Installation]]
 * [[Tutorials]]
 * [[Running BlueSky]]
+    * [[Command line options]]
     * [[Basic Operation]]
     * [[Data Logging]]
     * [[Batch Simulation]]
