@@ -40,6 +40,7 @@ The above method starts BlueSky with the default Qt+OpenGL-based gui. If for som
 The first time you run the Qt+OpenGL version of BlueSky it will generate visualisation data for things like airport layouts. This generally takes a couple of minutes.
 
 Congratulations, you have BlueSky running. To get the most out of BlueSky, have a look at:
+* [[Command line options]]
 * [[Basic Operation]]
 * [[Data Logging]]
 * [[Batch Simulation]]
