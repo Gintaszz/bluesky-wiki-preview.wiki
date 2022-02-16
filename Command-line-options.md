@@ -3,7 +3,7 @@ BlueSky is run without command-line arguments as follows:
     python3 BlueSky.py
 
 In Windows this can also be achieved by double clicking on the BlueSky.py icon.
-For command line options, edit a text file start-my-bluesky.bat and rename the file by changing the extension from .txt to .bat, to create start-my-bluesky.bat. This can then be double clicked to start BlueSky with optionally any desired command line options as specified below. 
+For command line options, edit a text file start-my-bluesky.txt and rename the file by changing the extension from .txt to .bat, to create start-my-bluesky.bat. This can then be double clicked to start BlueSky with optionally any desired command line options as specified below. 
 
 When started the normal way, without extra options, two processes are created:
 
