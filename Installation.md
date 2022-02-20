@@ -14,7 +14,8 @@ If already have a running Python 3 environment, the following Python libraries a
 - matplotlib
 - msgpack
 - pyzmq
-- pyqt>=4.7
+- pyqt>=5.10
+- pyqtwebengine
 - PyOpenGL>=3.1.1
 - pygame.
 
@@ -22,37 +23,35 @@ If already have a running Python 3 environment, the following Python libraries a
 # Install Python 3
 
 There are three installation options for python (two for windows)
-* Manual installation of python from [Python.org](https://www.python.org/downloads/, recommended for Windows only) Select Python 3.6 (and not Python 3.7) as pyopengl-accelerate is not yet compatible with Python 3.7 and will not install.
-* Installation using the native package manager of the OS (recommended for Linux only)
-* Installation of a python application bundle such as Anaconda or Miniconda (all platform)
+* Manual installation of python from [Python.org](https://www.python.org/downloads/, recommended for Windows only) Select a recent version of Python. If the newest release is very fresh you might want to select the one before that, as it sometimes takes a while for all packages to be available through pip.
+* Installation using the native package manager of the OS (Linux) or a 3rd-party package manager (macOS: macPorts, homebrew)
+* Installation of a python application bundle such as Anaconda or Miniconda (all platforms) is also possible, but it can sometimes happen that packages installed with e.g. conda have issues (with BlueSky).
 
 
-## Windows
+## Windows-specific installation steps
 
 Install Python from [Python.org](https://www.python.org/downloads/). In the Windows installer the PATH to be added.  Python will also install the python package manager pip. To install the modules use the `pip install 'modulename'` in a Console with sufficient rights (**administrator**). Then open a Console (or in Windows Run a Command Prompt as Administrator) and run the following commands:
 
-    pip install pyqt5 pyqtwebengine numpy scipy matplotlib pyopengl pyopengl-accelerate msgpack zmq pygame pandas   
+    pip install pyqt5 pyqtwebengine numpy scipy matplotlib pyopengl msgpack zmq pygame pandas   
 
 In Microsoft Windows you can also right-click and select "Run as Administrator" for the supplied file: 
 
     setup-python.bat
 
-**Note** For Python version 3.6 and lower, `pyopengl-accelerate` will get successfully installed. For Python version 3.7, the installation of `pyopengl-accelerate` fails with an error message _Microsoft Visual C++ 14.0 is required_. This, however, does not affect the normal run of BlueSky.  
 
-
-## Mac OS 
+## macOS 
 It is not recommended to use the default Python distribution that comes with the Mac OS for BlueSky.
  
 If you prefer you can also install the required dependencies using MacPorts. Assuming you already have MacPorts installed, use _port_ to install the following additional dependencies:
 
-    sudo port install python37
-    sudo port select --set python python37
-    sudo port install py37-scipy
-    sudo port install py37-pyqt5 +webengine
-    sudo port install py37-matplotlib +qt5
-    sudo port install py37-opengl py37-opengl-accelerate
-    sudo port install py37-game
-    sudo port install py37-zmq py37-msgpack py37-pandas
+    sudo port install python39
+    sudo port select --set python python39
+    sudo port install py39-scipy
+    sudo port install py39-pyqt5 +webengine
+    sudo port install py39-matplotlib +qt5
+    sudo port install py39-opengl
+    sudo port install py39-game
+    sudo port install py39-zmq py39-msgpack py39-pandas
 
 You can also use the Anaconda or Miniconda Python distribution. Please see later section.
 
@@ -67,12 +66,12 @@ Another way to start using the BlueSky source code is to install a Python distri
 ### Anaconda
 After installation, open Anaconda Prompt (or shell console) and run following command to install additional libraries:
 
-     pip install pyopengl pyopengl-accelerate pygame pyqtwebengine
+     pip install pyopengl pygame pyqtwebengine
 
 ### Miniconda
 After installation, open the Prompt (or shell console) and run following commands to install additional libraries:
 
-    conda install pyqt numpy scipy matplotlib pandas pyopengl pyopengl-accelerate rtree
+    conda install pyqt numpy scipy matplotlib pandas pyopengl rtree
     pip install msgpack pyzmq pygame pyqtwebengine zmq
 
 
@@ -80,11 +79,11 @@ After installation, open the Prompt (or shell console) and run following command
 
 1. Clone the BlueSky source repository:
 
-        git clone https://github.com/ProfHoekstra/bluesky.git
+        git clone https://github.com/TUDelft-CNS-ATM/bluesky.git
 
 2. Download a zip file of the main branch:  
 
-    https://github.com/ProfHoekstra/bluesky/archive/master.zip. 
+    https://github.com/TUDelft-CNS-ATM/bluesky/archive/master.zip. 
 
 
 
