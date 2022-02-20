@@ -23,7 +23,7 @@ If already have a running Python 3 environment, the following Python libraries a
 # Install Python 3
 
 There are three installation options for python (two for windows)
-* Manual installation of python from [Python.org](https://www.python.org/downloads/), recommended for Windows only) Select a recent version of Python. If the newest release is very fresh you might want to select the one before that, as it sometimes takes a while for all packages to be available through pip.
+* Manual installation of python from [Python.org](https://www.python.org/downloads/), recommended for Windows and macOS. Select a recent version of Python. If the newest release is very fresh you might want to select the one before that, as it sometimes takes a while for all packages to be available through pip.
 * Installation using the native package manager of the OS (Linux) or a 3rd-party package manager (macOS: macPorts, homebrew)
 * Installation of a python application bundle such as Anaconda or Miniconda (all platforms) is also possible, but it can sometimes happen that packages installed with e.g. conda have issues (with BlueSky).
 
