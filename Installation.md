@@ -23,6 +23,11 @@ or
 
     python3 -m bluesky
 
+Note that `[full]` indicates that all BlueSky gui dependencies should be installed. Other installation options are:
+- `[qt5]` Install BlueSky with Qt5 dependencies
+- `[qt6]` Install BlueSky with Qt6 dependencies
+- `[console]` Install BlueSky with (only) textual console dependencies
+- `[headless]` Don't install any gui dependencies
 
 # Source install
 To install BlueSky from source, you can either clone the git repository, or download a zip bundle:
