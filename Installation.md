@@ -1,24 +1,47 @@
 In this page:
-1. [Dependencies](#Dependencies)
-2. [Install Python 3](#Install-Python-3)
-3. [Get BlueSky](#Get-BlueSky)
-4. [Troubleshoot](#Troubleshoot)
+1. [Install BlueSky as a pip package](#PIP-package-install)
+2. [Install BlueSky from source](#Source-install)
+4. [Install Python 3](#Install-Python-3)
+6. [Troubleshooting](#Troubleshooting)
 
 If you new to Python, please first go to [Install Python 3](#Install-Python-3) section first. 
 
-# Dependencies
-If already have a running Python 3 environment, the following Python libraries are required:
+# PIP package install
+If you are not (yet) planning to edit the BlueSky source files, the easiest way to get BlueSky is installing it from PyPI. In a terminal / command prompt, execute the following command:
 
-- scipy
-- pandas
-- matplotlib
-- msgpack
-- pyzmq
-- pyqt>=5.10
-- pyqtwebengine
-- PyOpenGL>=3.1.1
-- pygame.
+    pip install bluesky-simulator[full]
 
+If you are on macOS or Linux, and use a zsh terminal, you have to put quotes around the package name:
+
+    pip install "bluesky-simulator[full]"
+
+You can now run BlueSky with one of the following two commands in the terminal/command line:
+
+    bluesky
+
+or
+
+    python3 -m bluesky
+
+
+# Source install
+To install BlueSky from source, you can either clone the git repository, or download a zip bundle:
+
+1. Clone the BlueSky source repository:
+
+        git clone https://github.com/TUDelft-CNS-ATM/bluesky.git
+
+2. Download a zip file of the main branch:  
+
+    https://github.com/TUDelft-CNS-ATM/bluesky/archive/master.zip
+
+To install BlueSky's dependencies, run the following from the BlueSky root folder:
+
+    pip install -r requirements-gui.txt
+
+you can run BlueSky as follows, in the BlueSky root folder type:
+
+    python3 BlueSky.py
 
 # Install Python 3
 
@@ -30,9 +53,9 @@ There are three installation options for python (two for windows)
 
 ## Windows-specific installation steps
 
-Install Python from [Python.org](https://www.python.org/downloads/). In the Windows installer the PATH to be added.  Python will also install the python package manager pip. To install the modules use the `pip install 'modulename'` in a Console with sufficient rights (**administrator**). Then open a Console (or in Windows Run a Command Prompt as Administrator) and run the following commands:
+Install Python from [Python.org](https://www.python.org/downloads/). In the Windows installer the PATH to be added.  Python will also install the python package manager pip. To install the modules use the `pip install 'modulename'` in a Console with sufficient rights (**administrator**). Then open a Console (or in Windows Run a Command Prompt as Administrator) and run the following command:
 
-    pip install pyqt5 pyqtwebengine numpy scipy matplotlib pyopengl msgpack zmq pygame pandas   
+    pip install -r requirements-gui.txt
 
 In Microsoft Windows you can also right-click and select "Run as Administrator" for the supplied file: 
 
@@ -41,19 +64,12 @@ In Microsoft Windows you can also right-click and select "Run as Administrator" 
 
 ## macOS 
 It is not recommended to use the default Python distribution that comes with the Mac OS for BlueSky.
- 
-If you prefer you can also install the required dependencies using MacPorts. Assuming you already have MacPorts installed, use _port_ to install the following additional dependencies:
 
-    sudo port install python39
-    sudo port select --set python python39
-    sudo port install py39-scipy
-    sudo port install py39-pyqt5 +webengine
-    sudo port install py39-matplotlib +qt5
-    sudo port install py39-opengl
-    sudo port install py39-game
-    sudo port install py39-zmq py39-msgpack py39-pandas
+The preferred installation method for Python on macOS is to install Python from [Python.org](https://www.python.org/downloads/). Python will also install the python package manager pip. To install the modules use the `pip install` command in the terminal. Go to the folder where you installed BlueSky, and run the following:
 
-You can also use the Anaconda or Miniconda Python distribution. Please see later section.
+    pip install -r requirements-gui.txt
+
+You can also use the Anaconda or Miniconda Python distribution (see below), or install Python using macports or homebrew.
 
 
 ## Linux
@@ -75,19 +91,7 @@ After installation, open the Prompt (or shell console) and run following command
     pip install msgpack pyzmq pygame pyqtwebengine zmq
 
 
-# Get BlueSky
-
-1. Clone the BlueSky source repository:
-
-        git clone https://github.com/TUDelft-CNS-ATM/bluesky.git
-
-2. Download a zip file of the main branch:  
-
-    https://github.com/TUDelft-CNS-ATM/bluesky/archive/master.zip. 
-
-
-
-# Troubleshoot
+# Troubleshooting
 
 ##  'xcb' plugin for OpenGL could not be found
 
@@ -96,6 +100,3 @@ This is a specific error with Anaconda on some Linux. Running BlueSky gives you 
     export QT_PLUGIN_PATH=/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms/
 
 Possibly, your conda files also need updating, which can be performed by following [these](http://docs.glueviz.org/en/stable/known_issues.html#d-viewers-not-working-on-linux-with-pyqt5) instructions.
-
-
-
