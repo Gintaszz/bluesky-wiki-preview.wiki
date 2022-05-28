@@ -1,2 +1,2 @@
 # Importing BlueSky as a python package
-It is possible to use BlueSky as a pyhton library. An example of how this can be achieved can be found in [this jupyter notebook](../blob/master/docs/python_demo.ipynb).
+It is possible to use BlueSky as a Python library. An example of how this can be achieved can be found in [this jupyter notebook](../blob/master/docs/python_demo.ipynb).
