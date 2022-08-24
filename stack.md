@@ -8,32 +8,43 @@ Stack commands can come from four sources:
 * From inside a plugin, using the `stack()` function defined below.
 
 ## Construction of functions in the stack
-By default, the stack contains a [[large list|Command Reference]] of functions. In addition, more functions can be added to the stack from [[BlueSky plugins|plugin]]. All of these functions are stored in a dictionary, following the following format:
-
-    NAME : [USAGE_TEXT, ARGUMENT_TYPES, FUNCTION_REFERENCE, HELP_TEXT]
-
-For a simple function such as the [[ALT]] command, this becomes:
+By default, the stack contains a [[large list|Command Reference]] of functions. In addition, more functions can be added to the stack from [[BlueSky plugins|plugin]]. In your plugin, functions and methods can be registered as stack functions using the `command` and `commandgroup` decorators:
 
 ```python
-{
-    "ALT": [
-        "ALT acid, alt, [vspd]",
-        "acid,alt,[vspd]",
-        autopilot.select_altitude,
-        "Select autopilot altitude (optionally with vertical speed)."
-    ]
-}
+from bluesky.stack import command
+from bluesky import traf
+
+@command
+def npassengers(self, ac: 'acid', n: int = None):
+    ''' Set the number of passengers for an aircraft.
+
+        Arguments:
+        - ac: Callsign of the aircraft
+        - n: Number of passengers (optional. When no number is given, current number of passengers is printed)
+    '''
+    if n is None:
+        return True, f'Aircraft {traf.id[ac]} has {self.n[ac]} passengers'
+    self.n[ac] = n
+    return True, f'Number of passengers for aircraft {traf.id[ac]} set to {self.n[ac]}'
 ```
 
-### NAME and USAGE_TEXT:
-The name and usage text together describe briefly in an understandable form how to use the function. In the `ALT` example, the name of the function is _ALT_, and it should be called with at least an aircraft callsign and an altitude, and optionally also a vertical speed (optional because it is indicated between square brackets).
+### The resulting stack function:
+When used without arguments, the `command` decorator creates a stack function with the command name set equal to the name of the python function/method that is decorated. The above example thus creates a stack function called `NPASSENGERS`. If a different name is required this can be indicated as argument to `command`:
+```python
+    @command(name='SETPAX', aliases=('PAX', 'PAXCOUNT'))
+    def npassengers(self, ac: 'acid', n: int = None):
+```
+As shown in the above example, additional command aliases can be indicated as well, using a tuple of strings.
 
-### ARGUMENT_TYPES
-In BlueSky, commands that come from scenario files, from the command line, or from the network, are formatted in plain text. The Stack decodes these plain-text arguments into the required function arguments, but of course it needs to know what to expect for each argument. This is indicated for each stack function in the ARGUMENT_TYPES string. This string is a comma-separated list of data types, corresponding to each of the function's expected arguments. In addition, arguments can be made optional when enclosed in square brackets, and alternative types can be indicated with a slash ('/'). In the `ALT` example above, the first two arguments are mandatory, and the third is optional. The table below describes the argument types recognised by the BlueSky stack.
+When present, the docstring of a function/method (indicated with the triple quotes at the beginning of the function) will be used as a help text in BlueSky: For the above example, when a user types `HELP NPASSENGERS`, the text in the docstring is printed in the text area of the BlueSky window.
+
+### Specifying argument types
+In BlueSky, commands that come from scenario files, from the command line, or from the network, are formatted in plain text. The Stack decodes these plain-text arguments into the required function arguments, but of course it needs to know what to expect for each argument. This is indicated for each argument of a stack function using _argument annotations_ (the colon (:) notation shown also in the example). Here, basic type annotations (`int`,`float`,`str`,`bool`) are accepted, as well as string-annotations of BlueSky-specific argument types (see table below). In addition, alternative types can be indicated with a slash ('/'), and arguments can be made optional by providing a default value (=). In the `NPASSENGERS` example above, the first argument is mandatory, and the second is optional. The table below describes the argument types recognised by the BlueSky stack.
 
 Type|Resulting value|description
 ----|---------------|-----------
-txt |Upper-case string|The most basic argument type. No parsing is performed.
+txt |Upper-case word|The most basic argument type. No parsing is performed. Argument ends at the first space or comma.
+word |case-sensitive word| Same as txt, but not converted to all uppercase.
 string|Case-sensitive string of all arguments|Special case: arguments are not parsed separately. Instead the whole argument string is passed as a whole to the function. Used, for instance, for the ECHO command.
 float|Floating-point value|Basic numerical (floating-point) values.
 int|Integer value|Basic numerical (integer) values.
@@ -47,30 +58,11 @@ vspd|Vertical speed in m/s (float)|Parses vertical speed, and converts from FPM 
 alt|Altitude in meters (float)|Parses altitude, accepts feet and flight levels (e.g., FL300).
 hdg|Heading in degrees (float)|Parses heading. Accepts true (090T) and magnetic (120M).
 time|Time in seconds (float)|Parses time. Accepts seconds, or time notation (12:30:00).
+color|A named colour, or an RGB tuple.
 
 If you need to parse an argument whose type is not listed here, either use the `'txt'` type and parse it yourself, or propose a new argument type for the stack.
 
-### FUNCTION_REFERENCE:
-A reference to the function that should be called as a result of the stacked command. This can a top-level function of a module, but also a member function of an object. Remember that in python, functions are also objects, and can be passed around just like regular objects, so in the above `ALT` example, the following would work:
 
-```python
-class AutoPilot:
-   # A lot of initialization and data here
-
-   # The alt function
-   def select_altitude(self, idx, alt, vspd=None):
-      self.selalt[idx] = alt
-      if vspd is not None:
-         self.selvs[idx]  = vspd
-
-autopilot = AutoPilot()
-
-# And then connect to the stack as in the above example,
-# passing autopilot.select_altitude as target function.
-```
-
-### HELP_TEXT:
-This is a more elaborate help text to the function.
 
 ## Stack functions:
 
