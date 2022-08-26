@@ -57,8 +57,11 @@ If the current waypoint is above the aircraft (and VNAV is on), the aircraft wil
 
 **Descent and Climb**
 
-At each time step, the AutoPilot will check whether the aircraft may start ascent or descent. Currently, the VNAV logic is to descend as late as possible, and climb as soon as possible.
+At each time step, the AutoPilot will check whether the aircraft may start ascent or descent. Currently, the logic is as follows:
 
+- Ignore and look beyond waypoints without an altitude constraint
+- Climb as soon as possible after previous altitude constraints and climb as fast as possible, so arriving at alt earlier is ok
+- Descend at the latest when necessary for the next altitude constraint which can be many waypoints beyond the current actual waypoint
 
 **Setting an Aircraft's new State**
 
