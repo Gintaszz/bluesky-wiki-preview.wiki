@@ -65,13 +65,14 @@ The plugin must also be activated in settings.cfg:
 
 **Return to the route after conflict (Bouncing Conflicts)**
 
-Once an aircraft is no longer in conflict, it must redirect itself to the next waypoint in its route. By default, the aircraft will follow the instructions from AutoPilot towards the next waypoint. Thus, it will follow a straight line toward its next waypoint. However, there is code in place to guarantee that aircraft do not keep bouncing on and off of conflicts when trying to move towards the next waypoint.
+Once an aircraft is no longer in conflict, and is past the closest point of approach with intruders, it must redirect itself to the next waypoint in its route. By default, the aircraft will follow the instructions from AutoPilot towards the next waypoint. Thus, it will follow a straight line toward its next waypoint. However, there is code in place to guarantee that aircraft do not keep bouncing on and off of conflicts when trying to move towards the next waypoint.
 
 In resumenav(), in resolution.py, you can find:
 
 ```python
-# Bouncing conflicts: If two aircraft are getting in and out of conflict continously, then they it is a bouncing conflict. ASAS should stay active until the bouncing stops.
+# Bouncing conflicts: If two aircraft are getting in and out of conflict continously, then they it is a bouncing conflict.
+# ASAS should stay active until the bouncing stops.
 is_bouncing = abs(anglediff(ownship.trk[idx1], intruder.trk[idx2])) < 30.0 and hdist < rpz * self.resofach
 ```
 
-The previous code find whether two aircraft, previous in conflict with each other, 
+The previous code finds whether two aircraft, previous in conflict with each other, will go back into conflict if they return directly to their next waypoint (bouncing conflict). An aircraft only returns to the next waypoint after there are no bouncing conflicts.
