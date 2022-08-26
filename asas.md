@@ -26,5 +26,5 @@ By default, Bluesky uses MVP. However, a different resolution method can be set 
 
 Other conflict resolution methods can be added through plugins. 
 
-
+   enabled_plugins = ['ssd']
 
