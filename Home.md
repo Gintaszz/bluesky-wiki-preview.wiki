@@ -28,5 +28,7 @@ This wiki provides the documentation for installing, running, and modifying Blue
         * [[The settings module|settings]]
         * [[BlueSky tools|tools]]
         * [[OpenAP aircraft performance module|openap]]
+        * [[The AutoPilot object|ap]]
+        * [[ASAS|asas]]
     * [[Importing BlueSky as a python package|importbs]]
 * [[Projects that use(d) BlueSky|Projects]]
