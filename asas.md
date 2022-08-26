@@ -15,11 +15,21 @@ Conflict detection and resolution are called within the update of the traffic. T
 
 1. The atmosphere is updated
 2. The ADSB is updated
-3. The autopilot logic is updated (defining the track, TAS, altiude, and vertical speed that each aircraft should adopt in order to follow their pre-defined route)
-4. ASAS is called - conflict detection and resolution are here performed. for every aircraft in conflict, the track, TAS, altiude, and vertical speed produced by the conflict resolution algorithm overwrites the AutoPilot values
-4. performance values areupdated
+3. The autopilot logic is updated (defining the track, TAS, altitude, and vertical speed that each aircraft should adopt in order to follow their pre-defined route)
+4. ASAS is called - conflict detection and resolution are here performed. 
+5. aporasas (meaning: AutoPilot or ASAS) is called. for every aircraft in conflict, the track, TAS, altitude, and vertical speed produced by the conflict resolution algorithm overwrites the AutoPilot values:
 
-When ASASS is off, aircraft simply follow their trajectory as set by the AutoPilot class.
+     self.trk = np.where(bs.traf.cr.hdgactive, bs.traf.cr.trk, bs.traf.ap.trk)
+     self.tas = np.where(bs.traf.cr.tasactive, asastas, bs.traf.ap.tas)
+     self.alt = np.where(bs.traf.cr.altactive, bs.traf.cr.alt, bs.traf.ap.alt)
+     self.vs  = np.where(bs.traf.cr.vsactive, bs.traf.cr.vs, bs.traf.ap.vs)
+
+Note that the 'active' values are vectors with a dimension equal to the number of aircraft. In each position of the vector, 0 indicates that the aircraft with that index is not in conflict, 1 indicated that this aircraft is in conflict and its state should change to the value output by the conflict resolution module.
+
+4. Performance values are updated
+
+When ASAS is off, aircraft simply follow their trajectory as set by the AutoPilot class.
+
 
 **Conflict Detection:**
 
@@ -35,6 +45,7 @@ Other conflict detection modules may be added. This module should inherit from t
 
     CDMETHOD MODULE-NAME
 
+
 **Conflict Resolution:**
 
 Conflict resolution can be turned on and off through the following command:
@@ -49,10 +60,7 @@ The plugin must also be activated in settings.cfg:
 
     enabled_plugins = ['NAME']
 
-** Preventing Bouncing Conflicts**
-
-
 
 ** Return to the route after conflict**
 
-Once an aircraft is no longer in conflict, 
+Once an aircraft is no longer in conflict, it must redirect itself to the next waypoint in its route. 
