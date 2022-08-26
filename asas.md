@@ -16,9 +16,9 @@ The state-based method receives the current traffic information and performs the
 
 - Calculates the current distance and quadrant between all aircraft (note numpy is used for vectorial calculation)
 - Calculates distance at CPA through
-3 - Horizontal conflicts are detected when distance at CPA < minimum separation (rpz)
-4 - Checks for altitude differences between aircraft. In situations where aircraft are at a vertial distance > mnimum vertical speration (hpz) these are removed from the vertical conflicts
-5 - Detected conflicts are returned
+- Horizontal conflicts are detected when distance at CPA < minimum separation (rpz)
+- Checks for altitude differences between aircraft. In situations where aircraft are at a vertial distance > mnimum vertical speration (hpz) these are removed from the vertical conflicts
+5 - Detected conflicts are returned to the detection.py class
 
 Other conflict detection modules may be added. This module should inherit from the ConflictDetection class (detection.py), and should overwrite function detect().
 
