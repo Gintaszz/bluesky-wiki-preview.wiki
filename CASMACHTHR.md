@@ -18,8 +18,11 @@ threshold| int   | yes |The value under which a velocity value is taken as a Mac
 Then, when a speed command is used, any value given below 3 is taken as a Mach number, any value above 3 is taken as kts. 
 
 Mach number:
+
     SPD 2
+
 Knots:
+
     SPD 5
 
 [[Back to command reference.|Command Reference]]
