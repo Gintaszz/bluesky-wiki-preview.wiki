@@ -19,10 +19,10 @@ Conflict detection and resolution are called within the update of the traffic. T
 4. ASAS is called - conflict detection and resolution are here performed. 
 5. aporasas (meaning: AutoPilot or ASAS) is called. for every aircraft in conflict, the track, TAS, altitude, and vertical speed produced by the conflict resolution algorithm overwrites the AutoPilot values:
 
-     self.trk = np.where(bs.traf.cr.hdgactive, bs.traf.cr.trk, bs.traf.ap.trk)
-     self.tas = np.where(bs.traf.cr.tasactive, asastas, bs.traf.ap.tas)
-     self.alt = np.where(bs.traf.cr.altactive, bs.traf.cr.alt, bs.traf.ap.alt)
-     self.vs  = np.where(bs.traf.cr.vsactive, bs.traf.cr.vs, bs.traf.ap.vs)
+    self.trk = np.where(bs.traf.cr.hdgactive, bs.traf.cr.trk, bs.traf.ap.trk)
+    self.tas = np.where(bs.traf.cr.tasactive, asastas, bs.traf.ap.tas)
+    self.alt = np.where(bs.traf.cr.altactive, bs.traf.cr.alt, bs.traf.ap.alt)
+    self.vs  = np.where(bs.traf.cr.vsactive, bs.traf.cr.vs, bs.traf.ap.vs)
 
 Note that the 'active' values are vectors with a dimension equal to the number of aircraft. In each position of the vector, 0 indicates that the aircraft with that index is not in conflict, 1 indicated that this aircraft is in conflict and its state should change to the value output by the conflict resolution module.
 
