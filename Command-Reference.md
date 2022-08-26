@@ -23,7 +23,8 @@ This page gives a complete overview of the available commands in the following t
 | Command       | Description
 |---------------|-------------------------------------------------------------------------
 | [[ADDNODES]]  | Add a simulation instance/node
-| [[ADDWPT]]    | Add a waypoint to route of aircraft or set waypoint type to be added (flyby, flyover, flyturn)
+| [[ADDWPT]]    | Add a waypoint to route of aircraft.
+| [[ADDWPTMODE]]| Changes the type of waypoints added with the ADDWPT command, and other parameters.
 | [[AFTER]]     | After waypoint, add a waypoint to route of aircraft
 | [[ALT]]       | Altitude command
 | [[AREA]]      | Define experiment area
@@ -37,6 +38,7 @@ This page gives a complete overview of the available commands in the following t
 | [[BENCHMARK]] | Run benchmark
 | [[BOX]]       | Define a box-shaped area
 | [[CALC]]      | Simple in-line math calculator
+| [[CASMACHTHR]]| Changes the threshold at which a velocity value is taken as a Mach number instead of CAS [kts]. 
 | [[CDMETHOD]]  | Set conflict detection method
 | [[CIRCLE]]    | Define a circle-shaped area
 | [[CLRCRECMD]] | Clear CRECMD list
@@ -66,18 +68,16 @@ This page gives a complete overview of the available commands in the following t
 | [[HOLD]]      | Pause the simulation
 | [[IC]]        | Revert to initial conditions of scenario
 | [[IMPL]]      | Replace implementation of classes in Bluesky.
-| INSEDIT       | Insert text op edit line in command window
-| INSTLOG       | Turn instant data logging on
+| INSEDIT       | Insert text in edit line in command window
 | [[LINE]]      | Draw a line on the radar screen
 | [[LISTRTE]]   | Show aircraft FMS flight plan, list its route waypoints incl/\. alt, speed (per group of 5 waypoints)
 | [[LNAV]]      | LNAV switch for autopilot
 | [[MAGVAR]]    | Get magnetic variation/declination at position
 | [[MCRE]]      | Multiple random create of _n_ aircraft in current view
-| METRIC        | Complexity metrics module
+| METRICS        | Complexity metrics module
 | [[MOVE]]      | Move an aircraft to a new position
 | ND            | Show navigation display with CDTI
 | [[NOISE]]     | Turbulence/noise switch
-| [[NOM]]       | Set nominal acceleration for this aircraft
 | [[NORESO]]    | Switch off conflict resolution for this aircraft
 | [[OP]]        | Start simulation or continue after pause
 | [[ORIG]]      | Set origin airport of aircraft
@@ -104,13 +104,10 @@ This page gives a complete overview of the available commands in the following t
 | [[SCEN]]      | Give current situation a scenario name
 | [[SCHEDULE]]  | Define a time when a command is executed
 | [[SEED]]      | Set seed for all functions using a randomizer
-| SKYLOG        | SKYLOG data logging on
-| [[SNAPLOG]]   | SNAPLOG data logging on
 | [[SPD]]       | Speed command
 | [[SSD]]       | Show conflict prevention display
 | [[SWRAD]]     | Switch on/off elements and background of map/radar view
 | [[SYMBOL]]    | Toggle aircraft symbol
-| SYN           | Macro for generating geometric traffic scenarios
 | TAXI          | Switch on/off ground/low altitude mode, prevents auto-delete at 1500 ft
 | [[THR]]       | Set throttle setting or throttle AUTO(=default)
 | [[TIME]]      | Set simulated clock time| [[TRAIL]]     | Toggle aircraft trails on/off
