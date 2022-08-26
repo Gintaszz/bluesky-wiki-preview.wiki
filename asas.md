@@ -14,8 +14,8 @@ By default, Bluesky uses a state-based conflict detection (statebased.py). This 
 
 The state-based method receives the current traffic information and performs the following calculations:
 
-1 - Calculates the current distance and quadrant between all aircraft (note numpy is used for vectorial calculation)
-2 - Calculates distance at CPA through
+- Calculates the current distance and quadrant between all aircraft (note numpy is used for vectorial calculation)
+- Calculates distance at CPA through
 3 - Horizontal conflicts are detected when distance at CPA < minimum separation (rpz)
 4 - Checks for altitude differences between aircraft. In situations where aircraft are at a vertial distance > mnimum vertical speration (hpz) these are removed from the vertical conflicts
 5 - Detected conflicts are returned
