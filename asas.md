@@ -56,13 +56,22 @@ Conflict resolution can be turned on and off through the following command:
 
 By default, Bluesky uses MVP. However, other conflict resolution methods can be added through plugins (see as reference ssd.py). A conflict resolution plugin must inherit from ConflictResolution.py and overwrite the resolve() function. This new conflict resolution method should be set by:
 
-    RESO NAME 
+    RESO MODULE-NAME 
 
 The plugin must also be activated in settings.cfg:
 
     enabled_plugins = ['NAME']
 
 
-**Return to the route after conflict**
+**Return to the route after conflict (Bouncing Conflicts)**
 
 Once an aircraft is no longer in conflict, it must redirect itself to the next waypoint in its route. By default, the aircraft will follow the instructions from AutoPilot towards the next waypoint. Thus, it will follow a straight line toward its next waypoint. However, there is code in place to guarantee that aircraft do not keep bouncing on and off of conflicts when trying to move towards the next waypoint.
+
+In resumenav(), in resolution.py, you can find:
+
+```python
+# Bouncing conflicts: If two aircraft are getting in and out of conflict continously, then they it is a bouncing conflict. ASAS should stay active until the bouncing stops.
+is_bouncing = abs(anglediff(ownship.trk[idx1], intruder.trk[idx2])) < 30.0 and hdist < rpz * self.resofach
+```
+
+The previous code find whether two aircraft, previous in conflict with each other, 
