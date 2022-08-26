@@ -42,23 +42,20 @@ Example of a complete route:
 
 In the previous example, three waypoints were added to the fight path of the aircraft. The aircraft will start at the creation point (CRE), and will follow each waypoint in order. 
 
-At any moment, each aircraft has an active waypoint. (If there are no waypoints, either because no waypoints were defined, or because the aircraft has passed the last waypoint, the aircraft will simply continue forward with its current state). At each time step, AutoPilot verifies whether the active waypoint has been reached.
+At any moment, each aircraft has an active waypoint. (If there are no waypoints, either because no waypoints were defined, or because the aircraft has passed the last waypoint, the aircraft will simply continue forward with its current state). At each time step, AutoPilot verifies whether the active waypoint has been reached. When the next waypoint requires a change in direction, the aircraft will need to turn. This can be done by:
 
-When the next waypoint requires a change in direction, the aircraft will need to turn. This can be done by:
+- Fly by:
+- Fly turn: where the user may specify turn radius and optionally turn speed (mostly for drones)
 
-- Flyby:
-- Flyturn:
+To detect whether the waypoint has been reached, Bluesky calculates whether the turning distance has been reached. Once the turning distance has been reached, aircraft initiate a turn towards changing to the heading necessary to reach the next waypoint.
 
 **Lateral/Vertical following**
 
-The user can activate or deactivate lateral navigation with the use of the [LNAV] command. Vertical navigation can be enabled or disabled with the [VNAV] command. If an aircraft was flying a route when navigation was turned off, it will maintain its current direction. If, at a later point in the simulation, navigation is turned on again, the aircraft will resume its route to the old waypoint.
+The user can activate or deactivate lateral navigation with the use of the [LNAV] command. Vertical navigation can be enabled or disabled with the [VNAV] command. If LNAV is turned off, VNAV is automatically turned off as well.
 
-If LNAV is turned off, VNAV is automatically turned off as well.
+If the current waypoint is above the aircraft (and VNAV is on), the aircraft will start climbing to the desired altitude. If the current waypoint is below the aircraft, the aircraft will descend as late as possible, limited by the given [VS] and groundspeed.
 
-* When an aircraft is given a [HDG],[ALT] or [SPD] command, the aircraft will automatically turn navigation off and follow the new directions.
+**Setting an Aircraft's new State**
 
-* If the current waypoint is above the aircraft (and VNAV is on), the aircraft will start climbing to the desired altitude. If the current waypoint is below the aircraft, the aircraft will descend as late as possible, limited by the given [VS] and groundspeed.
+When an aircraft is given a [HDG],[ALT] or [SPD] command, the aircraft will automatically turn navigation off and follow the new directions.
 
-* If an aircraft does not have a route, but is given a [destination](DEST), it will consider this destination the only waypoint of a new route, and start flying in that direction. 
-
-* At the end of the route, if no more waypoints exist, the aircraft will contain flying in the current direction.
