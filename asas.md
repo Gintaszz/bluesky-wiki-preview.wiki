@@ -1,15 +1,25 @@
 <!--- Command-Reference/ASAS -->
 # ASAS: Toggle Airborne Separation Assurance
-Airborne Separation Assurance System switch. When called without arguments, the current ASAS state is returned.
+The Airborne Separation Assurance System (ASAS) is used 
 
 **Usage:**
 
     ASAS ON/OFF
 
-**Arguments:**
+**Conflict Detection:**
 
-|Name|Type|Required|Description
-|--------|------|---|---------------------------------------------------
-|ON/OFF|bool|no|Toggle ASAS on or off
+By default, Bluesky uses a state-based conflict detection (statebased.py). This can be called with the command:
 
-[[Back to command reference.|Command Reference]]
+    CDMETHOD STATEBASED
+
+Other conflict detection modules may be added. These module should inherit from the ConflictDetection class (detection.py), and should overwrite function  detect().
+
+**Conflict Resolution:**
+
+By default, Bluesky uses MVP.
+
+Additionally, conflict resolution methods can be added through plugins 
+
+RESO OFF
+
+
