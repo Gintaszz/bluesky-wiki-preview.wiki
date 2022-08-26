@@ -50,11 +50,11 @@ At any moment, each aircraft has an active waypoint. (If there are no waypoints,
 
 To detect whether the waypoint has been reached, Bluesky calculates whether the turning distance has been reached. Once the turning distance has been reached, aircraft initiate a turn towards changing to the heading necessary to reach the next waypoint. The procedure is as follows:
 
-For all aircraft:
+For all aircraft i:
 1. Bluesky checks which if aircraft i has reached their active waypoint
-2. If it has (meaning it has reached its turninn distance to the this active waypoint), aircraft initiates a turn
-3. The active waypoint is switched to the next waypoint 
-4  VNAV profile is recomputed for the new leg
+2. If it has (meaning it has reached its turning distance to theactive waypoint), aircraft i initiates a turn
+3. The active waypoint of aircraft i is switched to the next waypoint in the route
+4  VNAV profile is recomputed for the new leg for aircraft i
 
 **Lateral/Vertical following**
 
@@ -64,7 +64,7 @@ If the current waypoint is above the aircraft (and VNAV is on), the aircraft wil
 
 **Descent and Climb**
 
-At each time step, the AutoPilot will check whether the aircraft may start ascent or descent. Currently, the logic is as follows:
+At each time step, the AutoPilot will check whether the aircraft may start ascent or descent. Currently, the Bluesky logic is as follows:
 
 - Ignore and look beyond waypoints without an altitude constraint
 - Climb as soon as possible after previous altitude constraints and climb as fast as possible, so arriving at alt earlier is ok
