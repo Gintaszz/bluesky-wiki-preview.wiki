@@ -7,3 +7,4 @@
 * [[The settings module|settings]]
 * [[BlueSky tools|tools]]
 * [[OpenAP aircraft performance module|openap]]
+* [[The AutoPilot object|ap]]
