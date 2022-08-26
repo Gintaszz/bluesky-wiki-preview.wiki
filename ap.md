@@ -1,5 +1,5 @@
 # Autopilot Logic
-Bluesky contains a simulation of autopilot behavior, which makes aircraft fly in a realistic way. The autopilot contains five parameters that indicate in what direction the autopilot wants to fly, steering towards the next waypoint. The parameters from the autopilot are used by the [pilot](pilot) class, to steer the aircraft properly.
+Bluesky contains a simulation of autopilot behaviour, which calculates the necessary state of aircraft at each time step so that they follow their pre-defined route.
 
 The Autopilot class is a subclass of the [dynamic array](dynamicarray), which means that properties are stored for each aircraft. Indeed, the autopilot contains the following parameters arrays:
 
@@ -25,7 +25,7 @@ The autopilot makes the aircraft fly toward the intended destination.
 
 **Route following**
 
-The route of an aircraft can be defined through waypoints. THe command ADDWPT can be used as follow:
+The route of an aircraft can be defined through waypoints. The command ADDWPT can be used as follow:
 
    ADDWPT acid,wpt/txt,[alt,spd,wpinroute,wpinroute]
 
