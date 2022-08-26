@@ -6,7 +6,7 @@ The Airborne Separation Assurance System (ASAS) is used to perform conflict dete
 
     ASAS ON/OFF
 
-When ASAS is on, it is called every asas_dt seconds. This value can be set in settings.cfg:
+When ASAS is on, it is called every 'asas_dt' seconds. This value can be set in the settings.cfg file:
 
     # ASAS update interval [sec]
     asas_dt = 1.0
@@ -17,7 +17,7 @@ Conflict detection and resolution are called within the update of the traffic. T
 2. The ADSB is updated
 3. The autopilot logic is updated (defining the track, TAS, altitude, and vertical speed that each aircraft should adopt in order to follow their pre-defined route)
 4. ASAS is called - conflict detection and resolution are here performed. 
-5. aporasas (meaning: AutoPilot or ASAS) is called. for every aircraft in conflict, the track, TAS, altitude, and vertical speed produced by the conflict resolution algorithm overwrites the AutoPilot values:
+5. aporasas (meaning: AutoPilot or ASAS) is called. for every aircraft in conflict, the track, TAS, altitude, and vertical speed produced by the conflict resolution algorithm overwrite the AutoPilot values:
 
 ```python
 self.trk = np.where(bs.traf.cr.hdgactive, bs.traf.cr.trk, bs.traf.ap.trk)
@@ -26,11 +26,11 @@ self.alt = np.where(bs.traf.cr.altactive, bs.traf.cr.alt, bs.traf.ap.alt)
 self.vs  = np.where(bs.traf.cr.vsactive, bs.traf.cr.vs, bs.traf.ap.vs)
 ```
 
-Note that the 'active' values are vectors with a dimension equal to the number of aircraft. In each position of the vector, 0 indicates that the aircraft with that index is not in conflict, 1 indicated that this aircraft is in conflict and its state should change to the value output by the conflict resolution module.
+Note that the 'active' values are vectors with a dimension equal to the number of aircraft. In each position of the vector, 0 indicates that the aircraft with that index is not in conflict, 1 indicates that this aircraft is in conflict and its state should change to the value output by the conflict resolution module.
 
 4. Performance values are updated
 
-When ASAS is off, aircraft simply follow their trajectory as set by the AutoPilot class.
+When ASAS is OFF, aircraft simply follow their trajectory as set by the AutoPilot class.
 
 
 **Conflict Detection:**
@@ -54,7 +54,7 @@ Conflict resolution can be turned on and off through the following command:
   
     RESO ON/OFF
 
-By default, Bluesky uses MVP. However, other conflict resolution methods can be added through plugins (see as reference ssd.py). A conflict resolution plugin must inherit from ConflictResolution.py and overwrite the resolve() function. This new conflict resolution method should be set by:
+By default, Bluesky uses the modified voltage potential (MVP) conflict resolution method. However, other conflict resolution methods can be added through plugins (see as reference ssd.py). A conflict resolution plugin must inherit from ConflictResolution.py and overwrite the resolve() function. This new conflict resolution method should be set by:
 
     RESO MODULE-NAME 
 
