@@ -44,9 +44,9 @@ In the previous example, three waypoints were added to the fight path of the air
 
 At any moment, each aircraft has an active waypoint. (If there are no waypoints, either because no waypoints were defined, or because the aircraft has passed the last waypoint, the aircraft will simply continue forward with its current state). At each time step, AutoPilot verifies whether the active waypoint has been reached. When the next waypoint requires a change in direction, the aircraft will need to turn. This can be done by:
 
-- Fly by:  (by default waypoints are flyby)
-- Fly over:  
-- Fly turn: where the user may specify turn radius and optionally turn speed (mostly for drones)
+- Fly by: aircraft perform a turn where the next waypoint is at the center of the turn. Aircraft initiates the turn at a distance from the waypoint (turn distance) according to the pre-defined turn radius (depending on the bank angle). By default waypoints are flyby.
+- Fly over: aircraft initiate their turn exactly when they reach the waypoint (turn distance =0.0) 
+- Fly turn: a flyby where the user may specify turn radius and optionally turn speed (mostly for drones)
 
 To detect whether the waypoint has been reached, Bluesky calculates whether the turning distance has been reached. Once the turning distance has been reached, aircraft initiate a turn towards changing to the heading necessary to reach the next waypoint.
 
