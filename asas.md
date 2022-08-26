@@ -1,5 +1,5 @@
 <!--- Command-Reference/ASAS -->
-# ASAS: Toggle Airborne Separation Assurance
+# ASAS: Airborne Separation Assurance
 The Airborne Separation Assurance System (ASAS) is used to perform conflict detection and resolution between agents.
 
 **Usage:**
@@ -11,24 +11,29 @@ When ASAS is on, it is called every asas_dt seconds. This value can be set in se
     # ASAS update interval [sec]
     asas_dt = 1.0
 
-Conflict detection and resolution are called
+Conflict detection and resolution are called within the update of the traffic. The traffic update follows this order:
 
-When ASASS is off, aircraft simply follow their trajectory
+1. The atmosphere is updated
+2. The ADSB is updated
+3. The autopilot logic is updated (defining the track, TAS, altiude, and vertical speed that each aircraft should adopt in order to follow their pre-defined route)
+4. ASAS is called - conflict detection and resolution are here performed. for every aircraft in conflict, the track, TAS, altiude, and vertical speed produced by the conflict resolution algorithm overwrites the AutoPilot values
+4. performance values areupdated
+
+When ASASS is off, aircraft simply follow their trajectory as set by the AutoPilot class.
 
 **Conflict Detection:**
 
 By default, Bluesky uses a state-based conflict detection (statebased.py). The state-based method receives the current traffic information and performs the following calculations:
 
-- Calculates the current distance and quadrant between all aircraft (note numpy is used for vectorial calculation)
-- Calculates distance at CPA by finding the closest distance between all aircraft
-- Horizontal conflicts are detected when distance at CPA < minimum separation (rpz)
-- Checks for altitude differences between aircraft. In situations where aircraft are at a vertical distance > minimum vertical separation (hpz) these are removed from the vertical conflicts
-- Detected conflicts are returned to the detection.py class
+1. Calculates the current distance and quadrant between all aircraft (note that the numpy package is used for vectorial calculation)
+2. Calculates distance at CPA by finding the closest distance between all aircraft
+3. Horizontal conflicts are detected when distance at CPA < minimum separation (rpz)
+4. Checks for altitude differences between aircraft. In situations where aircraft are at a vertical distance > minimum vertical separation (hpz) these are removed from the vertical conflicts
+5. Detected conflicts are returned to the detection.py class
 
 Other conflict detection modules may be added. This module should inherit from the ConflictDetection class (detection.py), and should overwrite function detect(). This new module can be called with the command:
 
     CDMETHOD MODULE-NAME
-
 
 **Conflict Resolution:**
 
@@ -44,12 +49,10 @@ The plugin must also be activated in settings.cfg:
 
     enabled_plugins = ['NAME']
 
-**ASAS overwritting AutoPilot**
-
-When an aircraft is in conflict
-
-
 ** Preventing Bouncing Conflicts**
 
 
-** Return to route after conflict**
+
+** Return to the route after conflict**
+
+Once an aircraft is no longer in conflict, 
