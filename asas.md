@@ -63,6 +63,6 @@ The plugin must also be activated in settings.cfg:
     enabled_plugins = ['NAME']
 
 
-** Return to the route after conflict**
+**Return to the route after conflict**
 
 Once an aircraft is no longer in conflict, it must redirect itself to the next waypoint in its route. By default, the aircraft will follow the instructions from AutoPilot towards the next waypoint. Thus, it will follow a straight line toward its next waypoint. However, there is code in place to guarantee that aircraft do not keep bouncing on and off of conflicts when trying to move towards the next waypoint.
