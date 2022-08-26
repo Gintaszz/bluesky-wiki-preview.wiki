@@ -48,7 +48,13 @@ At any moment, each aircraft has an active waypoint. (If there are no waypoints,
 - Fly over: aircraft initiate their turn exactly when they reach the waypoint (turn distance =0.0) 
 - Fly turn: a flyby where the user may specify turn radius and optionally turn speed (mostly for drones)
 
-To detect whether the waypoint has been reached, Bluesky calculates whether the turning distance has been reached. Once the turning distance has been reached, aircraft initiate a turn towards changing to the heading necessary to reach the next waypoint.
+To detect whether the waypoint has been reached, Bluesky calculates whether the turning distance has been reached. Once the turning distance has been reached, aircraft initiate a turn towards changing to the heading necessary to reach the next waypoint. The procedure is as follows:
+
+For all aircraft:
+1. Bluesky checks which if aircraft i has reached their active waypoint
+2. If it has (meaning it has reached its turninn distance to the this active waypoint), aircraft initiates a turn
+3. The active waypoint is switched to the next waypoint 
+4  VNAV profile is recomputed for the new leg
 
 **Lateral/Vertical following**
 
