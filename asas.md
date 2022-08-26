@@ -12,14 +12,19 @@ By default, Bluesky uses a state-based conflict detection (statebased.py). This 
 
     CDMETHOD STATEBASED
 
-Other conflict detection modules may be added. These module should inherit from the ConflictDetection class (detection.py), and should overwrite function  detect().
+Other conflict detection modules may be added. This module should inherit from the ConflictDetection class (detection.py), and should overwrite function detect().
 
 **Conflict Resolution:**
 
-By default, Bluesky uses MVP.
+Conflict resolution can be turned on and off through the following command:
+  
+    RESO ON/OFF
 
-Additionally, conflict resolution methods can be added through plugins 
+By default, Bluesky uses MVP. However, a different resolution method can be set through:
 
-RESO OFF
+   RESO NAME 
+
+Other conflict resolution methods can be added through plugins. 
+
 
 
