@@ -55,6 +55,11 @@ The user can activate or deactivate lateral navigation with the use of the [LNAV
 
 If the current waypoint is above the aircraft (and VNAV is on), the aircraft will start climbing to the desired altitude. If the current waypoint is below the aircraft, the aircraft will descend as late as possible, limited by the given [VS] and groundspeed.
 
+**Descent and Climb**
+
+At each time step, the AutoPilot will check whether the aircraft may start ascent or descent. Currently, the VNAV logic is to descend as late as possible, and climb as soon as possible.
+
+
 **Setting an Aircraft's new State**
 
 When an aircraft is given a [HDG],[ALT] or [SPD] command, the aircraft will automatically turn navigation off and follow the new directions.
