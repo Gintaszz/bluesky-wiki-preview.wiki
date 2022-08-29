@@ -107,6 +107,8 @@ This page gives a complete overview of the available commands in the following t
 | [[SPD]]       | Speed command
 | [[SSD]]       | Show conflict prevention display
 | [[SWRAD]]     | Switch on/off elements and background of map/radar view
+| [[SWTOC]]     | Switch on/off top of climb logic in VNAV autopilot
+| [[SWTOD]]     | Switch on/off top of descent logic ion VNAV autopilot
 | [[SYMBOL]]    | Toggle aircraft symbol
 | TAXI          | Switch on/off ground/low altitude mode, prevents auto-delete at 1500 ft
 | [[THR]]       | Set throttle setting or throttle AUTO(=default)
