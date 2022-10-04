@@ -6,7 +6,7 @@ The easiest way to extend BlueSky is to create a self-contained plugin. In BlueS
 - Define functions that are [periodically called by the simulation](#periodically-timed-functions).
 - Re-implement parts of BlueSky by [subclassing BlueSky classes](#subclassing-bluesky-core-implementations).
 
-Inside a plugin you have direct access to the [[Traffic]], [[Simulation]], [[Screen]], and [[Navdb]] simulation objects. In a plugin, you can also import the [[stack]] module to interact with the simulation by stacking commands, import [[settings]] to get access to application-wide settings (and add your own, plugin-specific settings), and import [[tools]] to get access to BlueSky tools such as aerodynamic functions, geographic functions, datalogging, networking, and more. The example below is also available in the `plugins` folder in the BlueSky distribution, and [here](https://github.com/ProfHoekstra/bluesky/blob/master/plugins/example.py).
+Inside a plugin you have direct access to the [[Traffic]], [[Simulation]], [[Screen]], and [[Navdb]] simulation objects. In a plugin, you can also import the [[stack]] module to interact with the simulation by stacking commands, import [[settings]] to get access to application-wide settings (and add your own, plugin-specific settings), and import [[tools]] to get access to BlueSky tools such as aerodynamic functions, geographic functions, datalogging, networking, and more. The example below is also available in the `plugins` folder in the BlueSky distribution, and [here](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/plugins/simexample.py).
 
 ## Using existing plugins
 To be able to use a plugin in BlueSky, put it in your `plugins` directory (in the bluesky root folder when you run BlueSky from source, or in `$home/bluesky/plugins` when you run a packaged version of BlueSky). On startup, BlueSky automatically detects the available plugins in this folder. You can enable a plugin from the BlueSky command line using the [[PLUGINS]] command. If you want to automatically load particular plugins on startup add the following to your bluesky settings file (settings.cfg, situated either in the bluesky root folder when you run from source, or in `$home/bluesky`):
@@ -38,7 +38,7 @@ def init_plugin():
     # Addtional initilisation code
 ```
 
-The configuration dict specified in the init function is used to define the basic properties of the module, and to connect its update function(s). In this dict, `plugin_name` and `plugin_type` specify the name and type of the module, respectively. The plugin name can be anything, but is not case sensitive. The plugin type for now is limited to 'sim', but may in the future also include 'gui'. 
+The configuration dict specified in the init function is used to define the basic properties of the module, and to connect its update function(s). In this dict, `plugin_name` and `plugin_type` specify the name and type of the module, respectively. The plugin name can be anything, but is not case sensitive. The plugin type for now is limited to 'sim', but may in the future also include '[gui](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/plugins/guiexample.py)'. 
 
 ```python
     # Configuration parameters
@@ -175,4 +175,4 @@ When running BlueSky, and loading this plugin, the new route implementation beco
 
     IMPL ROUTE MYROUTE
 
-The complete example can be found [here](https://github.com/ProfHoekstra/bluesky/blob/master/plugins/example.py), and in the `plugins` folder in your BlueSky installation.
+The complete example can be found [here](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/plugins/simexample.py), and in the `plugins` folder in your BlueSky installation.
