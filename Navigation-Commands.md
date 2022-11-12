@@ -11,7 +11,9 @@ This function draws lines that display the previous locations of aircraft. Let's
     PAN KL001
     ZOOM 4
 
-IMAGE HERE!
+
+![Screenshot_20221112_120337](https://user-images.githubusercontent.com/96892550/201493100-fe8c023b-3c6a-485a-b3da-f1bf5c875b45.png)
+
 
 Now we have zoomed in enough that we can see the aircraft move on the screen. We see a cyan line drawn after the aircraft, indicating it's trajectory. Let's zoom out, now.
 
