@@ -1,7 +1,7 @@
 In this page:
 1. [Install BlueSky as a pip package](#PIP-package-install)
 2. [Install BlueSky from source](#Source-install)
-4. [Install Python 3](#Install-Python-3)
+4. [Install Python 3 (3.7 or higher)](#Install-Python-3)
 6. [Troubleshooting](#Troubleshooting)
 
 If you new to Python, please first go to [Install Python 3](#Install-Python-3) section first. 
@@ -50,7 +50,9 @@ you can run BlueSky as follows, in the BlueSky root folder type:
 
 # Install Python 3
 
-There are three installation options for python (two for windows)
+You need Python 3.7 or preferably a more recent version of Python. 
+
+There are three installation options for python (two for windows):
 * Manual installation of python from [Python.org](https://www.python.org/downloads/), recommended for Windows and macOS. Select a recent version of Python. If the newest release is very fresh you might want to select the one before that, as it sometimes takes a while for all packages to be available through pip.
 * Installation using the native package manager of the OS (Linux) or a 3rd-party package manager (macOS: macPorts, homebrew)
 * Installation of a python application bundle such as Anaconda or Miniconda (all platforms) is also possible, but it can sometimes happen that packages installed with e.g. conda have issues (with BlueSky).
