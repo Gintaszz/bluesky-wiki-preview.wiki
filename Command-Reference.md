@@ -42,6 +42,7 @@ This page gives a complete overview of the available commands in the following t
 | [[CDMETHOD]]  | Set conflict detection method
 | [[CIRCLE]]    | Define a circle-shaped area
 | [[CLRCRECMD]] | Clear CRECMD list
+| [[COLOUR]]    | Colour an aircraft or graphical object (area,line, etc.)
 | [[CRE]]       | Create an aircraft
 | [[CRECMD]]    | Add a command to the list of commands to be issued for each aircraft immediately after creation
 | [[CRECONFS]]  | Create an aircraft that is in conflict with an existing aircraft
