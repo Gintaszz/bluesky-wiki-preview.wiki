@@ -13,7 +13,9 @@ acid/id|txt|Yes|[[Aircraft id] or Shape id]
 colour|namedcolour/R,G,B|No|Named colour (RED, YELLOW, BLUE etc.) or R,G,B on scale 0-255
 
 **Examples:**
+
 COLOUR KL204 RED
+
 COLOUR FIR-NL 255,126,0
 
 [[Back to command reference.|Command Reference]]
