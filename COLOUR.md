@@ -9,7 +9,7 @@ Set colour of an aircraft or other graphical object like an area, polyline, line
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
-acid/id|txt|Yes|[[Aircraft id] or Shape id]
+acid/id|txt|Yes|[Aircraft id] or Shape id
 colour|namedcolour/R,G,B|No|Named colour (RED, YELLOW, BLUE etc.) or R,G,B on scale 0-255
 
 **Examples:**
