@@ -17,4 +17,4 @@ The speed at each waypoint is the speed for the leg towards this waypoint.
 
 Once the cruising phase is finished, aircraft will descend towards the ground.
 
-See the Flight Plan tutorial for more detailed background information on how to Edit this. 
+See the [[Editing-flight-plans]] tutorial for more detailed background information on how to Edit this. 
