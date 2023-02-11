@@ -16,3 +16,5 @@ The aircraft starts at an altitude of 300ft and will climb towards 36000ft. The 
 The speed at each waypoint is the speed for the leg towards this waypoint.
 
 Once the cruising phase is finished, aircraft will descend towards the ground.
+
+See the Flight Plan tutorial for more detailed background information on how to Edit this. 
