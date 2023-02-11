@@ -6,17 +6,17 @@ The easiest way to extend BlueSky is to create a self-contained plugin. In BlueS
 - Define functions that are [periodically called by the simulation](#periodically-timed-functions).
 - Re-implement parts of BlueSky by [subclassing BlueSky classes](#subclassing-bluesky-core-implementations).
 
-Inside a plugin you have direct access to the [[Traffic]], [[Simulation]], [[Screen]], and [[Navdb]] simulation objects. In a plugin, you can also import the [[stack]] module to interact with the simulation by stacking commands, import [[settings]] to get access to application-wide settings (and add your own, plugin-specific settings), and import [[tools]] to get access to BlueSky tools such as aerodynamic functions, geographic functions, datalogging, networking, and more. The example below is also available in the `plugins` folder in the BlueSky distribution, and [here](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/plugins/simexample.py).
+Inside a plugin you have direct access to the [[Traffic]], [[Simulation]], [[Screen]], and [[Navdb]] simulation objects. In a plugin, you can also import the [[stack]] module to interact with the simulation by stacking commands, import [[settings]] to get access to application-wide settings (and add your own, plugin-specific settings), and import [[tools]] to get access to BlueSky tools such as aerodynamic functions, geographic functions, datalogging, and more. The example below is also available in the `plugins` folder in the BlueSky distribution, and [here](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/plugins/simexample.py).
 
 ## Using existing plugins
 To be able to use a plugin in BlueSky, put it in your `plugins` directory (in the bluesky root folder when you run BlueSky from source, or in `$home/bluesky/plugins` when you run a packaged version of BlueSky). On startup, BlueSky automatically detects the available plugins in this folder. You can enable a plugin from the BlueSky command line using the [[PLUGINS]] command. If you want to automatically load particular plugins on startup add the following to your bluesky settings file (settings.cfg, situated either in the bluesky root folder when you run from source, or in `$home/bluesky`):
 ```python
-enabled_plugins = ['plugin1', 'plugin2', ..., 'pluginn']
+enabled_plugins = ['plugin_1', 'plugin_2', ..., 'plugin_n']
 ```
-Here, `'pluginn'` is the name you give your plugin. These names are not case-sensitive.
+Here, `'plugin_n'` is the name you give your plugin. These names are not case-sensitive.
 
 ## Creating plugins
-BlueSky plugins are basically plain python modules, which have at least an `init_plugin()` function that, in addition to your own plugin initialization, defines and returns two specific plugin configuration dicts. In addition, BlueSky can use the docstring of the module as a description text of the plugin in the BlueSky interface. Together with any other imports you may have, the first couple of lines of your plugin will look like this:
+BlueSky plugins are basically plain python modules, which have at least an `init_plugin()` function that, in addition to your own plugin initialisation, defines and returns a specific plugin configuration dict. In addition, BlueSky can use the docstring of the module as a description text of the plugin in the BlueSky interface. Together with any other imports you may have, the first couple of lines of your plugin will look like this:
 
 ```python
 """ BlueSky plugin template. The text you put here will be visible
@@ -25,10 +25,10 @@ BlueSky plugins are basically plain python modules, which have at least an `init
 from bluesky import core, stack, traf  #, settings, navdb, sim, scr, tools
 ```
 
-Here, the docstring should be used to describe your plugin. From BlueSky, you can import the [[navdb|Navdb]], [[traf|Traffic]], and [[sim|Simulation]] objects as inputs, [[stack]] and [[scr|Screen]] as outputs. You can import the [[settings]] module to get access to the global BlueSky settings, and to specify default values for configuration parameters of your plugin that you want stored in the central `settings.cfg` file. The [[tools]] module provides access to BlueSky functions and constants for aerodynamic calculations, geographic calculations, network access, and data logging.
+Here, the docstring should be used to describe your plugin. From BlueSky, you can import the [[navdb|Navdb]], [[traf|Traffic]], and [[sim|Simulation]] objects as inputs, [[stack]] and [[scr|Screen]] as outputs. You can import the [[settings]] module to get access to the global BlueSky settings, and to specify default values for configuration parameters of your plugin that you want stored in the central `settings.cfg` file. The [[tools]] module provides access to BlueSky functions and constants for aerodynamic calculations, geographic calculations, and data logging.
 
 ### Initialization of your plugin
-BlueSky recognises a python script as a plugin if it contains an `init_plugin()` funtion, which defines a configuration dict and a stack function dict, and returns those two when it is called.
+BlueSky recognises a python script as a plugin if it contains an `init_plugin()` funtion, which defines and returns a configuration dict when it is called.
 
 ```python
 ### Initialization function of your plugin. Do not change the name of this
@@ -38,7 +38,7 @@ def init_plugin():
     # Addtional initilisation code
 ```
 
-The configuration dict specified in the init function is used to define the basic properties of the module, and to connect its update function(s). In this dict, `plugin_name` and `plugin_type` specify the name and type of the module, respectively. The plugin name can be anything, but is not case sensitive. The plugin type for now is limited to 'sim', but may in the future also include '[gui](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/plugins/guiexample.py)'. 
+The configuration dict specified in the init function is used to define the basic properties of the module, and to connect its update function(s). In this dict, `plugin_name` and `plugin_type` specify the name and type of the module, respectively. The plugin name can be anything, but is not case sensitive. The plugin type can be 'sim' for simulation-side plugins, or '[gui](https://github.com/TUDelft-CNS-ATM/bluesky/blob/master/plugins/guiexample.py)' for client-side plugins. 
 
 ```python
     # Configuration parameters
