@@ -19,7 +19,7 @@ Argument                       |   Description
 `--scenfile <file>`   |   Load scenario file on startup.
 `-h,--help`           |   Display information on the possible command-line arguments to pass to BlueSky.
 `--headless`          |   Start simulation server only, without GUI. A server started in headless mode makes itself visible through UDP discovery. This way the server becomes visible to any BlueSky client that is started afterwards.
-`--client`            |   Start client only, which can connect to an already running server. Note that multiple clients can connect to the same server.
+`--client <address>`  |   Start client only, which can connect to an already running server. Note that multiple clients can connect to the same server. When no server address is specified the client will search for servers using BlueSky's UDP discovery.
 `--console`           |   Start a text-based (console/terminal) client, to connect to an already running server.
 `--sim`               |   Start only one simulation node.
 `--detached`          |   Start only one simulation node, without networking.
