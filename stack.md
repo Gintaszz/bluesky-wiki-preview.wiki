@@ -11,21 +11,24 @@ Stack commands can come from four sources:
 By default, the stack contains a [[large list|Command Reference]] of functions. In addition, more functions can be added to the stack from [[BlueSky plugins|plugin]]. In your plugin, functions and methods can be registered as stack functions using the `command` and `commandgroup` decorators:
 
 ```python
+from bluesky.core import Entity
 from bluesky.stack import command
 from bluesky import traf
 
-@command
-def npassengers(self, ac: 'acid', n: int = None):
-    ''' Set the number of passengers for an aircraft.
 
-        Arguments:
-        - ac: Callsign of the aircraft
-        - n: Number of passengers (optional. When no number is given, current number of passengers is printed)
-    '''
-    if n is None:
-        return True, f'Aircraft {traf.id[ac]} has {self.n[ac]} passengers'
-    self.n[ac] = n
-    return True, f'Number of passengers for aircraft {traf.id[ac]} set to {self.n[ac]}'
+class Example(Entity):
+    @command
+    def npassengers(self, ac: 'acid', n: int = None):
+        ''' Set the number of passengers for an aircraft.
+
+            Arguments:
+            - ac: Callsign of the aircraft
+            - n: Number of passengers (optional. When no number is given, current number of passengers is printed)
+        '''
+        if n is None:
+            return True, f'Aircraft {traf.id[ac]} has {self.n[ac]} passengers'
+        self.n[ac] = n
+        return True, f'Number of passengers for aircraft {traf.id[ac]} set to {self.n[ac]}'
 ```
 
 ### The resulting stack function:
