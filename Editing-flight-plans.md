@@ -27,9 +27,9 @@ Now we can start entering actual waypoints with [[ADDWPT]], the syntax is:
 
     ADDWPT acid, wpname/position, [alt] , [spd] , [afterwp]
 
-The aircraft id and command can be in reversed order (as with all commands as long as the aircraft exists, so not for CRE) and the altitude and speed are optional. When only a speed constraint is entered use two commas between waypoint and speed. 
+The aircraft id and command can be in reversed order (as with all commands as long as the aircraft exists, so not for CRE) and the altitude and speed are optional, and os is the afterwp argument. When only a speed constraint is entered use two commas between waypoint and speed. 
 
-The speed is the speed for the leg towards this waypoint. The altitude will be reached as soon as other altitude constraints allow it for climbs and as late as possible for descents (standard Top of Climb/Top of Descent logic).
+The speed is the speed for the leg towards this waypoint. The altitude will be reached as soon as other altitude constraints allow it for climbs and it will descend as late as possible for descents (standard Top of Climb/Top of Descent logic for civil airliners).
 
 For the waypoint name also a lat-lon can be entered, e.g. by clicking on the display. For lat-lon it is also possible to type degrees’minutes’seconds’ like this: 52’16’13,004’15’40 (latitude: North is positive, longitude: East is positive).
 
@@ -76,7 +76,7 @@ VNAV can only be active when LNAV is on as well, so switch LNAV on first:
     KL001 LNAV ON
     KL001 VNAV ON
 
-As soon as an altitude (`KL001 ALT FL380`) or speed command (`KL001 SPD 250`) is given, the VNAV mode is switched off again, and the ALT SEL or SPD SEL mode is activated, while the other vertical parameter will go to SPD/ALT HOLD. `KL204 VNAV OFF` also switches VNAV off, the aircraft continues in ALT-HOLD and SPEED-HOLD.
+As soon as an altitude is given (`KL001 ALT FL380`), the VNAV mode is switched off again, and the ALT SEL mode is activated, and speed mode will go to SPD HOLD. AS soon as a speed command is given ('KL204 SPD 250') VANV will stay engaged for the altitude/VS part but speeds are now no lnger controlled by VNAV at the command of the basic autopilot modes SPD SEL and SPD HOLD.`KL204 VNAV OFF` also switches VNAV off, the aircraft continues in ALT-HOLD and SPD-HOLD.
 
 Similarly, `LNAV OFF` disengages the LNAV mode, switching to HDG-HOLD, while a heading command (`KL001 HDG 90`) changes the lateral mode to HDG SEL (heading select).
 
@@ -88,3 +88,5 @@ When the route pas been entered, running in FastFoward mode (the [[FF]] command)
     FF
 
 We will now see the aircraft flying the route that we designed.
+
+Some useful tools while editing are DIST ('DIST KL204,EHAM') to find the distance and direction (from first yo second)  between two positions and CALC to do calculations ('CALC 60*nm').
