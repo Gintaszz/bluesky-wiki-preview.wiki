@@ -1,33 +1,10 @@
 In this page:
-1. [Install BlueSky as a pip package](#PIP-package-install)
-2. [Install BlueSky from source](#Source-install)
-4. [Install Python 3 (3.7 or higher)](#Install-Python-3)
-6. [Troubleshooting](#Troubleshooting)
+1. [Install BlueSky from source](#Source-install)
+2. [Install Python 3 (3.7 or higher)](#Install-Python-3)
+3. [Install BlueSky as a pip package](#PIP-package-install)
+4. [Troubleshooting](#Troubleshooting)
 
 If you new to Python, please first go to [Install Python 3](#Install-Python-3) section first. 
-
-# PIP package install
-If you are not (yet) planning to edit the BlueSky source files, the easiest way to get BlueSky is installing it from PyPI. In a terminal / command prompt, execute the following command:
-
-    pip install bluesky-simulator[full]
-
-If you are on macOS or Linux, and use a zsh terminal, you have to put quotes around the package name:
-
-    pip install "bluesky-simulator[full]"
-
-You can now run BlueSky with one of the following two commands in the terminal/command line:
-
-    bluesky
-
-or
-
-    python3 -m bluesky
-
-Note that `[full]` indicates that all BlueSky gui dependencies should be installed. Other installation options are:
-- `[qt5]` Install BlueSky with Qt5 dependencies
-- `[qt6]` Install BlueSky with Qt6 dependencies
-- `[console]` Install BlueSky with (only) textual console dependencies
-- `[headless]` Don't install any gui dependencies
 
 # Source install
 To install BlueSky from source, you can either clone the git repository, or download a zip bundle:
@@ -56,6 +33,7 @@ There are three installation options for python (two for windows):
 * Manual installation of python from [Python.org](https://www.python.org/downloads/), recommended for Windows and macOS. Select a recent version of Python. If the newest release is very fresh you might want to select the one before that, as it sometimes takes a while for all packages to be available through pip.
 * Installation using the native package manager of the OS (Linux) or a 3rd-party package manager (macOS: macPorts, homebrew)
 * Installation of a python application bundle such as Anaconda or Miniconda (all platforms) is also possible, but it can sometimes happen that packages installed with e.g. conda have issues (with BlueSky).
+
 
 
 ## Windows-specific installation steps
@@ -96,6 +74,30 @@ After installation, open the Prompt (or shell console) and run following command
 
     conda install pyqt numpy scipy matplotlib pandas pyopengl rtree
     pip install msgpack pyzmq pygame pyqtwebengine zmq
+
+
+# PIP package install
+If you are not (yet) planning to edit the BlueSky source files, the easiest way to get BlueSky is installing it from PyPI. In a terminal / command prompt, execute the following command:
+
+    pip install bluesky-simulator[full]
+
+If you are on macOS or Linux, and use a zsh terminal, you have to put quotes around the package name:
+
+    pip install "bluesky-simulator[full]"
+
+You can now run BlueSky with one of the following two commands in the terminal/command line:
+
+    bluesky
+
+or
+
+    python3 -m bluesky
+
+Note that `[full]` indicates that all BlueSky gui dependencies should be installed. Other installation options are:
+- `[qt5]` Install BlueSky with Qt5 dependencies
+- `[qt6]` Install BlueSky with Qt6 dependencies
+- `[console]` Install BlueSky with (only) textual console dependencies
+- `[headless]` Don't install any gui dependencies
 
 
 # Troubleshooting
