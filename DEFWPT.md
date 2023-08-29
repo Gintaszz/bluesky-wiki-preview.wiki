@@ -1,7 +1,9 @@
 # DEFWPT: Defwpt
-Define a new navigation waypoint in the database.
+Define or delete a new custom navigation waypoint in the database.
 
 The type of the waypoint is a choice between four options: FIX, VOR, DME or NDB.
+
+If the type is DEL or DELETE, the custom waypoint will be deleted.
 
 **Usage:**
 
@@ -14,7 +16,7 @@ The type of the waypoint is a choice between four options: FIX, VOR, DME or NDB.
 wpname|txt|yes| Waypoint name [1]
 lat|float|yes| Latitude [deg] [2]
 lon|float|yes| Longitude [deg] [2]
-type|txt|yes| Type of waypoint
+type|txt|yes| Type of waypoint (DEL/FIX/VOR/DME/NDB/DELETE)
 
 [1] The waypoint name needs to start with an alphanumerical character
 
