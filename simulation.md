@@ -1,7 +1,7 @@
 # The simulation object
 The simulation object keeps track of the simulation state, and manages its timing.
 
-The simulation state corresponds to one of four enumerated values, which can be accessed as `settings.init`, `settings.op`, `settings.hold`, and `settings.end`.
+The simulation state corresponds to one of four enumerated values, which can be accessed as `bluesky.INIT`, `bluesky.OP`, `bluesky.HOLD`, and `bluesky.END`.
 
 Name|Value|Description
 ----|-----|-----------
