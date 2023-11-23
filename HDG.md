@@ -1,5 +1,5 @@
 # HDG: Hdg
-Heading command (autopilot)
+Heading command (autopilot). This is a basic autopilot heading mode. So this command disengages the LNAV mode. If you want the aircraft to follow the route again, use the "acid LNAV ON" command.
 
 **Usage:**
 
