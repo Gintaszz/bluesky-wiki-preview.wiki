@@ -19,7 +19,11 @@ To install BlueSky from source, you can either clone the git repository, or down
 
 To install BlueSky's dependencies, run the following from the BlueSky root folder:
 
-    pip install -r requirements-gui.txt
+    pip install -e ".[full]"
+
+Or if you only want to run headless, without a gui:
+
+    pip install -e .
 
 you can run BlueSky as follows, in the BlueSky root folder type:
 
@@ -27,7 +31,7 @@ you can run BlueSky as follows, in the BlueSky root folder type:
 
 # Install Python 3
 
-You need Python 3.7 or preferably a more recent version of Python. 
+You need Python 3.10 or preferably a more recent version of Python. 
 
 There are three installation options for python (two for windows):
 * Manual installation of python from [Python.org](https://www.python.org/downloads/), recommended for Windows and macOS. Select a recent version of Python. If the newest release is very fresh you might want to select the one before that, as it sometimes takes a while for all packages to be available through pip.
@@ -40,7 +44,7 @@ There are three installation options for python (two for windows):
 
 Install Python from [Python.org](https://www.python.org/downloads/). In the Windows installer the PATH to be added.  Python will also install the python package manager pip. To install the modules use the `pip install 'modulename'` in a Console with sufficient rights (**administrator**). Then open a Console (or in Windows Run a Command Prompt as Administrator) and run the following command:
 
-    pip install -r requirements-gui.txt
+    pip install -e .[full]
 
 In Microsoft Windows you can also right-click and select "Run as Administrator" for the supplied file: 
 
@@ -52,7 +56,7 @@ It is not recommended to use the default Python distribution that comes with the
 
 The preferred installation method for Python on macOS is to install Python from [Python.org](https://www.python.org/downloads/). Python will also install the python package manager pip. To install the modules use the `pip install` command in the terminal. Go to the folder where you installed BlueSky, and run the following:
 
-    pip install -r requirements-gui.txt
+    pip install -e ".[full]"
 
 You can also use the Anaconda or Miniconda Python distribution (see below), or install Python using macports or homebrew.
 
