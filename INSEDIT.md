@@ -16,4 +16,8 @@ This function can be used to insert text on the current edit line in the console
 |--------|------|---|---------------------------------------------------
 txt|txt|yes|any text for display
 
+**Example:**
+
+    INSEDIT KL001 ALT 
+
 [[Back to command reference.|Command Reference]]

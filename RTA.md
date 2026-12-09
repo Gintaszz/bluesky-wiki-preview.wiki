@@ -15,12 +15,12 @@ acid|txt|Yes|[[Aircraft id]]
 wpname|txt|Yes|Waypoint name
 rtatime|time|Yes|Give required time of arrival as absolute, simulated time in seconds (Formats below)
 
-Examples:
+**Example:**
 
-KL204 RTA LOPIK 00:02:20
-KL204 RTA LOPIK 00:02:20.12
-KL204 RTA LOPIK 02:20.12   
-KL204 RTA LOPIK 140.12
+    ADDWPT KL001 SPY
+    ADDWPT KL001 PAM
+    KL001 RTA PAM 00:12:20
+    KL001 RTA PAM 740.5
 
 Waypoint name should be the name is given in the route (use LISTRTE acid or double click on the aircraft to see it)
 

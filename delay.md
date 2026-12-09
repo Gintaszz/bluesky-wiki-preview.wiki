@@ -1,4 +1,4 @@
-# DELAY: Delay
+# DELAY: Delay a command
 Add a delayed command to stack
 
 **Usage:**
@@ -11,5 +11,9 @@ Add a delayed command to stack
 |--------|------|---|---------------------------------------------------
 time offset|time|No|The time difference between now and the time the command needs to be executed
 COMMAND+ARGS|txt|No|The command to be scheduled
+
+**Example:**
+
+    DELAY 60 KL001 ALT FL300
 
 [[Back to command reference.|Command Reference]]

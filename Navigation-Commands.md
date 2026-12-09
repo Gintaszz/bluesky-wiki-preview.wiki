@@ -12,7 +12,9 @@ This function draws lines that display the previous locations of aircraft. Let's
     ZOOM 4
 
 
-![Screenshot_20221112_120337](https://user-images.githubusercontent.com/96892550/201493100-fe8c023b-3c6a-485a-b3da-f1bf5c875b45.png)
+![KL001 departing from Schiphol with its trail](images/nav_trail_zoom.png)
+
+> **Tip:** at this zoom level the map is full of waypoint names. `SHOWWPT 0` hides them (see [[SHOWWPT]]); type `SHOWWPT` again to bring them back.
 
 
 Now we have zoomed in enough that we can see the aircraft move on the screen. We see a cyan line drawn after the aircraft, indicating it's trajectory. Let's zoom out, now.
@@ -32,8 +34,16 @@ This command will have the aircraft fly to EHRD airport, near Rotterdam. Note th
     ADDWPT KL001 EBBR
     ADDWPT KL001 LFPO
 
-These commands will send the aircraft to fly via the Rotterdam, Brussels and Paris airports. The final route of the aircraft looks like this:
+These commands will send the aircraft to fly via the Rotterdam, Brussels and Paris airports. To see the route on the map, select the aircraft with
 
-IMAGE HERE!
+    POS KL001
+
+(or click on the aircraft). [[POS]] also prints information about the aircraft in the console. Zoom out to see the whole route:
+
+    ZOOM 0.25
+
+![The route of KL001 via Rotterdam, Brussels and Paris](images/nav_route.png)
+
+The route is drawn in magenta. Use [[LISTRTE]] to see the route as a list, and see [[Editing flight plans]] for more ways to change it.
 
 Next tutorial: [[Sim Commands]]

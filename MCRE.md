@@ -1,4 +1,4 @@
-# MCRE: Mcre
+# MCRE: Create random aircraft
 Create a total of n randomly positioned aircraft.
 
 All aircraft will be created within the current window frame. The headings of the aircraft are integers in the interval [0,360] degrees.
@@ -28,5 +28,10 @@ dest|txt|no|Aircraft destination [4]
 [3] Speed can be given as Calibrated Airspeed [kts] or Mach number [-]. If no speed is given, a random CAS is selected in the interval [250, 450] kts.
 
 [4] This functionality is not implemented yet.
+
+**Example:**
+
+    MCRE 10
+    MCRE 5 B744 FL300 250
 
 [[Back to command reference.|Command Reference]]

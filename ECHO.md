@@ -1,4 +1,4 @@
-# ECHO: Echo
+# ECHO: Show text in the console
 Show a text in the command window for user to read.
 
 This function can be used in the command window to chat with yourself, or in a scenario file to display messages at specific times. Useful examples are:
@@ -18,5 +18,9 @@ This function can be used in the command window to chat with yourself, or in a s
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 txt|txt|yes|any text for display
+
+**Example:**
+
+    ECHO Experiment finished
 
 [[Back to command reference.|Command Reference]]

@@ -1,4 +1,4 @@
-# PAN: Pan
+# PAN: Move the map view
 Move the screen to a specific location. A text parameter is required to determine the direction of panning.
 The destination can be multiple data types:
 * world [[Coordinates]]
@@ -22,5 +22,12 @@ The directions ABOVE and UP are synonyms for this function.
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 location|txt|yes|pan destination
+
+**Example:**
+
+    PAN EHAM
+    PAN KL001
+    PAN 52.0 4.0
+    PAN LEFT
 
 [[Back to command reference.|Command Reference]]

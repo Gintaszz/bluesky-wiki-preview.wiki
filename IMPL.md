@@ -1,16 +1,4 @@
-# IMPL: Impl
-
-Command to implement plugins for any replaceable class in Bluesky. Note that classes need to have the `replaceable = True` attribute. 
-
-**Usage:**
-
-    IMPL base, implementation
-
-**Arguments:**
-
-|Name|Type|Required|Description
-|--------|------|---|---------------------------------------------------
-base|txt |yes|Base class in Bluesky
-implementation|txt|yes|Implementation (plugin) to replace base class.
+# IMPL
+IMPL is a synonym of [[IMPLEMENTATION]]. See that page for the documentation.
 
 [[Back to command reference.|Command Reference]]

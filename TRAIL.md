@@ -1,7 +1,9 @@
-# TRAIL: Trail
+# TRAIL: Aircraft trails
 This function has two uses: either choose whether to display all aircraft trails, or change the trail color of a specific aircraft.
 
 Trails are sequences of line segments between logged positions of aircraft. The parameter _dt_ can be used to set the time interval between loggings. 
+
+Synonyms: TRAILS
 
 **Usage:**
 
@@ -23,5 +25,11 @@ acid|txt|yes| Aircraft callsign
 color|txt|yes| Color BLUE/RED/YELLOW
 
 
+
+**Example:**
+
+    TRAIL ON
+    TRAIL KL001 RED
+    TRAIL OFF
 
 [[Back to command reference.|Command Reference]]

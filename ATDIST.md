@@ -16,4 +16,8 @@ pos|latlon|Yes|[Location]
 dist|float|Yes|[Distance]
 cmdtxt|string|Yes|Full command line to be issued when condition is met 
 
+**Example:**
+
+    KL001 ATDIST EHAM 20 KL001 SPD 200
+
 [[Back to command reference.|Command Reference]]

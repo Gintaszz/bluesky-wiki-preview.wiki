@@ -15,7 +15,7 @@ The command window is the main interface between the user and the internal funct
 
 ## Scenario Files
 Scenario files contain lines of commands for the command window. Additionally, each command is accompanied by a specific time stamp at which to execute it. Scenario files will therefore yield the exact same results when executed multiple times. Scenario files can be opened by Bluesky with the [[IC]] command.
-The syntax of scenario files is explained in detail on [[this page|Scenarios]].
+The syntax of scenario files is explained in detail on [[this page|Scenario files]].
 
 ## Time Management
 Simulations in Bluesky are standard performed in real-time, meaning that the elapsed time on screen is equal to the elapsed time in the simulation. Fast-time modus is also available, where a constant timestep is applied and the simulations are performed as fast as possible.

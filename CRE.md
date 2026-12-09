@@ -1,7 +1,9 @@
-# CRE: Cre
+# CRE: Create an aircraft
 Create an aircraft at specified coordinates.
 
 For creating multiple randomly located aircraft, see [[MCRE]].
+
+Synonyms: CREATE
 
 **Usage:**
 
@@ -23,11 +25,14 @@ spd|float|yes| [Aircraft speed](https://github.com/TUDelft-CNS-ATM/bluesky/wiki/
 
 [2] Altitude can be given as altitude [ft] or flight level [-]. In order to give the altitude as flight level, use the letters "FL".
 
-**Examples**
+**Example:**
 
-* _CRE acid type lat lon heading altitude speed_
-* CRE KL204 B744 52.3836 4.0967 180 25000 200
-* CRE KL204 B744 52'23"1 4'5"48 180 FL250 .49
-* CRE KL204 B744 _click       click_ 25000 200
+    CRE KL204 B744 52.3836 4.0967 180 25000 200
+    CRE KL205 B744 52'23"1 4'5"48 180 FL250 .49
+    CRE KL206 B738 EHAM RW06 * 0 150
+
+The first line uses decimal degrees, altitude in feet and speed in knots (CAS). The second uses degrees-minutes-seconds, a flight level and a Mach number. The third creates an aircraft on runway 06 of Schiphol, with the runway heading (`*`).
+
+In the GUI you can also type `CRE KL207 B744`, then click on the map to fill in the position, and finish the line with heading, altitude and speed.
 
 [[Back to command reference.|Command Reference]]

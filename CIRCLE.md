@@ -1,4 +1,4 @@
-# CIRCLE: Circle
+# CIRCLE: Define a circle-shaped area
 Draw a circle shaped area on the radar display with a user defined name. This circle can be made into an area of interest using the [[AREA]] command.
 
 **Usage:**
@@ -15,5 +15,9 @@ lon| float| yes | [[longitude|Coordinates]] of circle center |
 radius| float | yes | radius of circle [nm] |
 top| float    | no | [[altitude]] of top of circle |
 bottom| float | no | [[altitude]] of bottom of circle |
+
+**Example:**
+
+    CIRCLE MYCIRCLE 52.3 4.8 10
 
 [[Back to command reference.|Command Reference]]

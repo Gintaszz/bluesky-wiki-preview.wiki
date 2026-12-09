@@ -15,4 +15,8 @@ acid|txt|Yes|Aircraft id
 spd|float|Yes|[[Speed]]
 cmdtxt|string|Yes|Full command line to be issued when condition is met 
 
+**Example:**
+
+    KL001 ATSPD 250 KL001 ALT FL100
+
 [[Back to command reference.|Command Reference]]

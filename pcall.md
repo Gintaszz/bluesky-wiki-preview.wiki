@@ -17,4 +17,8 @@ Reserved words are ABS(default) and REL for time control. By default, the timest
 |args|string|yes|Number of arguments, will substitute %0  %1  %2 etc wherever used in called scenario file
 |REL/ABS |string|no|Enable relative or absolute (the default) timestamps.
 
+**Example:**
+
+    PCALL simpleRoute.scn
+
 [[Back to command reference.|Command Reference]]

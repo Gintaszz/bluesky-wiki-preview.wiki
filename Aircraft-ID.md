@@ -1,14 +1,27 @@
 # Entering Aircraft Callsigns
 
-When asked for an aircraft callsign, two ways exist to provide this. Both of these can also be applied to indicate airports or waypoints.
+When a command asks for an aircraft callsign (shown as `acid` in the syntax), there are several ways to provide it.
 
 ### Callsign text
-Enter the callsign of the aircraft manually. Callsigns of existing aircraft are displayed next to the aircraft icon on the display.
+Type the callsign of the aircraft. The callsigns of existing aircraft are shown next to the aircraft symbols on the map.
 
 ### Clicking the aircraft
-When clicking a simulated aircraft in the screen with the mouse, the aircraft callsign is copied to the command line.
+When you click an aircraft on the map, its callsign is copied to the command line.
 
-#### Using most recently created aircraft
-Using "*" here means: use the aicraft id of the most recently created aircraft in most commands, except for CRE where it simply means: a random id
+### Callsign first
+Most aircraft commands can also be typed with the callsign *before* the command. These two lines do the same:
+
+    ALT KL001 FL100
+    KL001 ALT FL100
+
+### Groups
+Wherever a callsign is expected, you can also use the name of a group defined with [[GROUP]]. The command is then applied to all aircraft in the group:
+
+    GROUP ARRIVALS KL001 KL002
+    ALT ARRIVALS FL100
+
+Some commands (e.g. [[NORESO]], [[ZONER]]) accept several callsigns at once.
+
+> **Note:** in older versions of BlueSky, `*` could be used for the most recently created aircraft. This no longer works: `*` now means "use the default value" for an optional argument (see [[Command Reference]]).
 
 [[Back to command reference.|Command Reference]]

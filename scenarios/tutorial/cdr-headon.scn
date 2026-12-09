@@ -1,0 +1,17 @@
+# BlueSky tutorial: conflict detection and resolution (part 1)
+# Two aircraft fly head-on at the same altitude over the North Sea.
+# Conflict detection is on, conflict resolution is off.
+# See: https://github.com/TUDelft-CNS-ATM/bluesky/wiki/ASAS-scenarios
+
+00:00:00.00>PAN 52.5 3.0
+00:00:00.00>ZOOM 2
+00:00:00.00>TRAIL ON
+00:00:00.00>SHOWPZ ON
+
+# Create two aircraft 40 NM apart, flying towards each other at FL200
+00:00:00.00>CRE AC1 A320 52.5 2.45 90 FL200 250
+00:00:00.00>CRE AC2 A320 52.5 3.55 270 FL200 250
+
+# Switch on conflict detection (state-based, 5 NM / 1000 ft, 300 s lookahead)
+00:00:00.00>ASAS ON
+00:00:00.00>RESO OFF

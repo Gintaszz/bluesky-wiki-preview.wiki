@@ -1,5 +1,5 @@
 # BATCH: Batch operation
-Start a batch simulation from a batch file. For an example of a batch scenario file look at [[this|Batch files]] tutorial.
+Start a batch simulation from a batch file. For an example of a batch scenario file look at [[this|Running batch scenario]] tutorial.
 
 **Usage:**
 

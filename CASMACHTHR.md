@@ -1,4 +1,4 @@
-# CASMACHTHR: CASMachThr
+# CASMACHTHR: CAS/Mach threshold
 Changes the threshold at which a velocity value is taken as a Mach number instead of CAS [kts]. 
 
 **Usage:**
@@ -14,15 +14,9 @@ threshold| int   | yes |The value under which a velocity value is taken as a Mac
 **Example:**
 
     CASMACHTHR 3
+    SPD KL001 2
+    SPD KL001 250
 
-Then, when a speed command is used, any value given below 3 is taken as a Mach number, any value above 3 is taken as kts. 
-
-Mach number:
-
-    SPD 2
-
-Knots:
-
-    SPD 5
+After `CASMACHTHR 3`, any speed value below 3 is taken as a Mach number and any value above 3 as CAS in knots. So the second line sets Mach 2 (the performance model will limit this to what the aircraft can fly), and the third line 250 kts. The default threshold is 2.
 
 [[Back to command reference.|Command Reference]]

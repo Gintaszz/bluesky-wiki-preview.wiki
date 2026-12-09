@@ -7,7 +7,7 @@ Scenario files are text files with the extension .scn. They contain commands wit
 
 The recorded scenario file can be played with the [[IC]] command. and again cumulatively edited and recorded if necessary.
 
-By default a number of commands are not recorded ([[PAN]],[[ZOOM]],[[HOLD]],[[POS]],[[INSEDIT]],[[SAVEIC]], [[QUIT]]). With SAVEIC EXCEPT NONE this list is erased (except for bare minimum INSEDIT and SAVEIC).
+By default a number of commands are not recorded. `SAVEIC EXCEPT` shows the current list; in BlueSky 1.1 it is: PAN, ZOOM, HOLD, POS, INSEDIT, SAVEIC, QUIT, PCALL, CALL, PLOT, CALC, FF, IC, OP, RESET, MCRE, CRE, TRAFGEN, LISTRTE. With SAVEIC EXCEPT NONE this list is erased (except for bare minimum INSEDIT and SAVEIC).
 
 The [[PCALL]] command is also not recorded itself, but all commands from the called file(s) will be recorded as well
 
@@ -28,5 +28,12 @@ The [[PCALL]] command is also not recorded itself, but all commands from the cal
 |CLOSE|string|no|keyword to close current file and stop recording (automatically called during reset or quit
 |EXCEPT|string|no|keyword to select which commands to excluded (or show current list)
 |command|string|no|command to be excluded
+
+> **Known issue (BlueSky 1.1.x with numpy 2):** SAVEIC can write numbers as `np.float64(170.0)` instead of `170.0`. Loading such a file gives errors like `Could not parse NP.FLOAT64(170.0) as speed`. Until this is fixed, open the saved .scn file in a text editor and replace `np.float64(x)` by `x`.
+
+**Example:**
+
+    SAVEIC myscenario
+    SAVEIC CLOSE
 
 [[Back to command reference.|Command Reference]]

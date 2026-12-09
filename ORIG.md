@@ -1,4 +1,4 @@
-# ORIG: Orig
+# ORIG: Set the origin
 Set origin airport of aircraft.
 
 **Usage:**
@@ -23,5 +23,9 @@ airport|txt|yes|4 letters of airport ICAO code
 [1] For more information on entering aircraft id, see [[Aircraft ID]].
 
 [2] For more information on entering coordinates, see [[Coordinates]].
+
+**Example:**
+
+    ORIG KL001 EHAM
 
 [[Back to command reference.|Command Reference]]

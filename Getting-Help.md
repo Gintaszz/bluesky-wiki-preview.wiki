@@ -1,42 +1,34 @@
-If you would like to get information about a specific command or just need help, type in the command line
+BlueSky has two built-in ways to get help on a command: HELP, which shows a short summary in the console, and DOC, which opens the documentation page of the command in a separate window.
 
-    HELP 
-
-![help_command](images/bluesky_help_command.png)
-
-This will provide you with different options how you could get help:
-
-![help_output](images/bluesky_help_output.png)
-
-
-    HELP PDF
-
-allows you to access a PDF file containing all BlueSky commands, their description, and required and optional arguments.
-
-    HELP cmd
-
-provides with the description of a command and its syntax. For instance,
+# HELP
+To get information about a specific command, type HELP followed by the command in the command line. For instance:
 
     HELP ADDWPT
 
-provides the following information:
+gives the following output in the console:
 
-> ADDWPT acid,(wpname/lat,lon/FLYBY/FLYOVER/ TAKEOFF,APT/RWY),[alt,spd,afterwp]
->
-> Add a waypoint to route of aircraft (FMS)
+![HELP ADDWPT output](images/bluesky_help_output.png)
 
-The first line indicates how you should type in the command. The second line gives the description of the command. 
+* The first line shows how to type the command: `ADDWPT acid, (wpname/lat,lon),[alt],[spd],[afterwp],[beforewp]`. Arguments between square brackets are optional. See [[Command Reference]] for the meaning of the argument types, such as [[Aircraft ID]] and [[Altitude]].
+* **Usage** shows the arguments as the command parser sees them.
+* **Command aliases** lists other names for the same command (here: WPTYPE).
+* The last line tells you which Python function implements the command, and where. Clicking it opens the source file. This is useful if you want to know exactly what a command does.
 
-    DOC cmd
+HELP without a command explains the HELP command itself.
 
-allows to access the command documentation (if available).
+> **Note:** older versions of BlueSky had a `HELP PDF` option that opened a PDF with all commands. This option no longer exists; use the [[Command Reference]] instead.
 
-For instance, 
+# DOC
+For more detailed documentation, type DOC followed by the command:
 
-    DOC ADDWPT     
+    DOC ADDWPT
 
-opens the following window:
+This opens a documentation window with the page of that command:
 
-![DOC_addwpt](doc_addwpt.png)
+![DOC ADDWPT window](images/doc_addwpt.png)
+
+DOC without a command opens the command reference. Use the **Back** button to go back after following a link, and **Close** to close the window. If you don't see the window, it may have opened behind the main BlueSky window.
+
+The documentation window shows a copy of the pages of this wiki that is included with BlueSky, so it can be older than the online version. It needs the PyQt6-WebEngine package; if that is missing, the window shows a message instead.
 
 Next tutorial: [[Aircraft Settings]]

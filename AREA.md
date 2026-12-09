@@ -1,4 +1,4 @@
-# AREA: Area
+# AREA: Deletion area
 Define an area of interest. 
 When an aircraft exits the area, it is deleted from the simulation. It is possible to predefine shapes using the [[BOX]], [[CIRCLE]], [[POLY]] and [[POLYALT]] commands. 
 
@@ -29,5 +29,10 @@ lon2| float | yes | [[longitude|Coordinates]] of the top right corner [deg]  |
 top| float  | no  | altitude of the top of area [ft] |
 bottom| float | no | altitude of the bottom of area [ft] |
 
+
+**Example:**
+
+    BOX SIMAREA 51 2 54 6
+    AREA SIMAREA
 
 [[Back to command reference.|Command Reference]]

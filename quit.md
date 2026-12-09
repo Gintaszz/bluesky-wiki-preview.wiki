@@ -1,5 +1,7 @@
-# QUIT: Quit
+# QUIT: Quit BlueSky
 Quit program/Stop simulation
+
+Synonyms: CLOSE, END, EXIT, Q, STOP
 
 **Usage:**
 
@@ -8,5 +10,9 @@ Quit program/Stop simulation
 **Arguments:**
 
 This command has no arguments.
+
+**Example:**
+
+    QUIT
 
 [[Back to command reference.|Command Reference]]

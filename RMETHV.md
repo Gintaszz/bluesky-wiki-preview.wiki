@@ -1,4 +1,4 @@
-# RMETHV: Rmethv
+# RMETHV: Vertical resolution method
 Set resolution method to be used vertically on vertical speed (V/S)
 
 **Usage:**
@@ -12,5 +12,9 @@ Set resolution method to be used vertically on vertical speed (V/S)
 method|txt|Yes|Vertical method [1]
 
 [1] The available option for vertical methods are: NONE, ON, OFF, OF, V/S
+
+**Example:**
+
+    RMETHV V/S
 
 [[Back to command reference.|Command Reference]]

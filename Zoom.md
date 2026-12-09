@@ -1,4 +1,4 @@
-# ZOOM: Zoom
+# ZOOM: Zoom the map view
 Zoom display in or out.
 
 Provide a factor as argument to the function to zoom with a specific factor. A factor between 0.0 and 1.0 means zooming out, a factor larger than 1.0 indicates zooming in. Alternatively, use the words "IN" or "OUT" to zoom with a factor of 1.4 or 0.7.
@@ -14,5 +14,11 @@ Zoom can also be performed directly by pressing the + or - keys on the keyboard.
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 factor|txt/float|yes| "IN" or "OUT" or factor
+
+**Example:**
+
+    ZOOM IN
+    ZOOM OUT
+    ZOOM 2
 
 [[Back to command reference.|Command Reference]]

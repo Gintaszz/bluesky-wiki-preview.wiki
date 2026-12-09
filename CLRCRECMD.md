@@ -12,4 +12,11 @@ Note: To check the list instead of clearing it, use "CRECMD ?".
 None
 
 
+**Example:**
+
+    CRECMD SPD 250
+    CLRCRECMD
+
+> **Known issue (BlueSky 1.1.x):** when the list is not empty, CLRCRECMD gives the error `Error calling function implementation of CLRCRECMD`. This is caused by a bug in the confirmation message.
+
 [[Back to command reference.|Command Reference]]

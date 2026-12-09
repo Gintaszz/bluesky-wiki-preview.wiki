@@ -13,4 +13,9 @@ By default, the autothrottle system is on, but this command allows to override t
 |acid|string|yes|Aircraft id
 |throttle|AUTO/IDLE/float|No|The throttle setting
 
+**Example:**
+
+    THR KL001 IDLE
+    THR KL001 AUTO
+
 [[Back to command reference.|Command Reference]]

@@ -1,4 +1,4 @@
-# AFTER: After
+# AFTER: Insert a waypoint after another waypoint
 After a particular waypoint, add a waypoint to the route of aircraft (FMS). 
 
 **Usage:**
@@ -25,5 +25,11 @@ lat|float/txt|Yes|[[Latitude|Coordinates]]
 lon|float/txt|Yes|[[Longitude|Coordinates]]
 alt|float|No|[[Altitude]]
 spd|float|No|[[Speed]]
+
+**Example:**
+
+    ADDWPT KL001 SPY
+    ADDWPT KL001 EHAM
+    AFTER KL001 SPY ADDWPT PAM FL100 220
 
 [[Back to command reference.|Command Reference]]

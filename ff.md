@@ -1,6 +1,8 @@
 # FF: Fast-time
 Run the simulation in fast-time. If a time interval is passed with FF then the simulation resumes real-time operation after this interval.
 
+Synonyms: FWD
+
 **Usage:**
 
     FF [delta_t]
@@ -10,5 +12,10 @@ Run the simulation in fast-time. If a time interval is passed with FF then the s
 |Name|Type|Required|Description|
 |---|---|---|---|
 |delta_t|float|no|Time interval (simulation time) in seconds.
+
+**Example:**
+
+    FF
+    FF 600
 
 [[Back to command reference.|Command Reference]]

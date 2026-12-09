@@ -1,4 +1,4 @@
-# RESET: Reset
+# RESET: Reset the simulation
 Reset simulation
 
 **Usage:**
@@ -8,5 +8,9 @@ Reset simulation
 **Arguments:**
 
 This command has no arguments.
+
+**Example:**
+
+    RESET
 
 [[Back to command reference.|Command Reference]]

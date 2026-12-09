@@ -1,4 +1,4 @@
-# DEFWPT: Defwpt
+# DEFWPT: Define a custom waypoint
 Define or delete a new custom navigation waypoint in the database.
 
 The type of the waypoint is a choice between four options: FIX, VOR, DME or NDB.
@@ -21,5 +21,10 @@ type|txt|yes| Type of waypoint (DEL/FIX/VOR/DME/NDB/DELETE)
 [1] The waypoint name needs to start with an alphanumerical character
 
 [2] For more information on entering coordinates, see [[Coordinates]].
+
+**Example:**
+
+    DEFWPT MYWPT 52.5 4.5
+    ADDWPT KL001 MYWPT
 
 [[Back to command reference.|Command Reference]]

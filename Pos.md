@@ -1,4 +1,4 @@
-# POS: Pos
+# POS: Information on an aircraft, airport or waypoint
 Get info on an object. This can be an aircraft, airport or waypoint. Provide the object name as the function argument.
 The returned information depends on the type of object:
 
@@ -28,6 +28,8 @@ The returned information depends on the type of object:
 ### Airway
 * List of segments in the airway
 
+Synonyms: AIRPORT, AWY, RUNWAYS
+
 **Usage:**
 
     POS object
@@ -37,5 +39,11 @@ The returned information depends on the type of object:
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 object|txt|yes| [[Object name |Aircraft ID]]
+
+**Example:**
+
+    POS KL001
+    POS EHAM
+    POS SPY
 
 [[Back to command reference.|Command Reference]]

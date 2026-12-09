@@ -1,22 +1,16 @@
-# CRECMD cmdline: Add a command to the Create Command list
+# CRECMD: Commands for each new aircraft
 
-Ad a command to the cre-command list. For example:
+Add a command to the create-command list. Every command in this list is issued for each aircraft right after it is created, with the ID of the new aircraft put in front. For example, after
 
-CRECMD COLOUR 255,0,0
+    CRECMD COLOUR 255,0,0
+    CRECMD VNAV OFF
 
-CRECMD VNAV OFF
+creating an aircraft called KL204 automatically issues:
 
-Then when an aircraft is creted which is named "KL204", BlueSky will automatically issue the following commands:
+    KL204 COLOUR 255,0,0
+    KL204 VNAV OFF
 
-KL204 COLOUR 255,0,0
-
-KL204 VNAV OFF
-
-And this will happen for each aircraft when it's created.
-
-CRECMD ?     - will show the current list of cre-commands.
- 
-CLRCRECMD    - will clear the list.
+`CRECMD ?` shows the current list, and [[CLRCRECMD]] clears it.
 
 **Usage:**
 
@@ -27,5 +21,11 @@ CLRCRECMD    - will clear the list.
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 cmdtxt|string|Yes|Full command line with traffic command to be issued upon creation, a/c id of new aircraft will be added before this line
+
+**Example:**
+
+    CRECMD SPD 250
+    CRECMD ?
+    CRE KL003 A320 52 4 0 FL100 200
 
 [[Back to command reference.|Command Reference]]

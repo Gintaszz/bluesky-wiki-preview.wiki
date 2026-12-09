@@ -1,4 +1,4 @@
-# NOISE: Noise
+# NOISE: Turbulence and ADS-B noise
 Turbulence & noise switch. This function is used to turn on aerodynamic turbulence and ADSB noise. If no argument is given, the current noise status is displayed.
 
 ### Turbulence
@@ -9,12 +9,16 @@ Reception of ADSB communication between aircraft is distorted. Therefore, aircra
 
 **Usage:**
 
-    NOISE [setting]
+    NOISE [ON/OFF]
 
 **Arguments:**
 
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 Setting|txt|no| [[Indication | Booleans]] whether noise is ON or OFF
+
+**Example:**
+
+    NOISE ON
 
 [[Back to command reference.|Command Reference]]

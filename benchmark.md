@@ -12,4 +12,8 @@ Load a new initial condition, and time it to benchmark BlueSky. When no file is 
 |filename|string|no|Load the initial condition in file 'filename'
 |duration|float|no|Set the duration of the benchmark
 
+**Example:**
+
+    BENCHMARK
+
 [[Back to command reference.|Command Reference]]

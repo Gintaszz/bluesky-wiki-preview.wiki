@@ -1,14 +1,4 @@
-# SCEN: Scenario name
-Set a scenario name for the current scenario. By default, the base of the filename of the initial condition file is used as scenario name. This command overrides that name. SCEN is mostly used for batch operation. See for instance [[this|Batch files]] tutorial.
-
-**Usage:**
-
-    SCEN scenname
-
-**Arguments:**
-
-|Name|Type|Required|Description|
-|---|---|---|---|
-|scenname|string|yes|Name for the scenario.
+# SCEN
+SCEN is a synonym of [[SCENARIO]]. See that page for the documentation.
 
 [[Back to command reference.|Command Reference]]

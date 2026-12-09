@@ -6,4 +6,10 @@ When times are required by commands, they can be expressed in seconds or in HH:M
 * 2521.35
 
 
+**Example:**
+
+    DELAY 00:42:01.35 ECHO a
+    DELAY 42:01.35 ECHO b
+    DELAY 2521.35 ECHO c
+
 [[Back to command reference.|Command Reference]]

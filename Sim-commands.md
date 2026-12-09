@@ -2,14 +2,14 @@ Let's look at the commands that you can use to control your simulations.
 
 We will cover the commands that allow you to pause, start, reset, fast forward and stop your simulations. Furthermore, we will look at how to set the simulated (clock) time and simulation time step. 
 
-First run the BlueSky. Notice the values of the parameters in the Simulation State panel.
+First start BlueSky. Notice the values of the parameters in the status bar below the map (the Simulation State, see [[The BlueSky Interface]]).
 
 ![Simulation_state](images/bluesky_simulation_state.png)
 
 In this tutorial we will discuss the following parameters:
  
 * **t** - simulation time
-* **delta t** - simulation time step
+* **Δt** - simulation time step
 * **Speed** - multiplication factor for (fast-time) simulations
 * **UTC** - simulated clock time
 * **Mode** - simulation mode
@@ -18,7 +18,7 @@ The simulation time **t** as well as the clock time **UTC** are at 00:00:00, whi
 
 To start your simulation, let's create an aircraft with the call sign KL001 by typing the following command in the command line
 
-    CRE KL001 B737 52 3 180 FL100 300
+    CRE KL001 B737 52.5 4 180 FL100 300
 
 You can find more about the aircraft creation command at [[Aircraft settings]].
 
@@ -39,7 +39,7 @@ First let your simulation run for 10 seconds. Then type
 
 in the command line. Notice how the simulation time **t** and the clock time **UTC** have stopped and the simulation **Mode** has changed to _Hold_. You have paused your simulation :smiley:
 
-Alternatively, you can pause your simulation by pressing the Hold button in the Simulation Controls panel.
+Alternatively, you can pause your simulation by pressing the **Hold** button in the Simulation Controls panel (the **Sim** tab in the bottom left corner).
 
 ![Simulation_controls](images/bluesky_simulation_controls.png)
 
@@ -59,7 +59,7 @@ Similar to the previously discussed commands, you can fast-forward your simulati
 
     FF 
 
-in the command line or by pressing the **Fast** button in the Simulation Controls panel. 
+in the command line or by pressing the **FF** button in the Simulation Controls panel. 
 
 Keep in mind that you can fast-forward only a running simulation. Therefore, if your simulation is paused and you would like to fast-forward it, first restart it with Op command/button and then fast-forward it.   
 
@@ -67,7 +67,7 @@ You can verify that you fast-forward your simulation by checking the **Speed** p
 
 ![FastForward](images/fast_forward.png)
 
-The value of the **Speed** parameter indicates the multiplication factor for the fast-time simulation. In the example shown above it is 76.9. In general, this value will be large, but may slightly vary.  
+The value of the **Speed** parameter indicates the multiplication factor for the fast-time simulation. In the example shown above it is 55. It depends on how fast your computer is, so you will probably see a different value.  
 
 When the simulation is fast forwarded with FF command without any arguments it will run forever unless interrupted/stopped by another command or the BlueSky window is closed. 
 
@@ -75,7 +75,7 @@ Additionally, you could specify by how many seconds your simulation should be fa
 
     FF 10
 
-in the command line will fast forward your simulation by 10 seconds. Alternatively, you could use **Fast 10** button in the Simulation Controls panel for this purpose. 
+in the command line will fast forward your simulation by 10 seconds. Alternatively, you could use the **FF10** button in the Simulation Controls panel for this purpose. 
 
 You can change the value of the **Speed** parameter yourself by typing 
 
@@ -94,9 +94,9 @@ in the command line to reset your simulation without closing the BlueSky.
 # Setting Simulation Clock Time
 
 It is also possible to change the simulated clock time **UTC** in the Simulation State panel. Initially, the simulated clock time starts at 00:00:00 just like the simulation time. 
-To change it, type TIME in the command line followed by your choice of time. There are 5 options. 
+To change it, type TIME in the command line followed by your choice of time (see [[TIME]] for all options).
 
-Type in TIME followed by the values for hours, minutes and seconds in the HH:MM:SS format to set a specific time or TIME followed by the value for hours to set a specific hour. 
+Type TIME followed by a time in the HH:MM:SS format to set a specific time. Note that this also resets the date; to set both the date and the time, use [[DATE]], e.g. `DATE 21 5 2026 14:30:00`.
 
 Furthermore, you could type in 
 

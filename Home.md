@@ -13,7 +13,7 @@ This wiki provides the documentation for installing, running, and modifying Blue
     * [[Basic Operation]]
     * [[Data Logging]]
     * [[Batch Simulation]]
-    * [[Network Communication]]
+    * [[Network Communication|Connecting external applications to BlueSky]]
     
     * [[Troubleshooting]]
 * [[Programming BlueSky|Programming]]

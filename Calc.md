@@ -1,4 +1,4 @@
-# CALC: Calc
+# CALC: Calculator
 Calc is a simple in-line math calculator. The output will be displayed in the control window. Enter any expression as a line of text as argument after calc.
 
 If calc is called without arguments, a list of possible functions to use is provided.
@@ -14,6 +14,8 @@ If calc is called without arguments, a list of possible functions to use is prov
 * latlondist: distance computation between two lat-lon points
 * lat2txt, lon2txt, latlon2txt: transform lat-lon coordinates to text format: degrees-minutes-seconds
 
+Synonyms: DEBUG
+
 **Usage:**
 
     CALC expression
@@ -23,5 +25,9 @@ If calc is called without arguments, a list of possible functions to use is prov
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 expression|txt|no|The expression to be evaluated
+
+**Example:**
+
+    CALC 60*1.852
 
 [[Back to command reference.|Command Reference]]

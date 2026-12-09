@@ -13,4 +13,8 @@ Switch on or off the top of descent guidance logic (descend as late as allowed b
 acid|txt|Yes|[[Aircraft id]]
 switch|ON/OFF|Yes|Switch to ON or OFF ToD (top of descent) guidance mode
 
+**Example:**
+
+    SWTOD KL001 OFF
+
 [[Back to command reference.|Command Reference]]

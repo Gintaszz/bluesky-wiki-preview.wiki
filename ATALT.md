@@ -15,4 +15,8 @@ acid|txt|Yes|Aircraft id
 alt|float|Yes|[[Altitude]]
 cmdtxt|string|Yes|Full command line to be issued when condition is met 
 
+**Example:**
+
+    KL001 ATALT FL150 KL001 SPD 250
+
 [[Back to command reference.|Command Reference]]

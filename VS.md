@@ -13,4 +13,9 @@ acid|txt|Yes|[[Aircraft ID]]
 vspd|float|Yes|Vertical speed [ft/min]
 
 
+**Example:**
+
+    ALT KL001 FL100
+    VS KL001 -1500
+
 [[Back to command reference.|Command Reference]]

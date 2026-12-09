@@ -1,0 +1,32 @@
+# BlueSky tutorial: conflict detection and resolution (part 2)
+# A 'super conflict': eight aircraft on a circle all fly towards the centre.
+# Conflict detection and MVP resolution are on, and conflicts are logged.
+# See: https://github.com/TUDelft-CNS-ATM/bluesky/wiki/ASAS-scenarios
+
+00:00:00.00>PAN 52.5 3.0
+00:00:00.00>ZOOM 2
+00:00:00.00>TRAIL ON
+00:00:00.00>SHOWPZ ON
+
+# Eight aircraft at FL200, 24 NM from the centre, heading inwards
+00:00:00.00>CRE SC1 A320 52.9000 3.0000 180 FL200 250
+00:00:00.00>CRE SC2 A320 52.7828 3.4646 225 FL200 250
+00:00:00.00>CRE SC3 A320 52.5000 3.6571 270 FL200 250
+00:00:00.00>CRE SC4 A320 52.2172 3.4646 315 FL200 250
+00:00:00.00>CRE SC5 A320 52.1000 3.0000 0 FL200 250
+00:00:00.00>CRE SC6 A320 52.2172 2.5354 45 FL200 250
+00:00:00.00>CRE SC7 A320 52.5000 2.3429 90 FL200 250
+00:00:00.00>CRE SC8 A320 52.7828 2.5354 135 FL200 250
+
+# Conflict detection and resolution
+00:00:00.00>ASAS ON
+00:00:00.00>RESO MVP
+
+# Define an experiment area around the circle and count the conflicts in it.
+# The log is written to output/CONFLOG_cdr-supercircle_<date>_<time>.log
+00:00:00.00>BOX EXPAREA 51.8 1.8 53.2 4.2
+00:00:00.00>EXP EXPAREA
+00:00:00.00>CONFLOG ON
+
+# Stop after 10 minutes
+00:10:00.00>HOLD

@@ -1,4 +1,4 @@
-# SSD: Ssd
+# SSD: Solution space diagram
 Show state-space diagram of conflict prevention display/predictive ASAS.
 
 **Usage:**
@@ -12,5 +12,11 @@ Show state-space diagram of conflict prevention display/predictive ASAS.
 input|txt|Yes|Input parameter [1]
 
 [1] The input parameters available are: [[aircraft id]], ALL, or OFF 
+
+**Example:**
+
+    SSD ALL
+    SSD KL001
+    SSD OFF
 
 [[Back to command reference.|Command Reference]]

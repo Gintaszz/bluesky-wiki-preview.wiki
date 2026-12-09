@@ -39,20 +39,29 @@ wpname|txt|Yes|Waypoint name
 DO/STACK|DO/STACK|Yes|Indicate a command will be stacked
 cmdline|txt|Yes|The command line, if the first argument type is an a/c id and this is not given, then the ownship (acid) will be inserted
 
-Examples:
-KL204 AT LOPIK ALT FL100  => at this waypoint the altitude will be FL100 (depending on other constraints, it will descend as late as possible and climb as soon as possible along the route)
+**Example:**
 
-KL204 AT LOPIK SPD 250  =>at this waypoint will set the speed to 250 kts
+    ADDWPT KL001 SPY
+    ADDWPT KL001 PAM
+    ADDWPT KL001 EHAM
+    KL001 AT PAM ALT FL100
+    KL001 AT PAM SPD 250
+    KL001 AT PAM DO ECHO HELLO WORLD
+    KL001 AT PAM DO KL002 HDG 180
+    KL001 AT PAM
+    KL001 AT PAM DEL SPD
 
-KL204 AT LOPIK FL100/250 => does both the above in one go
+|Line|Effect
+|---|---
+|`KL001 AT PAM ALT FL100`|At PAM the altitude will be FL100 (depending on other constraints, the aircraft descends as late as possible and climbs as soon as possible along the route)
+|`KL001 AT PAM SPD 250`|At PAM the speed will be 250 kts
+|`KL001 AT PAM DO ECHO HELLO WORLD`|"ECHO HELLO WORLD" is issued when KL001 passes PAM. `STACK` can be used instead of `DO`
+|`KL001 AT PAM DO KL002 HDG 180`|"KL002 HDG 180" is issued when KL001 passes PAM: one aircraft can trigger commands for another
+|`KL001 AT PAM`|Shows everything entered at this waypoint
+|`KL001 AT PAM DEL SPD`|Removes the speed constraint again
 
-KL204 AT LOPIK DO ECHO HELLO WORLD => "ECHO HELLO WORLD" will be issued when this waypoint is passed by KL204\
-KL204 AT LOPIK DO HDG 270 => will issue "KL204 HDG 270:" when KL204 passes this waypoint \
-KL204 AT LOPIK DO KLM1705 DIRECT SPY => will issue "KLM1705 DIRECT SPY" when KL204 passes this waypoint (offers lots of interactions!) \
-KL204 AT LOPIK STACK ECHO HELLO WORLD => "ECHO HELLO WORLD" will be issued when this waypoint is passed by KL204 (so same as first)\
-KL204 AT LOPIK  => shows everything entered at this waypoint\
+> **Known issue (BlueSky 1.1.x):** the combined form `KL001 AT PAM FL100/250` (altitude and speed in one go) stores a wrong altitude. Use separate ALT and SPD lines instead.
 
-See also: ADDWPT, ORIG, DEST, LNAV, VNAV for route editing features
-\See also: ATALT, ATSPD, ATDIST and DELAY for other conditional commands to be issued than AT ... DO/STACK
+See also: [[ADDWPT]], [[ORIG]], [[DEST]], [[LNAV]], [[VNAV]] for route editing features, and [[ATALT]], [[ATSPD]], [[ATDIST]] and [[DELAY]] for other conditional commands.
 
 [[Back to command reference.|Command Reference]]

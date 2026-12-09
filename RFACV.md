@@ -1,5 +1,7 @@
-# RFACV: Rfacv
+# RFACV: Vertical resolution factor
 Set resolution factor vertical (to add a margin)
+
+Synonyms: RESOFACV
 
 **Usage:**
 
@@ -10,5 +12,9 @@ Set resolution factor vertical (to add a margin)
 |Name|Type|Required|Description
 |--------|------|---|---------------------------------------------------
 factor|float|Yes|Vertical margin [ft]
+
+**Example:**
+
+    RFACV 1.2
 
 [[Back to command reference.|Command Reference]]

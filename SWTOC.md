@@ -13,4 +13,8 @@ Switch on or off the top of climb guidance logic (climb as early as allowed by a
 acid|txt|Yes|[[Aircraft id]]
 switch|ON/OFF|Yes|Switch to ON or OFF ToC (top of climb) guidance mode
 
+**Example:**
+
+    SWTOC KL001 OFF
+
 [[Back to command reference.|Command Reference]]

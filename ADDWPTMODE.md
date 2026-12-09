@@ -1,4 +1,4 @@
-# ADDWPTMODE: AddwptMode
+# ADDWPTMODE: Set the type of new waypoints
 Changes the mode and parameters of the ADDWPT command. Also displays the current mode of the ADDWPT command if no optional arguments are given.
 
 **Usage:**
@@ -23,15 +23,15 @@ Changes the mode and parameters of the ADDWPT command. Also displays the current
 
 Print the current mode of the ADDWPT command in the console:
 
-    ADDWPTMODE acid
+    ADDWPTMODE KL001
 
 Changing the ADDWPT mode to TURNSPD:
 
-    ADDWPTMODE acid TURNSPD
+    ADDWPTMODE KL001 TURNSPD
 
 Setting the turn speed for the next ADDWPT commands:
 
-    ADDWPT acid TURNSPD 15
+    ADDWPTMODE KL001 TURNSPD 15
 
 
 **Related commands:**

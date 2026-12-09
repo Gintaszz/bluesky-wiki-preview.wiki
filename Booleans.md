@@ -1,8 +1,18 @@
 # Entering ON/OFF statements
 
-Booleans required by a command can be given in any of three formats:
-* ON / OFF
-* TRUE / FALSE
-* 1 / 0
+Commands that switch something on or off accept any of the following (in upper or lower case):
+
+|On|Off
+|---|---
+|ON|OFF
+|TRUE|FALSE
+|YES|NO
+|Y|N
+|1|0
+
+**Example:**
+
+    NOISE ON
+    NOISE 0
 
 [[Back to command reference.|Command Reference]]

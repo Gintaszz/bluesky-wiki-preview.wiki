@@ -50,11 +50,12 @@ Other conflict detection modules may be added. This module should inherit from t
 
 **Conflict Resolution:**
 
-Conflict resolution can be turned on and off through the following command:
-  
-    RESO ON/OFF
+Conflict resolution is switched on by selecting a resolution method, and off with `RESO OFF`:
 
-By default, Bluesky uses the modified voltage potential (MVP) conflict resolution method. However, other conflict resolution methods can be added through plugins (see as reference ssd.py). A conflict resolution plugin must inherit from ConflictResolution.py and overwrite the resolve() function. This new conflict resolution method should be set by:
+    RESO MVP
+    RESO OFF
+
+The built-in method is the modified voltage potential (MVP) method; EBY, SWARM and SSD become available after loading the plugin with the same name (see [[RESO]]). You can add your own method in a plugin (see `bluesky/plugins/ssd.py` for an example). A conflict resolution plugin must inherit from ConflictResolution.py and overwrite the resolve() function. This new conflict resolution method should be set by:
 
     RESO MODULE-NAME 
 

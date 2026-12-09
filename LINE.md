@@ -1,4 +1,4 @@
-# LINE: Line
+# LINE: Draw a line
 Draw a line on the radar screen between two coordinates.
 
 **Usage:**
@@ -14,5 +14,9 @@ lat0|float|Yes|[[Latitude|Coordinates]]
 lon0|float|Yes|[[Longitude|Coordinates]]
 lat1|float|Yes|[[Latitude|Coordinates]]
 lon1|float|Yes|[[Longitude|Coordinates]]
+
+**Example:**
+
+    LINE MYLINE 52 4 52.5 5
 
 [[Back to command reference.|Command Reference]]

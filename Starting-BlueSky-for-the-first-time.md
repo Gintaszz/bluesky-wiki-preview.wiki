@@ -1,1 +1,1 @@
-Start BlueSky by running BlueSky.py as a Python file. 
+This page has moved to [[Starting BlueSky]].

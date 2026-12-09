@@ -11,4 +11,8 @@ Increase the number of running simulation nodes. Can be used to start simultaneo
 |---|---|---|---|
 |number|int|yes|The number of nodes to be added.
 
+**Example:**
+
+    ADDNODES 2
+
 [[Back to command reference.|Command Reference]]

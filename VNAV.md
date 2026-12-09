@@ -1,4 +1,4 @@
-# VNAV: Vnav
+# VNAV: Vertical navigation (VNAV) mode
 VNAV (vertical navigation in FMS mode) switch for autopilot
 
 **Usage:**
@@ -11,5 +11,13 @@ VNAV (vertical navigation in FMS mode) switch for autopilot
 |--------|------|---|---------------------------------------------------
 acid|txt|Yes|[[Aircraft id]]
 switch|ON/OFF|Yes|Switch to ON or OFF the VNAV mode
+
+VNAV only works when LNAV is on, i.e. when the aircraft follows a route (see [[LNAV]]).
+
+**Example:**
+
+    ADDWPT KL001 SPY FL100
+    LNAV KL001 ON
+    VNAV KL001 ON
 
 [[Back to command reference.|Command Reference]]

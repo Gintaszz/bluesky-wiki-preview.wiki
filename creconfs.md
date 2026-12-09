@@ -1,4 +1,4 @@
-# CRECONFS: Creconfs
+# CRECONFS: Create an aircraft in conflict
 Create an aircraft that is in conflict with 'targetid'
 
 **Usage:**
@@ -18,5 +18,9 @@ tlos_hor|time|No|Time until horizontal loss of separation [sec]
 dH|alt|Yes|Altitude difference [ft]
 tlos_ver|time|Yes|Time until vertical loss of separation [sec]
 spd|spd|Yes|Aircraft speed
+
+**Example:**
+
+    CRECONFS KL010 A320 KL001 90 0 300
 
 [[Back to command reference.|Command Reference]]

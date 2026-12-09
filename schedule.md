@@ -1,4 +1,4 @@
-# SCHEDULE: Schedule
+# SCHEDULE: Schedule a command
 Schedule a stack command at a given time
 
 **Usage:**
@@ -11,5 +11,9 @@ Schedule a stack command at a given time
 |--------|------|---|---------------------------------------------------
 time|time|No|The time you want the command to be scheduled
 COMMAND+ARGS|txt|No|The command to be scheduled
+
+**Example:**
+
+    SCHEDULE 00:10:00 KL001 ALT FL300
 
 [[Back to command reference.|Command Reference]]

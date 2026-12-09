@@ -1,4 +1,4 @@
-# SWRAD: Swrad
+# SWRAD: Radar screen elements
 Switch on/off elements and background of map/radar view
 
 **Usage:**
@@ -12,5 +12,10 @@ Switch on/off elements and background of map/radar view
 element|txt|Yes|Element and background of map/radar view [1]
 
 [1] The available element and background are: GEO, FIR, APT, VOR, WPT, WP, NAV, SAT, ADSB, LAB
+
+**Example:**
+
+    SWRAD SAT
+    SWRAD APT
 
 [[Back to command reference.|Command Reference]]

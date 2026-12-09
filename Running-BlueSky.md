@@ -44,7 +44,7 @@ Congratulations, you have BlueSky running. To get the most out of BlueSky, have 
 * [[Basic Operation]]
 * [[Data Logging]]
 * [[Batch Simulation]]
-* [[Network Communication]]
+* [[Network Communication|Connecting external applications to BlueSky]]
 * [[Command Reference]]
 * [[Tutorials]]
 * [[Troubleshooting]]

@@ -1,4 +1,4 @@
-# BOX: Box
+# BOX: Define a box-shaped area
 Draw a box shaped area on the radar display with a user defined name. This box can be made into an area of interest using the [[AREA]] command. 
 
 **Usage:**
@@ -16,5 +16,10 @@ lat2|  float  | yes  | [[latitude|Coordinates]] of the top right corner
 lon2|  float  | yes  | [[longitude|Coordinates]] of the top right corner  |
 top|   float  | no   | [[altitude]] of the top of box |
 bottom| float | no   | [[altitude]] of the bottom of box|
+
+**Example:**
+
+    BOX MYBOX 52 4 52.5 5
+    BOX MYBOX3D 52 4 52.5 5 FL300 FL100
 
 [[Back to command reference.|Command Reference]]

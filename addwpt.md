@@ -1,7 +1,9 @@
-# ADDWPT: Addwpt
+# ADDWPT: Add a waypoint to the route
 Add a waypoint to the (FMS) route of an aircraft. It can be specified using an existing waypoint in the navigation database, or a custom latitude/longitude.
 
 For more information on editing routes, look at [[this|Editing flight plans]] tutorial.
+
+Synonyms: WPTYPE
 
 **Usage:**
 
@@ -24,19 +26,19 @@ For more information on editing routes, look at [[this|Editing flight plans]] tu
 
 Adding a waypoint by name:
 
-    ADDWPT KL364 WP1
+    ADDWPT KL001 SPY
 
 Adding a waypoint by coordinates (lat, lon):
 
-    ADDWPT KL364 42.57 16.47
+    ADDWPT KL001 52.6 4.2
 
 Adding a waypoint with an altitude and speed constraint by name:
 
-    ADDWPT KL364 WP1 FL100 250
+    ADDWPT KL001 PAM FL100 250
 
 Adding a waypoint with an altitude and speed constraint by coordinates (lat, lon):
 
-    ADDWPT KL364 42.57 16.47 FL100 250
+    ADDWPT KL001 52.8 4.6 FL100 250
 
 **Related commands:**
 
