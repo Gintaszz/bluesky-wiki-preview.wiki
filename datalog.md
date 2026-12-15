@@ -20,8 +20,10 @@ or
 
     MYLOG ADD FROM traf lat, lon, alt
 
-BlueSky's top-level objects can also contain child objects with useful information, such as [[traf.perf|performance]], and [[traf.asas|asasapi]] (for performance data and CD&R data).
+BlueSky's top-level objects can also contain child objects with useful information, such as `traf.perf` (performance data, for example `traf.perf.mass`), `traf.cd` (conflict detection, for example `traf.cd.inconf`) and `traf.cr` (conflict resolution). Use `LSVAR traf.perf` to see what such an object contains.
 
 After creation, your logger can be enabled/disabled:
 
     MYLOG ON/OFF [dt]
+
+For a step-by-step example with areas, the built-in loggers and reading the log files in Python, see the [[Areas and data logging]] tutorial.

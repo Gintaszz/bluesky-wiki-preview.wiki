@@ -1,7 +1,7 @@
 # CONFLOG: Conflict logger
 Built-in logger that counts conflicts inside the experiment area. Each time new conflicts are detected in which at least one aircraft is inside the area, a line with the simulation time and the *cumulative* number of conflicts so far is written.
 
-CONFLOG only works when an area is defined with [[EXP]] or [[AREA]] (if only AREA is set, it is also used as experiment area). The file is written to the `output` folder. See [[CRELOG]] and [[Data Logging]].
+CONFLOG only works when an area is defined with [[EXP]] or [[AREA]] (if only AREA is set, it is also used as experiment area). Setting an area starts CONFLOG automatically, so `CONFLOG ON` is only needed to start a new file. The file is written to the `output` folder. See [[CRELOG]], [[Data Logging]] and the [[Areas and data logging]] tutorial.
 
 **Usage:**
 

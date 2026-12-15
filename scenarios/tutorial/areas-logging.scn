@@ -1,0 +1,32 @@
+# Areas and data logging tutorial
+# Six aircraft cross the area around Schiphol. Two of them meet head-on.
+00:00:00.00>PAN 52.3 4.8
+00:00:00.00>ZOOM 0.35
+
+# Shapes: a box around the Netherlands and a circle around Schiphol
+00:00:00.00>BOX NL 51.0 3.0 53.6 6.6
+00:00:00.00>CIRCLE CTR 52.31 4.76 30
+
+# Deletion area and experiment area
+00:00:00.00>AREA NL
+00:00:00.00>EXP CTR
+
+# Conflict detection on, no resolution
+00:00:00.00>ASAS ON
+
+# Traffic
+00:00:00.00>CRE KL101 B738 52.71 4.10 135 FL100 250
+00:00:00.00>CRE KL102 A320 51.91 5.42 315 FL100 250
+00:00:00.00>CRE KL103 B738 52.31 6.20 270 FL120 250
+00:00:00.00>CRE KL104 A320 52.45 3.30 090 FL140 250
+00:00:00.00>CRE KL105 B744 53.40 4.90 180 FL160 280
+00:00:00.00>CRE KL106 A320 51.20 4.60 000 FL180 250
+00:00:00.00>CRE KL107 B738 52.80 5.60 225 FL200 280
+00:00:00.00>ALT KL107 FL060
+
+# Our own periodic logger: one line per aircraft every 10 seconds
+00:00:00.00>CRELOG TRAFLOG 10.0 Aircraft states, logged every 10 s
+00:00:00.00>TRAFLOG ADD traf.id, traf.lat, traf.lon, traf.alt, traf.cas
+00:00:00.00>TRAFLOG ON
+
+00:30:00.00>HOLD
