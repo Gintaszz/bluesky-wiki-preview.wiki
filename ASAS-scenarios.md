@@ -95,7 +95,7 @@ For an experiment you want numbers in a file rather than on the screen. The supe
 Each line has the simulation time and the cumulative number of conflicts. It counts more than 28 because a pair can get into conflict again after it was resolved, when the aircraft turn back towards the centre. To log other variables, create your own logger with [[CRELOG]], see [[Data Logging]].
 
 ## What's next?
-* Run many variations of a scenario automatically: [[Running batch scenario]].
+* Run many variations of a scenario automatically: [[Batch and headless runs]].
 * Write your own conflict detection or resolution method in a plugin: see [[ASAS|asas]] and [[Creating a BlueSky plugin|plugin]].
 
 Next tutorial: [[Full flight path scenarios]]

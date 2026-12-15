@@ -1,26 +1,26 @@
-BlueSky is run without command-line arguments as follows:
+If you installed BlueSky with pip, start it with the `bluesky` command:
 
-    python3 BlueSky.py
+    bluesky [options] [scenariofile]
 
-In Windows this can also be achieved by double clicking on the BlueSky.py icon.
-For command line options, edit a text file start-my-bluesky.txt and rename the file by changing the extension from .txt to .bat, to create start-my-bluesky.bat. This can then be double clicked to start BlueSky with optionally any desired command line options as specified below. 
+In a source installation, run `python BlueSky.py [options] [scenariofile]` in the BlueSky root folder instead. On Windows you can put this command in a `.bat` file, to start BlueSky with your favourite options by double-clicking it.
 
-When started the normal way, without extra options, two processes are created:
+When started without options, BlueSky starts two processes:
 
-- One process containing the BlueSky server in combination with the gui
-- and one process with a single simulation node.
+- the BlueSky server together with the GUI,
+- one simulation node.
 
-Additional arguments can be passed to BlueSky to automatically start scenarios or to start BlueSky in a different mode. The possible arguments are:
-
+With the options below you can load a scenario at startup, or start BlueSky in a different mode. For examples of running BlueSky without GUI, see the [[Batch and headless runs]] tutorial.
 
 Argument                       |   Description
 -------------------------------|---
-`--configfile <file>` |   Load settings from custom configuration file.
-`--scenfile <file>`   |   Load scenario file on startup.
-`-h,--help`           |   Display information on the possible command-line arguments to pass to BlueSky.
-`--headless`          |   Start simulation server only, without GUI. A server started in headless mode makes itself visible through UDP discovery. This way the server becomes visible to any BlueSky client that is started afterwards.
-`--client <address>`  |   Start client only, which can connect to an already running server. Note that multiple clients can connect to the same server. When no server address is specified the client will search for servers using BlueSky's UDP discovery.
-`--console`           |   Start a text-based (console/terminal) client, to connect to an already running server.
-`--sim`               |   Start only one simulation node.
-`--detached`          |   Start only one simulation node, without networking.
-`--discoverable`      |   Make simulation server discoverable. (Default in headless mode.)
+`scenariofile` or `--scenfile <file>` |   Load this scenario file on startup, as with [[IC]].
+`--configfile <file>` |   Load settings from a custom configuration file instead of `settings.cfg`.
+`--workdir <folder>`  |   Use this BlueSky folder (with `scenario`, `output`, `settings.cfg`, ...) instead of the current folder or `bluesky` in your home folder.
+`-h,--help`           |   Show the possible command-line arguments.
+`--headless`          |   Start the simulation server and its simulation nodes, without GUI. A server started in headless mode makes itself visible through UDP discovery, so any BlueSky client that is started afterwards can find it. Used to run [[BATCH]] files on a computer without a screen.
+`--client [address]`  |   Start the GUI only, and connect it to an already running server, for example `bluesky --client localhost`. Several clients can connect to the same server. Without an address, the client searches for servers using UDP discovery and shows a list to choose from.
+`--console [address]` |   Start a text-based (terminal) client, to connect to an already running server.
+`--sim`               |   Start only one simulation node, which connects to a running server.
+`--detached`          |   Start only one simulation node, without networking and without GUI. The simplest way to run one scenario without GUI; put `FF` at the start and `QUIT` at the end of the scenario.
+`--discoverable`      |   Make the simulation server discoverable. (Default in headless mode.)
+`--groupid <id>`      |   Set (part of) the connection id yourself instead of generating a random one.

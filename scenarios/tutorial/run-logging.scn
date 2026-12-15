@@ -1,0 +1,7 @@
+# Run the areas-logging scenario as fast as possible, then quit.
+# Start it with: bluesky --detached --scenfile run-logging.scn
+00:00:00.00>PCALL areas-logging.scn
+00:00:00.00>FF
+# areas-logging.scn holds the simulation at 00:30:00.
+# SCHEDULE puts QUIT after that HOLD, so BlueSky stops.
+00:00:00.00>SCHEDULE 00:30:00 QUIT

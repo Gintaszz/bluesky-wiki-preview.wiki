@@ -162,3 +162,4 @@ The script always reads the newest files. If the FLSTLOG file is empty, the scri
 * Add `traf.gs` and `traf.vs` to TRAFLOG and plot the vertical speed of KL107.
 * Replace the CTR circle by a polygon around your own region of interest.
 
+**Next:** [[Batch and headless runs]] shows how to run this scenario many times automatically, without the GUI.

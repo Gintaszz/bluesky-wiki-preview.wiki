@@ -1,0 +1,18 @@
+# Batch tutorial: run the areas-logging scenario three times,
+# with different conflict resolution settings.
+# Each scenario starts with SCEN and ends with HOLD.
+
+00:00:00.00>SCEN noreso
+00:00:00.00>PCALL areas-logging.scn
+00:00:00.00>FF
+
+00:00:00.00>SCEN mvp
+00:00:00.00>PCALL areas-logging.scn
+00:00:00.00>RESO MVP
+00:00:00.00>FF
+
+00:00:00.00>SCEN mvp-zone7
+00:00:00.00>PCALL areas-logging.scn
+00:00:00.00>RESO MVP
+00:00:00.00>ZONER 7
+00:00:00.00>FF
