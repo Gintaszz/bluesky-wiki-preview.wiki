@@ -1,92 +1,146 @@
-![Route](images/bluesky_route.png)
-This tutorial will show you how to create an aircraft and modify its route. Let's start BlueSky and create an aircraft:
+This tutorial shows you how to give an aircraft a route (a flight plan) from Amsterdam to Paris, change it, and let the aircraft fly it.
 
-    CRE KL001, B737,52,4,180,2000,220
+![The finished route of KL001](images/flightplan_route.png)
 
-Now let’s tell this level-flying plane to climb up to FL100 with a speed of 250 kts, and then freeze the simulation:
+## Create an aircraft
+Start BlueSky and create an aircraft:
+
+    CRE KL001, B737, 52, 4, 180, 2000, 220
+
+This creates a Boeing 737 with call sign KL001 at 52°N 4°E (over the sea, west of Amsterdam), with heading 180, at 2000 ft and 220 kts. See [[CRE]] for all options.
+
+Tell the aircraft to climb to FL100 with a speed of 250 kts, and then freeze the simulation, so that you can enter the route at your leisure:
 
     KL001 ALT FL100
     KL001 SPD 250
     HOLD
 
-Now we’re ready to start entering a route into the Flight Management System of this aircraft.
-First we enter the destination using the ICAO identifier of the airport: (France, Paris de Gaulle):
+## Destination and origin
+Now you can start entering a route into the Flight Management System (FMS) of this aircraft. First enter the destination, using the ICAO code of the airport, Paris Charles de Gaulle:
 
     KL001 DEST LFPG
 
-If we would start the simulation now with the `OP` command, the aircraft would start flying to the destination using the great circle, i.e. the shortest route. Optionally we can also enter the origin, let’s use Amsterdam:
+If you started the simulation now (`OP`), the aircraft would fly to the destination along the great circle, the shortest route. Optionally, you can also enter the origin, Amsterdam. Use one of these forms, with or without a runway:
 
-    KL001 ORIG EHAM 
-    KL001 ORIG EHAM RW06
+    KL001 ORIG EHAM
     KL001 ORIG EHAM/RW06
 
-We can now have the aircraft navigate directly to LFPG, in a straight line. But let's give the aircraft an FMS route to fly.
+The origin is only used as the first point of the route; it doesn't move the aircraft.
 
-By double clicking on an aircraft (or entering its call sign or a POS command with the call sign) we see its route being displayed. Currently only one route is displayed at the time.
-Now we can start entering actual waypoints with [[ADDWPT]], the syntax is:
+[[DEST]] switches on the LNAV and VNAV modes of the autopilot (see below), so the aircraft now follows the FMS instead of the heading and altitude you gave it. Because the route has no altitude constraints yet, it stays at its current altitude for now: the climb to FL100 is cancelled.
 
-    ADDWPT acid, wpname/position, [alt] , [spd] , [afterwp]
+To see the route on the map, type `POS KL001`. Only the route of one aircraft is shown at a time. [[LISTRTE]] shows the route as text:
 
-The aircraft id and command can be in reversed order (as with all commands as long as the aircraft exists, so not for CRE) and the altitude and speed are optional, and os is the afterwp argument. When only a speed constraint is entered use two commas between waypoint and speed. 
+    LISTRTE KL001
 
-The speed is the speed for the leg towards this waypoint. The altitude will be reached as soon as other altitude constraints allow it for climbs and it will descend as late as possible for descents (standard Top of Climb/Top of Descent logic for civil airliners).
+## Add waypoints
+Now give the aircraft an actual route with [[ADDWPT]]. The syntax is:
 
-For the waypoint name also a lat-lon can be entered, e.g. by clicking on the display. For lat-lon it is also possible to type degrees’minutes’seconds’ like this: 52’16’13,004’15’40 (latitude: North is positive, longitude: East is positive).
+    ADDWPT acid, wpname/position, [alt], [spd], [afterwp]
 
-Let us set a route for the aircraft, with several different syntaxes:
+The aircraft id and the command can also be given in reversed order (`KL001 ADDWPT ...`), as with all commands that take an aircraft id, except CRE. The altitude, speed and afterwp arguments are optional. If you give only a speed constraint, use two commas between the waypoint and the speed.
+
+The altitude is reached as soon as other altitude constraints allow it for climbs, and is left as late as possible for descents (standard top of climb / top of descent logic for airliners). The speed is applied when the aircraft passes the waypoint: from there on it flies at that speed, until the next waypoint with a speed constraint.
+
+For the waypoint you can also give a latitude and longitude, for example by clicking on the map. Positions can also be typed in degrees, minutes and seconds, like this: `52'16'13,004'15'40` (North and East are positive).
+
+Add a route, using several different forms:
 
     KL001 ADDWPT TOLEN
-    KL001 ADDWPT EBBR,FL100,250
+    KL001 ADDWPT EBBR, FL100, 250
     KL001 ADDWPT 50.3, 4.49
-    KL001 ADDWPT LFAF,,0.80
+    KL001 ADDWPT LFAF,, 280
     KL001 ADDWPT BSN FL200
 
-By default, waypoints are added at the end of the route (but before the destination). You can use the [[AFTER]] command to insert a waypoint after a waypoint in the route:
+A waypoint at a latitude/longitude gets a name made of the call sign and a three-digit number, here `KL001001`. You can use this name like any other waypoint name.
+
+By default, waypoints are added at the end of the route, before the destination. Use [[AFTER]] to insert a waypoint after another one:
 
     KL001 AFTER LFAF ADDWPT LFAH
 
-The after waypoint can also be used as the final argument in the addwpt command, so after the speed constraint:
+The waypoint to insert after can also be given as the last argument of ADDWPT, after the (empty) altitude and speed:
 
     KL001 ADDWPT LFJS, , , LFAH
 
-The [[AT]] command allows viewing, editing or removing speed or altitude constraints:
+Remove a waypoint with [[DELWPT]]:
 
-    KL001 AT LFAF
-    KL001 AT TOLEN SPD 240
-    KL001 AT EBBR DEL ALT
-    KL001 AT WOODY FL070/250
-    KL001 AT TOLEN ----/----
-    KL001 AT WOODY FL070/----
     KL001 DELWPT LFJS
 
-During the flight it is possible to control which waypoint should be active (i.e. flown to) with the [[DIRECT]] command:
+Type `LISTRTE KL001` to check the route. It shows the first seven waypoints; `LISTRTE KL001 1` shows the next page (pages are numbered from 0). The active waypoint, the one the aircraft is flying to, is marked with `*`:
 
-    KL001 DIRECT LFAH
+     EHAM/RW06 : 0/220[orig]
+    *TOLEN : -----/---[C]
+     EBBR : FL100/250[C]
+     KL001001 : -----/---[C]
+     LFAF : -----/280[C]
+     LFAH : -----/---[C]
+     BSN : FL200/---[C]
 
-A lat-lon waypoint will be given a waypoint-name using the call sign of the aircraft followed by sequence number with leading zeros, e.g. KL001. This name can then be used as reference in the [[AT]], [[AFTER]], [[DELWPT]] or last argument of the [[ADDWPT]] command. The complete route can be deleted with [[DELRTE]]: 
+## Altitude and speed constraints
+The [[AT]] command shows, sets or removes the constraints of a waypoint in the route. Look at the constraints of EBBR:
 
-    DELRTE KL001
+    KL001 AT EBBR
 
-For any of the commands, clicking with the mouse on the displayed route will select the route waypoint. This is also possible when it is appropriate to enter a waypoint name on the command line. 
+    EBBR : FL100/250
 
-To make sure that the aircraft follows the route, the autopilot should be hooked up to the FMS. For heading, this is done by switching the [[LNAV]] (lateral navigation) mode on, for speed and altitude (if specified) this is done by switching [[VNAV]] (vertical navigation) mode on. 
+Give TOLEN an altitude and a speed constraint:
+
+    KL001 AT TOLEN ALT FL070
+    KL001 AT TOLEN SPD 240
+
+Other forms of the AT command, which you don't need now:
+
+|Command|Effect|
+|---|---|
+|`KL001 AT TOLEN FL070/----`|Set the altitude and remove the speed constraint|
+|`KL001 AT TOLEN ----/----`|Remove both constraints|
+|`KL001 AT EBBR DEL ALT`|Remove the altitude constraint (`DEL SPD` for the speed)|
+
+**Note:** The form `KL001 AT TOLEN FL070/240`, with an altitude and a speed in one go, stores a wrong altitude in BlueSky 1.1. Set the altitude and the speed with separate commands, as above.
+
+## LNAV and VNAV
+To make the aircraft follow the route, the autopilot must be coupled to the FMS:
+
+* [[LNAV]] (lateral navigation) makes the aircraft steer along the route.
+* [[VNAV]] (vertical navigation) makes it follow the altitude and speed constraints of the route.
 
 VNAV can only be active when LNAV is on as well, so switch LNAV on first:
 
     KL001 LNAV ON
     KL001 VNAV ON
 
-As soon as an altitude is given (`KL001 ALT FL380`), the VNAV mode is switched off again, and the ALT SEL mode is activated, and speed mode will go to SPD HOLD. AS soon as a speed command is given ('KL204 SPD 250') VANV will stay engaged for the altitude/VS part but speeds are now no lnger controlled by VNAV at the command of the basic autopilot modes SPD SEL and SPD HOLD.`KL204 VNAV OFF` also switches VNAV off, the aircraft continues in ALT-HOLD and SPD-HOLD.
+[[DEST]] and [[ADDWPT]] already switched LNAV and VNAV on, but only for the altitude: `VNAV ON` also makes the aircraft follow the speed constraints.
 
-Similarly, `LNAV OFF` disengages the LNAV mode, switching to HDG-HOLD, while a heading command (`KL001 HDG 90`) changes the lateral mode to HDG SEL (heading select).
+Autopilot commands switch these modes off again:
 
-The [[DEST]] and [[ADDWPT]] command switch the LNAV (and if possible the VNAV mode) on as well, to result in expected behaviour for users who are not setting autopilot modes themselves.
+* An altitude command (`KL001 ALT FL380`) switches VNAV off: the aircraft goes to the new altitude and no longer follows the altitude constraints.
+* A speed command (`KL001 SPD 250`) leaves VNAV on for the altitude, but the speed constraints are no longer followed.
+* `KL001 VNAV OFF` switches VNAV off completely.
+* A heading command (`KL001 HDG 90`) switches LNAV off (and so VNAV as well), and the aircraft flies the selected heading. `KL001 LNAV OFF` does the same, but keeps the current heading.
 
-When the route pas been entered, running in FastFoward mode (the [[FF]] command) will show the aircraft flying the route in fast-time.
+## Fly the route
+Now run the simulation, in fast-time with [[FF]]:
 
     OP
     FF
 
-We will now see the aircraft flying the route that we designed.
+KL001 climbs to FL070 for TOLEN, to FL100 for EBBR and then to FL200, and descends towards Paris after BSN. The flight takes about 45 minutes of simulated time. Press `HOLD` (or the Hold button) to stop fast-time.
 
-Some useful tools while editing are DIST ('DIST KL204,EHAM') to find the distance and direction (from first yo second)  between two positions and CALC to do calculations ('CALC 60*nm').
+During the flight, [[DIRECT]] changes which waypoint is active, so the aircraft skips the waypoints before it:
+
+    KL001 DIRECT LFAH
+
+BlueSky doesn't simulate the landing: when KL001 reaches Paris it descends to the ground and keeps flying straight ahead, until you delete it with `DEL KL001`.
+
+To delete the complete route, use [[DELRTE]]:
+
+    DELRTE KL001
+
+## Load the finished route
+The scenario file [flightplan.scn](scenarios/tutorial/flightplan.scn) contains the finished route of this tutorial. Save it in your BlueSky `scenario` folder and load it with:
+
+    IC flightplan.scn
+
+## Useful tools
+* [[DIST]] gives the direction and distance from the first position to the second: `DIST KL001, EHAM`.
+* [[CALC]] is a calculator: `CALC 60*nm` gives the length of 60 nautical miles in metres.
