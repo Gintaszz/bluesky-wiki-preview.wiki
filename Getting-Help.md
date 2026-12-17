@@ -29,6 +29,6 @@ This opens a documentation window with the page of that command:
 
 DOC without a command opens the command reference. Use the **Back** button to go back after following a link, and **Close** to close the window. If you don't see the window, it may have opened behind the main BlueSky window.
 
-The documentation window shows a copy of the pages of this wiki that is included with BlueSky, so it can be older than the online version. It needs the PyQt6-WebEngine package; if that is missing, the window shows a message instead.
+The documentation window shows a copy of the pages of this wiki that is included with BlueSky, so it can be older than the online version. It needs the PyQt6-WebEngine package; if that is missing, the window shows a message instead (see [[Troubleshooting]]).
 
 Next tutorial: [[Aircraft Settings]]
